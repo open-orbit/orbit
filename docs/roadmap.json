@@ -24,7 +24,7 @@
       "id": "ORBIT-PHASE-0002",
       "phase": 2,
       "name": "Requirements Engineering",
-      "maturity": "planned",
+      "maturity": "in-progress",
       "deliverable": "Reviewed requirements, scenarios and acceptance criteria.",
       "dependencies": [
         "ORBIT-PHASE-0001"

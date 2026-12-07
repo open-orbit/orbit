@@ -7,9 +7,116 @@ maturity and open questions. Phases can overlap as evidence becomes available.
 | --- | --- | --- |
 | 0. Project Foundation | Scaffold, registries, experimental exchange and automated repository checks. | under review |
 | 1. Standards Landscape and Registry | Verified source records and requirement coverage matrix. | in progress |
-| 2. Requirements Engineering | Reviewed requirements, scenarios and acceptance criteria. | planned |
+| 2. Requirements Engineering | Reviewed requirements, scenarios and acceptance criteria. | in progress |
 | 3. Conceptual Architecture | Reviewed concept model, boundaries, profiles and dependencies. | planned |
 | 4. Technical Specification | Versioned normative language, schemas and conformance suites. | planned |
 | 5. Reference Implementation | Validator, interop demonstrators and candidate adapters. | planned |
 | 6. Agentic AI Integration | Agent discovery, planning scenarios and reviewed decision support. | planned |
 | 7. Scientific Validation and Publication | Reproducible evaluation, review and publication materials. | planned |
+
+## Delivery checklist
+
+A checked item has a repository artifact available for review. Partial items
+stay open and link to the work in progress. Phase maturity and dependencies live
+in the structured roadmap linked above.
+
+### Phase 0 — Project Foundation
+
+- [x] Create the GitHub organization
+- [x] Create the central repository
+- [x] Set up the repository structure
+- [x] Write the README and project vision
+- [x] Create AGENTS.md
+- [x] Create llms.txt
+- [x] Create the machine-readable repository index
+- [x] Prepare contribution guidelines and governance for review
+- [ ] Define licensing. See the [open proposal](decisions/ORBIT-ADR-0002.md).
+- [x] Configure GitHub Actions and automated validation
+
+### Phase 1 — Standards Landscape & Registry
+
+- [x] Develop the [initial standards registry](registry/standards.json)
+- [ ] Catalog and assess BIM and geometry standards
+- [ ] Catalog and assess geospatial standards
+- [ ] Catalog and assess construction ontologies
+- [ ] Catalog and assess scheduling and execution planning standards
+- [ ] Catalog and assess manufacturing digital twin standards
+- [ ] Catalog and assess digital twin platforms and open-source projects
+- [ ] Catalog and assess US standards
+- [ ] Catalog scientific publications. See the [starter bibliography](research/bibliography.json).
+- [ ] Develop the interoperability coverage matrix. See the [pilot matrix](research/coverage.json).
+- [ ] Systematically validate the research gap
+
+### Phase 2 — Requirements Engineering
+
+- [ ] Define stakeholders and audiences
+- [ ] Define construction digital twin use cases. See the [draft registry](use-cases/registry.json).
+- [ ] Derive information requirements
+- [ ] Define functional requirements
+- [ ] Define nonfunctional requirements
+- [ ] Develop competency questions
+- [ ] Compare requirements with existing standards
+- [x] Assign stable IDs to the [initial requirements](requirements/registry.json)
+
+### Phase 3 — Conceptual Architecture
+
+- [ ] Develop the ORBIT Universal Core
+- [ ] Define entity and identity models
+- [ ] Define the relationship model
+- [ ] Define the temporal model
+- [ ] Define the dynamic state model
+- [ ] Define provenance and versioning
+- [ ] Define the module architecture
+- [ ] Define digital twin composition
+- [ ] Develop the extension mechanism
+- [x] Document [initial architecture decision records](decisions/README.md) for review
+
+### Phase 4 — Technical Specification
+
+- [ ] Develop the JSON Schema architecture
+- [ ] Develop JSON-LD contexts and semantic mappings
+- [ ] Specify the Geometry module
+- [ ] Specify the Geospatial module
+- [ ] Specify the Scheduling module
+- [ ] Specify the Execution Planning module
+- [ ] Specify the Resources module
+- [ ] Specify the Observations module
+- [ ] Specify the Simulation module
+- [ ] Investigate portable digital twin packages
+- [ ] Develop API and event specifications
+- [ ] Define conformance requirements
+
+### Phase 5 — Reference Implementation
+
+- [ ] Develop the Python SDK
+- [ ] Develop the TypeScript SDK
+- [ ] Develop the ORBIT conformance validator
+- [ ] Develop the IFC adapter
+- [ ] Develop the Primavera P6 adapter
+- [ ] Develop the GIS adapter
+- [ ] Develop the Cesium integration
+- [ ] Create example projects and test datasets
+- [ ] Test independent implementations
+
+### Phase 6 — Agentic AI Integration
+
+- [ ] Develop a machine-discoverable capability model
+- [ ] Create agent-readable entity documentation
+- [ ] Develop agent tool specifications
+- [ ] Investigate MCP integration
+- [ ] Enable semantic search
+- [ ] Demonstrate automated constraint analysis
+- [ ] Demonstrate agent-based execution planning
+- [ ] Develop agent interoperability tests
+- [ ] Define permissions and human approvals
+
+### Phase 7 — Scientific Validation & Publication
+
+- [ ] Develop construction case studies
+- [ ] Evaluate interoperability quantitatively
+- [ ] Evaluate agentic AI compatibility
+- [ ] Compare with existing standards
+- [ ] Prepare scientific publications
+- [ ] Publish the public documentation website
+- [ ] Publish the first stable release
+- [ ] Engage industry and research partners

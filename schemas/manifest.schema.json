@@ -295,6 +295,36 @@
             "entrySchema"
           ],
           "additionalProperties": false
+        },
+        "coverage": {
+          "type": "object",
+          "properties": {
+            "path": {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9_.-]+(/[A-Za-z0-9_.-]+)*$"
+            },
+            "schema": {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9_.-]+(/[A-Za-z0-9_.-]+)*$"
+            },
+            "entrySchema": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^[A-Za-z0-9_.-]+(/[A-Za-z0-9_.-]+)*$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [
+            "path",
+            "schema",
+            "entrySchema"
+          ],
+          "additionalProperties": false
         }
       },
       "required": [
@@ -305,7 +335,8 @@
         "useCases",
         "bibliography",
         "conformance",
-        "roadmap"
+        "roadmap",
+        "coverage"
       ],
       "additionalProperties": false
     },

@@ -21,3 +21,10 @@ Evaluate each gap independently against related work and working implementations
 Candidate questions include which requirements are already met, which mappings
 lose semantics, how coverage changes across regions, and whether interoperable
 data improves reproducibility or planning quality over a documented baseline.
+
+The [pilot matrix](coverage.json) uses one row per requirement and standards
+entry. `partial` means the evidence supports a subset of the requirement.
+`mapping-required` means a candidate mechanism exists and the exchange
+still needs a crosswalk. `direct` is reserved for reviewed scope that covers
+the requirement. Each assessed row cites sources and names the remaining
+verification. These are document-level findings before implementation tests.

@@ -66,6 +66,15 @@ class RepositoryTests(unittest.TestCase):
         self.mutate("registry/modules.json", lambda data: data["entries"][0]["moduleDependencies"].append("ORBIT-MOD-GEOMETRY"))
         self.assertIn("dependency.cycle", self.codes())
 
+    def test_coverage_pairs_are_unique_and_traced(self):
+        def change_coverage(data):
+            rows = data["entries"]
+            rows.append(rows[1].copy())
+            rows[0]["standard"] = "ORBIT-STD-CSITE"
+
+        self.mutate("research/coverage.json", change_coverage)
+        self.assertTrue({"id.duplicate", "reference.unresolved"} <= self.codes())
+
     def test_missing_specification_file(self):
         (self.root / "specification/core/experimental-exchange.md").unlink()
         self.assertIn("file.missing", self.codes())

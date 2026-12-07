@@ -19,3 +19,6 @@ BIM2TWIN, ASHVIN, DiCon, cSite, ODTWS, ISO 23247 and OGC initiatives. See
 
 Repository contributors maintain the research materials and record verifiable
 provenance for claims and comparisons.
+
+Start with the [staging-area pilot](staging-area-pilot.md) and its
+[machine-readable coverage matrix](coverage.json) for the first assessed scenario.

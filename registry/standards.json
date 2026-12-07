@@ -2704,18 +2704,20 @@
       "informationDomains": [
         "scheduling-execution"
       ],
-      "responsibleOrganization": null,
-      "officialUrl": null,
-      "specificationUrl": null,
+      "responsibleOrganization": "buildingSMART International",
+      "officialUrl": "https://standards.buildingsmart.org/IFC/RELEASE/IFC4_3/HTML/lexical/IfcTask.htm",
+      "specificationUrl": "https://standards.buildingsmart.org/IFC/RELEASE/IFC4_3/HTML/lexical/IfcTask.htm",
       "repositoryUrl": null,
-      "version": null,
+      "version": "4.3.2.0",
       "publicationDate": null,
       "license": null,
       "standardizationStatus": null,
-      "sourceReferences": [],
-      "verificationStatus": "unverified",
-      "verificationDate": null,
-      "relevance": "Evaluate planning data, production methods or execution constraints.",
+      "sourceReferences": [
+        "https://standards.buildingsmart.org/IFC/RELEASE/IFC4_3/HTML/lexical/IfcTask.htm"
+      ],
+      "verificationStatus": "source-checked",
+      "verificationDate": "2026-12-07",
+      "relevance": "Evaluate IFC task identity and task-time representation.",
       "potentialIntegrationPoints": [],
       "knownLimitations": null,
       "relatedModules": [
@@ -2730,18 +2732,20 @@
       "informationDomains": [
         "scheduling-execution"
       ],
-      "responsibleOrganization": null,
-      "officialUrl": null,
-      "specificationUrl": null,
+      "responsibleOrganization": "buildingSMART International",
+      "officialUrl": "https://standards.buildingsmart.org/IFC/RELEASE/IFC4_3/HTML/lexical/IfcWorkSchedule.htm",
+      "specificationUrl": "https://standards.buildingsmart.org/IFC/RELEASE/IFC4_3/HTML/lexical/IfcWorkSchedule.htm",
       "repositoryUrl": null,
-      "version": null,
+      "version": "4.3.2.0",
       "publicationDate": null,
       "license": null,
       "standardizationStatus": null,
-      "sourceReferences": [],
-      "verificationStatus": "unverified",
-      "verificationDate": null,
-      "relevance": "Evaluate planning data, production methods or execution constraints.",
+      "sourceReferences": [
+        "https://standards.buildingsmart.org/IFC/RELEASE/IFC4_3/HTML/lexical/IfcWorkSchedule.htm"
+      ],
+      "verificationStatus": "source-checked",
+      "verificationDate": "2026-12-07",
+      "relevance": "Evaluate IFC schedule references and their relationship to tasks.",
       "potentialIntegrationPoints": [],
       "knownLimitations": null,
       "relatedModules": [
@@ -2958,24 +2962,26 @@
     },
     {
       "id": "ORBIT-STD-ISO-19111",
-      "name": "ISO 19111",
+      "name": "Geographic information — Referencing by coordinates",
       "abbreviation": null,
       "category": "formal-standard",
       "informationDomains": [
         "geospatial"
       ],
-      "responsibleOrganization": null,
-      "officialUrl": null,
-      "specificationUrl": null,
+      "responsibleOrganization": "International Organization for Standardization",
+      "officialUrl": "https://www.iso.org/standard/74039.html",
+      "specificationUrl": "https://www.iso.org/standard/74039.html",
       "repositoryUrl": null,
-      "version": null,
+      "version": "2019",
       "publicationDate": null,
       "license": null,
       "standardizationStatus": null,
-      "sourceReferences": [],
-      "verificationStatus": "unverified",
-      "verificationDate": null,
-      "relevance": "Evaluate georeferencing, feature exchange and spatial representations.",
+      "sourceReferences": [
+        "https://www.iso.org/standard/74039.html"
+      ],
+      "verificationStatus": "source-checked",
+      "verificationDate": "2026-12-07",
+      "relevance": "Evaluate CRS and coordinate operation definitions for exchanging referenced site information.",
       "potentialIntegrationPoints": [],
       "knownLimitations": null,
       "relatedModules": [
@@ -4928,18 +4934,20 @@
       "informationDomains": [
         "scheduling-execution"
       ],
-      "responsibleOrganization": null,
-      "officialUrl": null,
+      "responsibleOrganization": "Oracle",
+      "officialUrl": "https://docs.oracle.com/cd/F88968_01/English/admin/p6_pro_importing_exporting/export_projects_to_an_xer_file.htm",
       "specificationUrl": null,
       "repositoryUrl": null,
       "version": null,
       "publicationDate": null,
       "license": null,
       "standardizationStatus": null,
-      "sourceReferences": [],
-      "verificationStatus": "unverified",
-      "verificationDate": null,
-      "relevance": "Evaluate planning data, production methods or execution constraints.",
+      "sourceReferences": [
+        "https://docs.oracle.com/cd/F88968_01/English/admin/p6_pro_importing_exporting/export_projects_to_an_xer_file.htm"
+      ],
+      "verificationStatus": "source-checked",
+      "verificationDate": "2026-12-07",
+      "relevance": "Evaluate project export and scheduling metadata preservation.",
       "potentialIntegrationPoints": [],
       "knownLimitations": null,
       "relatedModules": [

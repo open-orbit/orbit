@@ -40,7 +40,8 @@
     "technology": "specification/technology.md",
     "referenceImplementations": "docs/reference-implementations.md",
     "geospatialUS": "docs/geospatial-us.md",
-    "changelog": "CHANGELOG.md"
+    "changelog": "CHANGELOG.md",
+    "pilot": "research/staging-area-pilot.md"
   },
   "registries": {
     "modules": {
@@ -81,6 +82,11 @@
     "roadmap": {
       "path": "docs/roadmap.json",
       "schema": "schemas/roadmap.schema.json",
+      "entrySchema": null
+    },
+    "coverage": {
+      "path": "research/coverage.json",
+      "schema": "schemas/coverage.schema.json",
       "entrySchema": null
     }
   },
@@ -133,6 +139,7 @@
   "schemaFiles": [
     "schemas/bibliography.schema.json",
     "schemas/conformance.schema.json",
+    "schemas/coverage.schema.json",
     "schemas/experimental-twin.schema.json",
     "schemas/manifest.schema.json",
     "schemas/modules.schema.json",

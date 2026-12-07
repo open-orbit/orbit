@@ -199,6 +199,7 @@ class Repository:
         if len(registries) != len(manifest["registries"]):
             return
 
+        coverage_path, coverage = registries.pop("coverage")
         ids = {key: self.check_ids(path, "entries", entries) for key, (path, entries) in registries.items()}
         references = {
             "modules": {"moduleDependencies": "modules"},
@@ -226,6 +227,22 @@ class Repository:
             path, entries = registries[key]
             for ident in dependency_cycles(entries, field):
                 self.report(path, "/entries", "dependency.cycle", f"Circular dependency at {ident}")
+
+        requirements = {entry["id"]: set(entry["standards"]) for entry in registries["requirements"][1]}
+        self.check_coverage(coverage_path, coverage, requirements)
+
+    def check_coverage(self, path, coverage, requirements):
+        seen = set()
+        for index, row in enumerate(coverage):
+            requirement, standard = row["requirement"], row["standard"]
+            pair = (requirement, standard)
+            location = f"/entries/{index}"
+            if pair in seen:
+                self.report(path, location, "id.duplicate", f"Duplicate coverage pair: {requirement}, {standard}")
+            seen.add(pair)
+            if standard not in requirements.get(requirement, set()):
+                self.report(path, location, "reference.unresolved",
+                            f"Coverage pair is missing from the requirement trace: {requirement}, {standard}")
 
     def fixture_errors(self, path, spec):
         diagnostics = self.schema_errors(path, spec["schema"])

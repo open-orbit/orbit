@@ -1,0 +1,67 @@
+{
+  "status": "pilot",
+  "entries": [
+    {
+      "requirement": "ORBIT-REQ-0001",
+      "standard": "ORBIT-STD-IFC-4-3",
+      "outcome": "partial",
+      "sourceReferences": [
+        "https://standards.buildingsmart.org/IFC/RELEASE/IFC4_3/HTML/lexical/IfcMapConversion.htm"
+      ],
+      "rationale": "IfcMapConversion describes a local engineering to map transformation.",
+      "verificationNeeded": "Confirm retained CRS, units and transform after exporter/importer round trip."
+    },
+    {
+      "requirement": "ORBIT-REQ-0001",
+      "standard": "ORBIT-STD-ISO-19111",
+      "outcome": "partial",
+      "sourceReferences": [
+        "https://www.iso.org/standard/74039.html"
+      ],
+      "rationale": "The published scope supports describing coordinate reference systems and coordinate operations, including for local sites.",
+      "verificationNeeded": "Verify source element identifiers and model revision can be linked to a CRS and operation without implicit defaults."
+    },
+    {
+      "requirement": "ORBIT-REQ-0002",
+      "standard": "ORBIT-STD-IFCTASK",
+      "outcome": "partial",
+      "sourceReferences": [
+        "https://standards.buildingsmart.org/IFC/RELEASE/IFC4_3/HTML/lexical/IfcTask.htm"
+      ],
+      "rationale": "IfcTask supplies an IFC work unit to use as one endpoint of a link.",
+      "verificationNeeded": "Verify that a receiving tool maintains the task identifier and resolves its element relationship."
+    },
+    {
+      "requirement": "ORBIT-REQ-0002",
+      "standard": "ORBIT-STD-IFC-4-3",
+      "outcome": "mapping-required",
+      "sourceReferences": [
+        "https://standards.buildingsmart.org/IFC/RELEASE/IFC4_3/HTML/lexical/IfcRelAssignsToProcess.htm"
+      ],
+      "rationale": "IFC can assign products to processes. Recognizable operation names depend on view or implementer agreements, and an external scheduler needs a crosswalk.",
+      "verificationNeeded": "Round trip two operations and verify type, endpoints and project-scoped foreign activity ID."
+    },
+    {
+      "requirement": "ORBIT-REQ-0003",
+      "standard": "ORBIT-STD-IFCWORKSCHEDULE",
+      "outcome": "partial",
+      "sourceReferences": [
+        "https://standards.buildingsmart.org/IFC/RELEASE/IFC4_3/HTML/lexical/IfcWorkSchedule.htm",
+        "https://standards.buildingsmart.org/IFC/RELEASE/IFC4_3/HTML/lexical/IfcTask.htm"
+      ],
+      "rationale": "IFC provides a schedule and task representation. Mapping separate source calendars and dependencies remains an exchange question.",
+      "verificationNeeded": "Check retained activity identifiers, precedence, lag and calendar exceptions with independent readers."
+    },
+    {
+      "requirement": "ORBIT-REQ-0003",
+      "standard": "ORBIT-STD-PRIMAVERA-XER",
+      "outcome": "mapping-required",
+      "sourceReferences": [
+        "https://docs.oracle.com/cd/F88968_01/English/admin/p6_pro_importing_exporting/export_projects_to_an_xer_file.htm",
+        "https://docs.oracle.com/cd/G48897_01/p6help/en/94026.htm"
+      ],
+      "rationale": "Oracle documents project transfer via XER and calendar handling in project import. This establishes vendor behavior for reviewed workflows.",
+      "verificationNeeded": "Verify the selected version and export settings with a small schedule. Record ID, dependency, lag and calendar losses."
+    }
+  ]
+}

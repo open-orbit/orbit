@@ -30,7 +30,8 @@
         "ORBIT-MOD-SCHEDULING"
       ],
       "standards": [
-        "ORBIT-STD-IFCTASK"
+        "ORBIT-STD-IFCTASK",
+        "ORBIT-STD-IFC-4-3"
       ]
     },
     {
@@ -46,7 +47,8 @@
       ],
       "standards": [
         "ORBIT-STD-PRIMAVERA-XER",
-        "ORBIT-STD-MICROSOFT-PROJECT-XML"
+        "ORBIT-STD-MICROSOFT-PROJECT-XML",
+        "ORBIT-STD-IFCWORKSCHEDULE"
       ]
     },
     {
