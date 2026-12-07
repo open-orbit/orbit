@@ -22,3 +22,5 @@ provenance for claims and comparisons.
 
 Start with the [staging-area pilot](staging-area-pilot.md) and its
 [machine-readable coverage matrix](coverage.json) for the first assessed scenario.
+The first [synthetic round-trip results](staging-area-results.md) record measured
+preservation and unresolved cases across the selected tooling.

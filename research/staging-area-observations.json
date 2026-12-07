@@ -1,0 +1,203 @@
+{
+  "crosswalk": {
+    "elementGuid": "0000000000000000000002",
+    "missing": {
+      "matches": 0,
+      "status": "missing"
+    },
+    "scoped": {
+      "activity": {
+        "projectKey": "staging-pilot",
+        "taskUid": "20"
+      },
+      "matches": 1,
+      "status": "resolved"
+    },
+    "unscoped": {
+      "matches": 2,
+      "status": "ambiguous"
+    }
+  },
+  "fixtureAxisOrder": [
+    "easting",
+    "northing",
+    "height"
+  ],
+  "ifc": {
+    "ifcopenshell-reading-web-ifc": {
+      "assignments": [
+        "DEL-20"
+      ],
+      "conversion": {
+        "crs": "EPSG:32618",
+        "mapUnit": "METRE",
+        "values": [
+          500000.0,
+          4500000.0,
+          100.0,
+          0.0,
+          1.0,
+          1.0
+        ]
+      },
+      "elementGuid": "0000000000000000000002",
+      "localPoint": [
+        3.0,
+        4.0,
+        2.0
+      ],
+      "localUnit": "METRE",
+      "projectGuid": "0000000000000000000001",
+      "schema": "IFC4X3_ADD2"
+    },
+    "ifcopenshell-source": {
+      "assignments": [
+        "DEL-20"
+      ],
+      "conversion": {
+        "crs": "EPSG:32618",
+        "mapUnit": "METRE",
+        "values": [
+          500000.0,
+          4500000.0,
+          100.0,
+          0.0,
+          1.0,
+          1.0
+        ]
+      },
+      "elementGuid": "0000000000000000000002",
+      "localPoint": [
+        3.0,
+        4.0,
+        2.0
+      ],
+      "localUnit": "METRE",
+      "projectGuid": "0000000000000000000001",
+      "schema": "IFC4X3_ADD2"
+    },
+    "web-ifc-reading-ifcopenshell": {
+      "assignments": [
+        "DEL-20"
+      ],
+      "conversion": {
+        "crs": "EPSG:32618",
+        "mapUnit": "METRE",
+        "values": [
+          500000,
+          4500000,
+          100,
+          0,
+          1,
+          1
+        ]
+      },
+      "elementGuid": "0000000000000000000002",
+      "localPoint": [
+        3,
+        4,
+        2
+      ],
+      "localUnit": "METRE",
+      "projectGuid": "0000000000000000000001",
+      "schema": "IFC4X3_ADD2"
+    },
+    "web-ifc-source": {
+      "assignments": [
+        "DEL-20"
+      ],
+      "conversion": {
+        "crs": "EPSG:32618",
+        "mapUnit": "METRE",
+        "values": [
+          500000,
+          4500000,
+          100,
+          0,
+          1,
+          1
+        ]
+      },
+      "elementGuid": "0000000000000000000002",
+      "localPoint": [
+        3,
+        4,
+        2
+      ],
+      "localUnit": "METRE",
+      "projectGuid": "0000000000000000000001",
+      "schema": "IFC4X3_ADD2"
+    }
+  },
+  "missingTransform": "unresolved",
+  "schedules": {
+    "mpxj-rewrite": {
+      "calendarUid": "1",
+      "exceptions": [
+        {
+          "from": "2026-12-08T00:00:00",
+          "to": "2026-12-08T23:59:59",
+          "working": false
+        }
+      ],
+      "predecessors": [
+        {
+          "lagFormat": "5",
+          "lagTenthsOfAMinute": 600,
+          "type": "1",
+          "uid": "10"
+        }
+      ],
+      "taskUid": "20"
+    },
+    "source": {
+      "calendarUid": "1",
+      "exceptions": [
+        {
+          "from": "2026-12-08T00:00:00",
+          "to": "2026-12-08T23:59:00",
+          "working": false
+        }
+      ],
+      "predecessors": [
+        {
+          "lagFormat": "5",
+          "lagTenthsOfAMinute": 600,
+          "type": "1",
+          "uid": "10"
+        }
+      ],
+      "taskUid": "20"
+    }
+  },
+  "sourceEvidence": {
+    "model": {
+      "file": "site.ifc",
+      "projectGuid": "0000000000000000000001",
+      "revision": "baseline-01",
+      "sha256": "71af96fadfd93f5c0f3465c98797aa7238aa4eb50559f6291024d0ecaccf2976",
+      "source": "synthetic-site-model"
+    },
+    "schedule": {
+      "file": "schedule.xml",
+      "projectKey": "staging-pilot",
+      "revision": "baseline-01",
+      "sha256": "aaf6b7834b26e1909aca35b5b9ce9defefc520febb0c8d896415409203a4bec9",
+      "source": "synthetic-installation-schedule"
+    }
+  },
+  "spatialResidualMetres": {
+    "ifcopenshell-reading-web-ifc": 0.0,
+    "ifcopenshell-source": 0.0,
+    "web-ifc-reading-ifcopenshell": 0.0,
+    "web-ifc-source": 0.0
+  },
+  "tools": {
+    "ifcopenshell": "0.9.0.post1",
+    "java": "21.0.13.1",
+    "mpxj": "16.10.0",
+    "node": "v23.11.0",
+    "python": "3.12.0",
+    "web-ifc": "0.0.81"
+  }
+}

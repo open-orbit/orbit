@@ -6,3 +6,8 @@ the experimental exchange. Only reviewed normative rules can support a future
 conformance claim for a profile or implementation.
 
 Run checks using [VALIDATION.md](../VALIDATION.md).
+
+The [staging-area pilot](../research/staging-area-results.md) provides experimental
+evidence for ORBIT-TEST-0001 through ORBIT-TEST-0003. The formal checks remain
+planned. Run the independent tool exercise with the
+[pilot runner](../tools/staging-pilot/README.md).

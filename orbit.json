@@ -41,7 +41,12 @@
     "referenceImplementations": "docs/reference-implementations.md",
     "geospatialUS": "docs/geospatial-us.md",
     "changelog": "CHANGELOG.md",
-    "pilot": "research/staging-area-pilot.md"
+    "pilot": "research/staging-area-pilot.md",
+    "pilotFixtures": "examples/staging-pilot/README.md",
+    "pilotRunner": "tools/staging-pilot/README.md",
+    "pilotResults": "research/staging-area-results.md",
+    "pilotObservations": "research/staging-area-observations.json",
+    "pilotWorkflow": ".github/workflows/staging-pilot.yml"
   },
   "registries": {
     "modules": {

@@ -19,7 +19,7 @@ MANIFEST = "orbit.json"
 MANIFEST_SCHEMA = "schemas/manifest.schema.json"
 SCHEMA_BASE = "https://example.invalid/orbit/schemas/"
 FORMAT_CHECKER = FormatChecker()
-SKIP = {".git", ".venv", "__pycache__"}
+SKIP = {".git", ".venv", ".venv-pilot", "__pycache__", "node_modules"}
 
 
 @dataclass(frozen=True)

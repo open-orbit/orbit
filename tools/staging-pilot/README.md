@@ -1,0 +1,25 @@
+# Run the staging-area pilot
+
+Repository contributors maintain this script for the fixed, synthetic
+[staging-area fixtures](../../examples/staging-pilot/README.md).
+Use Python 3.12, Node.js 22 or later, and a full JDK 21 with `JAVA_HOME`
+set. The Java distribution must include the extended character set module.
+
+From the repository root:
+
+```sh
+python3.12 -m venv .venv-pilot
+. .venv-pilot/bin/activate
+python -m pip install -r tools/staging-pilot/requirements.txt
+npm ci --prefix tools/staging-pilot --ignore-scripts
+python tools/staging-pilot/run.py
+```
+
+The command emits JSON and exits nonzero when a measurement or expected
+diagnostic differs. Pass `--output <new-directory>` to keep the rewritten IFC
+and schedule files. The source files remain the inputs for each run.
+
+The pilot has its own [CI workflow](../../.github/workflows/staging-pilot.yml).
+The standard repository checks in [VALIDATION.md](../../VALIDATION.md) require
+neither a Node installation nor a Java runtime. See the
+[results and scope](../../research/staging-area-results.md).

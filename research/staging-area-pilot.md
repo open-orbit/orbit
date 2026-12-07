@@ -1,6 +1,6 @@
 # Staging-area interoperability pilot
 
-Status: Proposed research protocol
+Status: Synthetic trial executed
 
 A site planner wants to locate a staging area and connect its model element to
 a scheduled delivery activity. Scope covers IFC and geospatial integration,
@@ -40,4 +40,6 @@ requirements are reproducible results and auditable provenance across the two re
    or the exchange design. One scenario cannot establish adoption or validate the
    overall research hypothesis.
 
-The trial needs fixtures, two readers and a reviewed measurement tolerance.
+The [executed trial and results](staging-area-results.md) use synthetic IFC and
+MSPDI fixtures. The 1 mm threshold is a numerical fixture tolerance. Field
+validation requires a separate tolerance agreed with a survey lead.

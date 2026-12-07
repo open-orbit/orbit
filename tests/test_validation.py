@@ -18,7 +18,7 @@ class RepositoryTests(unittest.TestCase):
         self.root = Path(temporary.name) / "repository"
         shutil.copytree(
             ROOT, self.root,
-            ignore=shutil.ignore_patterns(".git", ".venv", "__pycache__"),
+            ignore=shutil.ignore_patterns(".git", ".venv", ".venv-pilot", "__pycache__", "node_modules"),
         )
 
     def mutate(self, file, change):
