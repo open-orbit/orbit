@@ -1,17 +1,28 @@
 # ORBIT
 
-Open Representation of Built Information and Twins is a draft specification
-initiative for interoperable digital twins in the built environment.
-Construction execution planning is the first use case. The draft starts with
-a JSON record that gives a twin an identifier and a human-readable name.
+**Open Representation of Built Information and Twins**
 
-| Start here | Use it to |
+*A common language for digital twins in the built environment.*
+
+ORBIT is an initiative to develop an open, modular, JSON-first, vendor-neutral
+digital twin interoperability specification for the built environment. It aims
+to connect BIM, GIS, schedules, resources, observations and simulations across
+independent systems. The first research focus is construction execution planning
+and production control in the United States, with international applicability
+and the full built environment lifecycle in view.
+
+ORBIT is in bootstrap. The experimental exchange example and its tests are
+available for review. The Universal Core, modules and implementation profiles are
+proposals. Licensing is [open](decisions/ORBIT-ADR-0002.md).
+
+| Start with | Find |
 | --- | --- |
-| [AGENTS.md](AGENTS.md) | Find the editing and validation workflow |
-| [repository-index.json](repository-index.json) | Discover draft artifacts and fixture expectations programmatically |
-| [Draft specification](spec/twin-record.md) | Read the record requirements and scope |
-| [Decision records](decisions/README.md) | Track provisional choices and open decisions |
-| [Validation](VALIDATION.md) | Run the checks locally |
-
-The draft can change between commits. Licensing and publication are pending
-maintainer decisions.
+| [VISION.md](VISION.md) | Design principles and intended scope |
+| [AGENTS.md](AGENTS.md) | Instructions for coding and research agents |
+| [orbit.json](orbit.json) | Machine-readable project manifest and resource map |
+| [llms.txt](llms.txt) | Short reading list for LLMs |
+| [Experimental twin document](specification/core/experimental-exchange.md) | Schema, example and compatibility limits |
+| [VALIDATION.md](VALIDATION.md) | Setup, commands and diagnostic format |
+| [Research](research/README.md) | Hypothesis, bibliography and evaluation methodology |
+| [ROADMAP.md](ROADMAP.md) | Phases, dependencies and open questions |
+| [CONTRIBUTING.md](CONTRIBUTING.md) | How to propose and check changes |

@@ -1,0 +1,198 @@
+{
+  "manifestVersion": 1,
+  "project": {
+    "name": "ORBIT",
+    "fullName": "Open Representation of Built Information and Twins",
+    "tagline": "A common language for digital twins in the built environment.",
+    "description": "An open, modular, JSON-first, vendor-neutral digital twin interoperability specification for the built environment.",
+    "status": "bootstrap",
+    "repository": "https://github.com/open-orbit/orbit"
+  },
+  "entryPoints": {
+    "readme": "README.md",
+    "agents": "AGENTS.md",
+    "llms": "llms.txt",
+    "vision": "VISION.md",
+    "roadmap": "ROADMAP.md",
+    "glossary": "GLOSSARY.md",
+    "contribution": "CONTRIBUTING.md",
+    "governance": "GOVERNANCE.md",
+    "citation": "CITATION.cff",
+    "security": "SECURITY.md",
+    "validation": "VALIDATION.md",
+    "architecture": "docs/architecture.md",
+    "specification": "specification/README.md",
+    "modules": "specification/modules/README.md",
+    "profiles": "specification/profiles/README.md",
+    "semantics": "semantics/README.md",
+    "mappings": "mappings/README.md",
+    "registry": "registry/README.md",
+    "requirements": "requirements/README.md",
+    "useCases": "use-cases/README.md",
+    "research": "research/README.md",
+    "methodology": "research/methodology.md",
+    "decisions": "decisions/README.md",
+    "rfcs": "rfcs/README.md",
+    "conformance": "conformance/README.md",
+    "examples": "examples/README.md",
+    "sdk": "sdk/README.md",
+    "adapters": "adapters/README.md",
+    "technology": "specification/technology.md",
+    "referenceImplementations": "docs/reference-implementations.md",
+    "geospatialUS": "docs/geospatial-us.md",
+    "changelog": "CHANGELOG.md"
+  },
+  "registries": {
+    "modules": {
+      "path": "registry/modules.json",
+      "schema": "schemas/modules.schema.json",
+      "entrySchema": null
+    },
+    "standards": {
+      "path": "registry/standards.json",
+      "schema": "schemas/standards-registry.schema.json",
+      "entrySchema": "schemas/standard-entry.schema.json"
+    },
+    "profiles": {
+      "path": "specification/profiles/profiles.json",
+      "schema": "schemas/profiles.schema.json",
+      "entrySchema": null
+    },
+    "requirements": {
+      "path": "requirements/registry.json",
+      "schema": "schemas/requirements.schema.json",
+      "entrySchema": null
+    },
+    "useCases": {
+      "path": "use-cases/registry.json",
+      "schema": "schemas/use-cases.schema.json",
+      "entrySchema": null
+    },
+    "bibliography": {
+      "path": "research/bibliography.json",
+      "schema": "schemas/bibliography.schema.json",
+      "entrySchema": null
+    },
+    "conformance": {
+      "path": "conformance/traceability.json",
+      "schema": "schemas/conformance.schema.json",
+      "entrySchema": null
+    },
+    "roadmap": {
+      "path": "docs/roadmap.json",
+      "schema": "schemas/roadmap.schema.json",
+      "entrySchema": null
+    }
+  },
+  "specifications": [
+    {
+      "id": "twin-record",
+      "status": "draft",
+      "document": "specification/core/twin-record.md",
+      "schema": "schemas/twin-record.schema.json",
+      "check": "schema",
+      "fixtures": [
+        {
+          "path": "examples/staging-area.json",
+          "errors": []
+        },
+        {
+          "path": "examples/missing-id.json",
+          "errors": [
+            "schema.required"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "experimental-twin",
+      "status": "experimental",
+      "document": "specification/core/experimental-exchange.md",
+      "schema": "schemas/experimental-twin.schema.json",
+      "check": "twin-exchange",
+      "fixtures": [
+        {
+          "path": "examples/experimental-staging-area.json",
+          "errors": []
+        },
+        {
+          "path": "examples/experimental-missing-version.json",
+          "errors": [
+            "schema.required"
+          ]
+        },
+        {
+          "path": "examples/experimental-unresolved-entity.json",
+          "errors": [
+            "reference.unresolved"
+          ]
+        }
+      ]
+    }
+  ],
+  "schemaFiles": [
+    "schemas/bibliography.schema.json",
+    "schemas/conformance.schema.json",
+    "schemas/experimental-twin.schema.json",
+    "schemas/manifest.schema.json",
+    "schemas/modules.schema.json",
+    "schemas/profiles.schema.json",
+    "schemas/requirements.schema.json",
+    "schemas/roadmap.schema.json",
+    "schemas/standard-entry.schema.json",
+    "schemas/standards-registry.schema.json",
+    "schemas/twin-record.schema.json",
+    "schemas/use-cases.schema.json"
+  ],
+  "decisions": [
+    {
+      "id": "ORBIT-ADR-0001",
+      "status": "proposed",
+      "path": "decisions/ORBIT-ADR-0001.md"
+    },
+    {
+      "id": "ORBIT-ADR-0002",
+      "status": "open",
+      "path": "decisions/ORBIT-ADR-0002.md"
+    },
+    {
+      "id": "ORBIT-ADR-0003",
+      "status": "proposed",
+      "path": "decisions/ORBIT-ADR-0003.md"
+    },
+    {
+      "id": "ORBIT-ADR-0004",
+      "status": "proposed",
+      "path": "decisions/ORBIT-ADR-0004.md"
+    },
+    {
+      "id": "ORBIT-ADR-0005",
+      "status": "proposed",
+      "path": "decisions/ORBIT-ADR-0005.md"
+    },
+    {
+      "id": "ORBIT-ADR-0006",
+      "status": "proposed",
+      "path": "decisions/ORBIT-ADR-0006.md"
+    },
+    {
+      "id": "ORBIT-ADR-0007",
+      "status": "proposed",
+      "path": "decisions/ORBIT-ADR-0007.md"
+    },
+    {
+      "id": "ORBIT-ADR-0008",
+      "status": "proposed",
+      "path": "decisions/ORBIT-ADR-0008.md"
+    }
+  ],
+  "validation": {
+    "command": "python tools/check.py",
+    "script": "tools/check.py",
+    "diagnosticsCommand": "python tools/validate.py --format json",
+    "diagnosticsScript": "tools/validate.py",
+    "requirements": "tools/requirements.txt",
+    "tests": "tests/README.md",
+    "workflow": ".github/workflows/validate.yml"
+  }
+}

@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "Please cite this repository as a draft and include the commit you used."
+type: software
+title: "ORBIT: Open Representation of Built Information and Twins"
+authors:
+  - name: "ORBIT project"
+repository-code: "https://github.com/open-orbit/orbit"

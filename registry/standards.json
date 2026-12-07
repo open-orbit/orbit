@@ -1,0 +1,6146 @@
+{
+  "entries": [
+    {
+      "id": "ORBIT-STD-3D-TILES",
+      "name": "3D Tiles",
+      "abbreviation": null,
+      "category": "specification",
+      "informationDomains": [
+        "geospatial"
+      ],
+      "responsibleOrganization": "Open Geospatial Consortium",
+      "officialUrl": "https://www.ogc.org/standards/3dtiles/",
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": "OGC standard",
+      "sourceReferences": [
+        "https://www.ogc.org/standards/3dtiles/"
+      ],
+      "verificationStatus": "source-checked",
+      "verificationDate": "2026-12-07",
+      "relevance": "Evaluate links to streamed 3D geospatial content.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SPATIAL"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-AACE",
+      "name": "AACE",
+      "abbreviation": null,
+      "category": "organization",
+      "informationDomains": [
+        "united-states"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Investigate US-specific applicability, guidance or sources.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SPATIAL"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-AACE-RECOMMENDED-PRACTICES",
+      "name": "AACE Recommended Practices",
+      "abbreviation": null,
+      "category": "unknown",
+      "informationDomains": [
+        "scheduling-execution"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate planning data, production methods or execution constraints.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-EXECUTION"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-AASHTO",
+      "name": "AASHTO",
+      "abbreviation": null,
+      "category": "organization",
+      "informationDomains": [
+        "united-states"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Investigate US-specific applicability, guidance or sources.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SPATIAL"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-AASX",
+      "name": "AASX",
+      "abbreviation": null,
+      "category": "specification",
+      "informationDomains": [
+        "exchange-foundation"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate use in interoperable exchange, validation or packaging.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-ADVANCED-WORK-PACKAGING",
+      "name": "Advanced Work Packaging",
+      "abbreviation": null,
+      "category": "methodology",
+      "informationDomains": [
+        "scheduling-execution"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate planning data, production methods or execution constraints.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-EXECUTION"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-AGENT-BASED-MODELING",
+      "name": "Agent-Based Modeling",
+      "abbreviation": null,
+      "category": "methodology",
+      "informationDomains": [
+        "simulation-optimization"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate scenario representation or reproducible simulation.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SIMULATION"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-ALICE-TECHNOLOGIES",
+      "name": "ALICE Technologies",
+      "abbreviation": null,
+      "category": "software-platform",
+      "informationDomains": [
+        "software"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-AMQP",
+      "name": "AMQP",
+      "abbreviation": null,
+      "category": "protocol",
+      "informationDomains": [
+        "iot-state"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate event, device or state exchange.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-IOT"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-ASCE",
+      "name": "ASCE",
+      "abbreviation": null,
+      "category": "organization",
+      "informationDomains": [
+        "united-states"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Investigate US-specific applicability, guidance or sources.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SPATIAL"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-ASHRAE-223",
+      "name": "ASHRAE 223",
+      "abbreviation": null,
+      "category": "formal-standard",
+      "informationDomains": [
+        "semantics"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate shared terminology, constraint or provenance representation.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-ASHVIN",
+      "name": "ASHVIN",
+      "abbreviation": null,
+      "category": "research-initiative",
+      "informationDomains": [
+        "digital-twin-research"
+      ],
+      "responsibleOrganization": "European Commission (CORDIS)",
+      "officialUrl": "https://cordis.europa.eu/project/id/958161",
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [
+        "https://cordis.europa.eu/project/id/958161"
+      ],
+      "verificationStatus": "source-checked",
+      "verificationDate": "2026-12-07",
+      "relevance": "Review construction monitoring, simulation and digital twin validation.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-ASSET-ADMINISTRATION-SHELL",
+      "name": "Asset Administration Shell",
+      "abbreviation": null,
+      "category": "specification",
+      "informationDomains": [
+        "resources-logistics",
+        "manufacturing-twins"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate resource identity, classification or movement.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-RESOURCES",
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-ASTA-POWERPROJECT",
+      "name": "Asta Powerproject",
+      "abbreviation": null,
+      "category": "software-platform",
+      "informationDomains": [
+        "software"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-ASTM-E57",
+      "name": "ASTM E57",
+      "abbreviation": null,
+      "category": "formal-standard",
+      "informationDomains": [
+        "reality-capture"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate observation metadata, capture data or evidence links.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-OBSERVATIONS"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-ASYNCAPI",
+      "name": "AsyncAPI",
+      "abbreviation": null,
+      "category": "specification",
+      "informationDomains": [
+        "exchange-foundation"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate use in interoperable exchange, validation or packaging.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-AUTODESK-CONSTRUCTION-CLOUD",
+      "name": "Autodesk Construction Cloud",
+      "abbreviation": null,
+      "category": "software-platform",
+      "informationDomains": [
+        "software"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-AUTODESK-TANDEM",
+      "name": "Autodesk Tandem",
+      "abbreviation": null,
+      "category": "software-platform",
+      "informationDomains": [
+        "software"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-AUTOMATIONML",
+      "name": "AutomationML",
+      "abbreviation": null,
+      "category": "specification",
+      "informationDomains": [
+        "manufacturing-twins"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Compare manufacturing twin approaches with construction needs.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-BABYLON-JS",
+      "name": "Babylon.js",
+      "abbreviation": null,
+      "category": "open-source-implementation",
+      "informationDomains": [
+        "software"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-BACNET",
+      "name": "BACnet",
+      "abbreviation": null,
+      "category": "protocol",
+      "informationDomains": [
+        "iot-state"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate event, device or state exchange.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-IOT"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-BAGIT",
+      "name": "BagIt",
+      "abbreviation": null,
+      "category": "specification",
+      "informationDomains": [
+        "exchange-foundation"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate use in interoperable exchange, validation or packaging.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-BCF",
+      "name": "BCF",
+      "abbreviation": null,
+      "category": "specification",
+      "informationDomains": [
+        "information-management"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate information requirements, document exchange or classification.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-DOCUMENTS"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-BENTLEY-ITWIN",
+      "name": "Bentley iTwin",
+      "abbreviation": null,
+      "category": "software-platform",
+      "informationDomains": [
+        "software"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-BEO",
+      "name": "BEO",
+      "abbreviation": null,
+      "category": "ontology",
+      "informationDomains": [
+        "semantics"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate shared terminology, constraint or provenance representation.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-BIM-EXECUTION-PLANNING",
+      "name": "BIM Execution Planning",
+      "abbreviation": null,
+      "category": "methodology",
+      "informationDomains": [
+        "united-states"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Investigate US-specific applicability, guidance or sources.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SPATIAL"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-BIM2TWIN",
+      "name": "BIM2TWIN",
+      "abbreviation": null,
+      "category": "research-initiative",
+      "informationDomains": [
+        "digital-twin-research"
+      ],
+      "responsibleOrganization": "European Commission (CORDIS)",
+      "officialUrl": "https://cordis.europa.eu/project/id/958398",
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [
+        "https://cordis.europa.eu/project/id/958398"
+      ],
+      "verificationStatus": "source-checked",
+      "verificationDate": "2026-12-07",
+      "relevance": "Compare construction production and digital twin platform scope.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-BONSAI",
+      "name": "Bonsai",
+      "abbreviation": null,
+      "category": "open-source-implementation",
+      "informationDomains": [
+        "software"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-BOT",
+      "name": "BOT",
+      "abbreviation": null,
+      "category": "ontology",
+      "informationDomains": [
+        "semantics"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate shared terminology, constraint or provenance representation.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-BPMN",
+      "name": "BPMN",
+      "abbreviation": null,
+      "category": "specification",
+      "informationDomains": [
+        "scheduling-execution"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate planning data, production methods or execution constraints.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-EXECUTION"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-BPO",
+      "name": "BPO",
+      "abbreviation": null,
+      "category": "ontology",
+      "informationDomains": [
+        "semantics"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate shared terminology, constraint or provenance representation.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-BRICK-SCHEMA",
+      "name": "Brick Schema",
+      "abbreviation": null,
+      "category": "ontology",
+      "informationDomains": [
+        "semantics"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate shared terminology, constraint or provenance representation.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-BSDD",
+      "name": "bSDD",
+      "abbreviation": null,
+      "category": "unknown",
+      "informationDomains": [
+        "information-management"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate information requirements, document exchange or classification.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-DOCUMENTS"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-BUILDING-DIGITAL-TWIN-ASSOCIATION",
+      "name": "Building Digital Twin Association",
+      "abbreviation": null,
+      "category": "organization",
+      "informationDomains": [
+        "digital-twin-research"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Compare scope, evaluation evidence and interoperability mechanisms.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-BUILDINGSMART-USA",
+      "name": "buildingSMART USA",
+      "abbreviation": null,
+      "category": "organization",
+      "informationDomains": [
+        "united-states"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Investigate US-specific applicability, guidance or sources.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SPATIAL"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-BUILDOTS",
+      "name": "Buildots",
+      "abbreviation": null,
+      "category": "software-platform",
+      "informationDomains": [
+        "software"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-CESIUM-ION",
+      "name": "Cesium ion",
+      "abbreviation": null,
+      "category": "software-platform",
+      "informationDomains": [
+        "software"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-CESIUMJS",
+      "name": "CesiumJS",
+      "abbreviation": null,
+      "category": "open-source-implementation",
+      "informationDomains": [
+        "software"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-CITYGML",
+      "name": "CityGML",
+      "abbreviation": null,
+      "category": "specification",
+      "informationDomains": [
+        "geospatial"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate georeferencing, feature exchange and spatial representations.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SPATIAL"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-CITYJSON",
+      "name": "CityJSON",
+      "abbreviation": null,
+      "category": "specification",
+      "informationDomains": [
+        "geospatial"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate georeferencing, feature exchange and spatial representations.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SPATIAL"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-CLOUD-OPTIMIZED-GEOTIFF",
+      "name": "Cloud Optimized GeoTIFF",
+      "abbreviation": null,
+      "category": "exchange-format",
+      "informationDomains": [
+        "geospatial"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate georeferencing, feature exchange and spatial representations.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SPATIAL"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-CLOUDEVENTS",
+      "name": "CloudEvents",
+      "abbreviation": null,
+      "category": "specification",
+      "informationDomains": [
+        "iot-state"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate event, device or state exchange.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-IOT"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-COBIE",
+      "name": "COBie",
+      "abbreviation": null,
+      "category": "specification",
+      "informationDomains": [
+        "information-management"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate information requirements, document exchange or classification.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-DOCUMENTS"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-COGITO",
+      "name": "COGITO",
+      "abbreviation": null,
+      "category": "research-initiative",
+      "informationDomains": [
+        "digital-twin-research"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Compare scope, evaluation evidence and interoperability mechanisms.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-CONSLAM",
+      "name": "ConSLAM",
+      "abbreviation": null,
+      "category": "research-initiative",
+      "informationDomains": [
+        "digital-twin-research"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Compare scope, evaluation evidence and interoperability mechanisms.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-CONSTRAINT-PROGRAMMING",
+      "name": "Constraint Programming",
+      "abbreviation": null,
+      "category": "methodology",
+      "informationDomains": [
+        "simulation-optimization"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate scenario representation or reproducible simulation.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SIMULATION"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-CONSTRUCTION-INDUSTRY-INSTITUTE",
+      "name": "Construction Industry Institute",
+      "abbreviation": null,
+      "category": "organization",
+      "informationDomains": [
+        "united-states"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Investigate US-specific applicability, guidance or sources.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SPATIAL"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-COORDINATE-EPOCHS",
+      "name": "Coordinate epochs",
+      "abbreviation": null,
+      "category": "unknown",
+      "informationDomains": [
+        "united-states-geospatial"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate US reference frame, epoch, vertical datum or unit handling.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SPATIAL"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-COPC",
+      "name": "COPC",
+      "abbreviation": null,
+      "category": "exchange-format",
+      "informationDomains": [
+        "reality-capture"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate observation metadata, capture data or evidence links.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-OBSERVATIONS"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-CPM",
+      "name": "CPM",
+      "abbreviation": null,
+      "category": "methodology",
+      "informationDomains": [
+        "scheduling-execution"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate planning data, production methods or execution constraints.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-EXECUTION"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-CSI",
+      "name": "CSI",
+      "abbreviation": null,
+      "category": "organization",
+      "informationDomains": [
+        "united-states"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Investigate US-specific applicability, guidance or sources.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SPATIAL"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-CSITE",
+      "name": "cSite ontology for production control of construction sites",
+      "abbreviation": null,
+      "category": "ontology",
+      "informationDomains": [
+        "semantics",
+        "digital-twin-research"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": "https://repository.tudelft.nl/record/uuid%3Aae96d76b-cae1-4ce4-847b-0d046b580b5a",
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [
+        "https://repository.tudelft.nl/record/uuid%3Aae96d76b-cae1-4ce4-847b-0d046b580b5a"
+      ],
+      "verificationStatus": "source-checked",
+      "verificationDate": "2026-12-07",
+      "relevance": "Compare its production control vocabulary and competency coverage.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-DECK-GL",
+      "name": "deck.gl",
+      "abbreviation": null,
+      "category": "open-source-implementation",
+      "informationDomains": [
+        "software"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-DGN",
+      "name": "DGN",
+      "abbreviation": null,
+      "category": "exchange-format",
+      "informationDomains": [
+        "bim-geometry"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate external asset and geometry representations.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-GEOMETRY"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-DICON",
+      "name": "Digital Construction Ontologies",
+      "abbreviation": null,
+      "category": "ontology",
+      "informationDomains": [
+        "semantics",
+        "digital-twin-research"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": "https://digitalconstruction.github.io/Entities/index-en.html",
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [
+        "https://digitalconstruction.github.io/Entities/index-en.html"
+      ],
+      "verificationStatus": "source-checked",
+      "verificationDate": "2026-12-07",
+      "relevance": "Compare entity and process ontology scope.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-DIGITAL-THREAD",
+      "name": "Digital Thread",
+      "abbreviation": null,
+      "category": "methodology",
+      "informationDomains": [
+        "manufacturing-twins"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Compare manufacturing twin approaches with construction needs.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-DIGITAL-TWIN-COMPOSITION",
+      "name": "Digital Twin Composition",
+      "abbreviation": null,
+      "category": "methodology",
+      "informationDomains": [
+        "manufacturing-twins"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Compare manufacturing twin approaches with construction needs.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-DIGITAL-TWIN-CONSORTIUM",
+      "name": "Digital Twin Consortium",
+      "abbreviation": null,
+      "category": "organization",
+      "informationDomains": [
+        "digital-twin-research"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Compare scope, evaluation evidence and interoperability mechanisms.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-DIGITAL-TWIN-CONSTRUCTION",
+      "name": "Digital Twin Construction",
+      "abbreviation": null,
+      "category": "research-initiative",
+      "informationDomains": [
+        "digital-twin-research"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Compare scope, evaluation evidence and interoperability mechanisms.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-DISCRETE-EVENT-SIMULATION",
+      "name": "Discrete Event Simulation",
+      "abbreviation": null,
+      "category": "methodology",
+      "informationDomains": [
+        "simulation-optimization"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate scenario representation or reproducible simulation.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SIMULATION"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-DOXEL",
+      "name": "Doxel",
+      "abbreviation": null,
+      "category": "software-platform",
+      "informationDomains": [
+        "software"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-DRONEDEPLOY",
+      "name": "DroneDeploy",
+      "abbreviation": null,
+      "category": "software-platform",
+      "informationDomains": [
+        "software"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-DTC-ONTOLOGY",
+      "name": "DTC Ontology",
+      "abbreviation": null,
+      "category": "ontology",
+      "informationDomains": [
+        "semantics"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate shared terminology, constraint or provenance representation.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-DTDL",
+      "name": "DTDL",
+      "abbreviation": null,
+      "category": "specification",
+      "informationDomains": [
+        "iot-state"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate event, device or state exchange.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-IOT"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-DWG",
+      "name": "DWG",
+      "abbreviation": null,
+      "category": "exchange-format",
+      "informationDomains": [
+        "bim-geometry"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate external asset and geometry representations.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-GEOMETRY"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-DXF",
+      "name": "DXF",
+      "abbreviation": null,
+      "category": "exchange-format",
+      "informationDomains": [
+        "bim-geometry"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate external asset and geometry representations.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-GEOMETRY"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-EARNED-VALUE-MANAGEMENT",
+      "name": "Earned Value Management",
+      "abbreviation": null,
+      "category": "methodology",
+      "informationDomains": [
+        "scheduling-execution"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate planning data, production methods or execution constraints.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-EXECUTION"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-ECLASS",
+      "name": "ECLASS",
+      "abbreviation": null,
+      "category": "classification",
+      "informationDomains": [
+        "resources-logistics"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate resource identity, classification or movement.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-RESOURCES"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-ECLIPSE-BASYX",
+      "name": "Eclipse BaSyx",
+      "abbreviation": null,
+      "category": "open-source-implementation",
+      "informationDomains": [
+        "iot-state"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate event, device or state exchange.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-IOT"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-ECLIPSE-DITTO",
+      "name": "Eclipse Ditto",
+      "abbreviation": null,
+      "category": "open-source-implementation",
+      "informationDomains": [
+        "iot-state"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate event, device or state exchange.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-IOT"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-EN-18162",
+      "name": "EN 18162",
+      "abbreviation": null,
+      "category": "formal-standard",
+      "informationDomains": [
+        "digital-twin-research"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Compare scope, evaluation evidence and interoperability mechanisms.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-EPSG",
+      "name": "EPSG",
+      "abbreviation": null,
+      "category": "unknown",
+      "informationDomains": [
+        "geospatial"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate georeferencing, feature exchange and spatial representations.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SPATIAL"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-ESRI-ARCGIS",
+      "name": "Esri ArcGIS",
+      "abbreviation": null,
+      "category": "software-platform",
+      "informationDomains": [
+        "software"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-ETIM",
+      "name": "ETIM",
+      "abbreviation": null,
+      "category": "classification",
+      "informationDomains": [
+        "resources-logistics"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate resource identity, classification or movement.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-RESOURCES"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-EXIF",
+      "name": "EXIF",
+      "abbreviation": null,
+      "category": "specification",
+      "informationDomains": [
+        "reality-capture"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate observation metadata, capture data or evidence links.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-OBSERVATIONS"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-FHWA",
+      "name": "FHWA",
+      "abbreviation": null,
+      "category": "organization",
+      "informationDomains": [
+        "united-states"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Investigate US-specific applicability, guidance or sources.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SPATIAL"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-FIWARE",
+      "name": "FIWARE",
+      "abbreviation": null,
+      "category": "open-source-implementation",
+      "informationDomains": [
+        "iot-state"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate event, device or state exchange.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-IOT"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-FMI",
+      "name": "FMI",
+      "abbreviation": null,
+      "category": "specification",
+      "informationDomains": [
+        "simulation-optimization"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate scenario representation or reproducible simulation.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SIMULATION"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-FMU",
+      "name": "FMU",
+      "abbreviation": null,
+      "category": "exchange-format",
+      "informationDomains": [
+        "simulation-optimization"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate scenario representation or reproducible simulation.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SIMULATION"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-GDAL",
+      "name": "GDAL",
+      "abbreviation": null,
+      "category": "open-source-implementation",
+      "informationDomains": [
+        "software"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-GEMINI-PRINCIPLES",
+      "name": "Gemini Principles",
+      "abbreviation": null,
+      "category": "specification",
+      "informationDomains": [
+        "digital-twin-research"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Compare scope, evaluation evidence and interoperability mechanisms.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-GEOJSON",
+      "name": "GeoJSON",
+      "abbreviation": null,
+      "category": "exchange-format",
+      "informationDomains": [
+        "geospatial"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate georeferencing, feature exchange and spatial representations.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SPATIAL"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-GEOPACKAGE",
+      "name": "GeoPackage",
+      "abbreviation": null,
+      "category": "exchange-format",
+      "informationDomains": [
+        "geospatial"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate georeferencing, feature exchange and spatial representations.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SPATIAL"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-GEOPOSE",
+      "name": "GeoPose",
+      "abbreviation": null,
+      "category": "specification",
+      "informationDomains": [
+        "geospatial"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate georeferencing, feature exchange and spatial representations.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SPATIAL"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-GEOSPARQL",
+      "name": "GeoSPARQL",
+      "abbreviation": null,
+      "category": "specification",
+      "informationDomains": [
+        "geospatial"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate georeferencing, feature exchange and spatial representations.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SPATIAL"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-GEOTIFF",
+      "name": "GeoTIFF",
+      "abbreviation": null,
+      "category": "exchange-format",
+      "informationDomains": [
+        "geospatial"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate georeferencing, feature exchange and spatial representations.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SPATIAL"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-GLB",
+      "name": "GLB",
+      "abbreviation": null,
+      "category": "exchange-format",
+      "informationDomains": [
+        "bim-geometry"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate external asset and geometry representations.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-GEOMETRY"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-GLTF",
+      "name": "glTF",
+      "abbreviation": null,
+      "category": "exchange-format",
+      "informationDomains": [
+        "bim-geometry"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate external asset and geometry representations.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-GEOMETRY"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-GS1-EPCIS",
+      "name": "GS1 EPCIS",
+      "abbreviation": null,
+      "category": "specification",
+      "informationDomains": [
+        "resources-logistics"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate resource identity, classification or movement.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-RESOURCES"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-GS1-IDENTIFIERS",
+      "name": "GS1 identifiers",
+      "abbreviation": null,
+      "category": "standard-component",
+      "informationDomains": [
+        "resources-logistics"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate resource identity, classification or movement.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-RESOURCES"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-HLA",
+      "name": "HLA",
+      "abbreviation": null,
+      "category": "specification",
+      "informationDomains": [
+        "simulation-optimization"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate scenario representation or reproducible simulation.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SIMULATION"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-I3S",
+      "name": "I3S",
+      "abbreviation": null,
+      "category": "specification",
+      "informationDomains": [
+        "geospatial"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate georeferencing, feature exchange and spatial representations.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SPATIAL"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-IDM",
+      "name": "IDM",
+      "abbreviation": null,
+      "category": "specification",
+      "informationDomains": [
+        "information-management"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate information requirements, document exchange or classification.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-DOCUMENTS"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-IDS",
+      "name": "IDS",
+      "abbreviation": null,
+      "category": "specification",
+      "informationDomains": [
+        "information-management"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate information requirements, document exchange or classification.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-DOCUMENTS"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-IEC-62264",
+      "name": "IEC 62264",
+      "abbreviation": null,
+      "category": "formal-standard",
+      "informationDomains": [
+        "manufacturing-twins"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Compare manufacturing twin approaches with construction needs.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-IEEE-1516",
+      "name": "IEEE 1516",
+      "abbreviation": null,
+      "category": "formal-standard",
+      "informationDomains": [
+        "simulation-optimization"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate scenario representation or reproducible simulation.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SIMULATION"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-IFC",
+      "name": "Industry Foundation Classes",
+      "abbreviation": "IFC",
+      "category": "formal-standard",
+      "informationDomains": [
+        "bim-geometry"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate external asset and geometry representations.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-GEOMETRY"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-IFC-4-3",
+      "name": "Industry Foundation Classes 4.3",
+      "abbreviation": "IFC",
+      "category": "formal-standard",
+      "informationDomains": [
+        "bim-geometry"
+      ],
+      "responsibleOrganization": "buildingSMART International",
+      "officialUrl": "https://standards.buildingsmart.org/IFC/RELEASE/IFC4_3/",
+      "specificationUrl": "https://standards.buildingsmart.org/IFC/RELEASE/IFC4_3/",
+      "repositoryUrl": null,
+      "version": "4.3.2.0",
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [
+        "https://standards.buildingsmart.org/IFC/RELEASE/IFC4_3/"
+      ],
+      "verificationStatus": "source-checked",
+      "verificationDate": "2026-12-07",
+      "relevance": "Investigate asset, process and resource entity links.",
+      "potentialIntegrationPoints": [
+        "Link to model entities and source versions."
+      ],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-GEOMETRY"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-IFC-PROCESS",
+      "name": "IFC Process",
+      "abbreviation": null,
+      "category": "standard-component",
+      "informationDomains": [
+        "scheduling-execution"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate planning data, production methods or execution constraints.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-EXECUTION"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-IFC-RESOURCES",
+      "name": "IFC Resources",
+      "abbreviation": null,
+      "category": "standard-component",
+      "informationDomains": [
+        "resources-logistics"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate resource identity, classification or movement.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-RESOURCES"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-IFCJSON",
+      "name": "ifcJSON",
+      "abbreviation": null,
+      "category": "exchange-format",
+      "informationDomains": [
+        "bim-geometry"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate external asset and geometry representations.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-GEOMETRY"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-IFCOPENSHELL",
+      "name": "IfcOpenShell",
+      "abbreviation": null,
+      "category": "open-source-implementation",
+      "informationDomains": [
+        "software"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-IFCOWL",
+      "name": "ifcOWL",
+      "abbreviation": null,
+      "category": "ontology",
+      "informationDomains": [
+        "bim-geometry"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate external asset and geometry representations.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-GEOMETRY"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-IFCTASK",
+      "name": "IfcTask",
+      "abbreviation": null,
+      "category": "standard-component",
+      "informationDomains": [
+        "scheduling-execution"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate planning data, production methods or execution constraints.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-EXECUTION"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-IFCWORKSCHEDULE",
+      "name": "IfcWorkSchedule",
+      "abbreviation": null,
+      "category": "standard-component",
+      "informationDomains": [
+        "scheduling-execution"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate planning data, production methods or execution constraints.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-EXECUTION"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-INDOORGML",
+      "name": "IndoorGML",
+      "abbreviation": null,
+      "category": "specification",
+      "informationDomains": [
+        "geospatial"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate georeferencing, feature exchange and spatial representations.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SPATIAL"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-INEIGHT",
+      "name": "InEight",
+      "abbreviation": null,
+      "category": "software-platform",
+      "informationDomains": [
+        "software"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-INFRAGML",
+      "name": "InfraGML",
+      "abbreviation": null,
+      "category": "specification",
+      "informationDomains": [
+        "geospatial"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate georeferencing, feature exchange and spatial representations.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SPATIAL"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-INTERNATIONAL-FOOT",
+      "name": "International foot",
+      "abbreviation": null,
+      "category": "unit",
+      "informationDomains": [
+        "united-states-geospatial"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate US reference frame, epoch, vertical datum or unit handling.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SPATIAL"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-ISA-88",
+      "name": "ISA-88",
+      "abbreviation": null,
+      "category": "specification",
+      "informationDomains": [
+        "manufacturing-twins"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Compare manufacturing twin approaches with construction needs.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-ISA-95",
+      "name": "ISA-95",
+      "abbreviation": null,
+      "category": "specification",
+      "informationDomains": [
+        "manufacturing-twins"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Compare manufacturing twin approaches with construction needs.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-ISO-12006",
+      "name": "ISO 12006",
+      "abbreviation": null,
+      "category": "formal-standard",
+      "informationDomains": [
+        "information-management"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate information requirements, document exchange or classification.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-DOCUMENTS"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-ISO-15143-3-AEMP",
+      "name": "ISO 15143-3/AEMP",
+      "abbreviation": null,
+      "category": "formal-standard",
+      "informationDomains": [
+        "resources-logistics"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate resource identity, classification or movement.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-RESOURCES"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-ISO-19111",
+      "name": "ISO 19111",
+      "abbreviation": null,
+      "category": "formal-standard",
+      "informationDomains": [
+        "geospatial"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate georeferencing, feature exchange and spatial representations.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SPATIAL"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-ISO-19650",
+      "name": "ISO 19650",
+      "abbreviation": null,
+      "category": "formal-standard",
+      "informationDomains": [
+        "information-management"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate information requirements, document exchange or classification.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-DOCUMENTS"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-ISO-21597-ICDD",
+      "name": "ISO 21597/ICDD",
+      "abbreviation": null,
+      "category": "formal-standard",
+      "informationDomains": [
+        "information-management"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate information requirements, document exchange or classification.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-DOCUMENTS"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-ISO-23247",
+      "name": "Automation systems and integration — Digital twin framework for manufacturing",
+      "abbreviation": null,
+      "category": "formal-standard",
+      "informationDomains": [
+        "manufacturing-twins"
+      ],
+      "responsibleOrganization": "International Organization for Standardization",
+      "officialUrl": "https://www.iso.org/standard/75066.html",
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": "ISO standard series",
+      "sourceReferences": [
+        "https://www.iso.org/standard/75066.html"
+      ],
+      "verificationStatus": "source-checked",
+      "verificationDate": "2026-12-07",
+      "relevance": "Compare the manufacturing digital twin framework with construction requirements.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-ISO-23386",
+      "name": "ISO 23386",
+      "abbreviation": null,
+      "category": "formal-standard",
+      "informationDomains": [
+        "information-management"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate information requirements, document exchange or classification.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-DOCUMENTS"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-ISO-23387",
+      "name": "ISO 23387",
+      "abbreviation": null,
+      "category": "formal-standard",
+      "informationDomains": [
+        "information-management"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate information requirements, document exchange or classification.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-DOCUMENTS"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-ISO-7817-1",
+      "name": "ISO 7817-1",
+      "abbreviation": null,
+      "category": "formal-standard",
+      "informationDomains": [
+        "information-management"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate information requirements, document exchange or classification.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-DOCUMENTS"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-ISO-IEC-30173",
+      "name": "ISO/IEC 30173",
+      "abbreviation": null,
+      "category": "formal-standard",
+      "informationDomains": [
+        "digital-twin-research"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Compare scope, evaluation evidence and interoperability mechanisms.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-JSON-FG",
+      "name": "JSON-FG",
+      "abbreviation": null,
+      "category": "specification",
+      "informationDomains": [
+        "geospatial"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate georeferencing, feature exchange and spatial representations.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SPATIAL"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-JSON-LD-1-1",
+      "name": "JSON-LD 1.1",
+      "abbreviation": "JSON-LD",
+      "category": "specification",
+      "informationDomains": [
+        "exchange-foundation"
+      ],
+      "responsibleOrganization": "W3C",
+      "officialUrl": "https://www.w3.org/TR/json-ld11/",
+      "specificationUrl": "https://www.w3.org/TR/json-ld11/",
+      "repositoryUrl": null,
+      "version": "1.1",
+      "publicationDate": "2020-07-16",
+      "license": null,
+      "standardizationStatus": "W3C Recommendation",
+      "sourceReferences": [
+        "https://www.w3.org/TR/json-ld11/"
+      ],
+      "verificationStatus": "source-checked",
+      "verificationDate": "2026-12-07",
+      "relevance": "Evaluate contexts for exchanging linked data.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-JSON-PATCH",
+      "name": "JSON Patch",
+      "abbreviation": null,
+      "category": "specification",
+      "informationDomains": [
+        "exchange-foundation"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate use in interoperable exchange, validation or packaging.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-JSON-SCHEMA-DRAFT-2020-12",
+      "name": "JSON Schema Draft 2020-12",
+      "abbreviation": null,
+      "category": "specification",
+      "informationDomains": [
+        "exchange-foundation"
+      ],
+      "responsibleOrganization": "JSON Schema",
+      "officialUrl": "https://json-schema.org/draft/2020-12",
+      "specificationUrl": "https://json-schema.org/draft/2020-12",
+      "repositoryUrl": null,
+      "version": "2020-12",
+      "publicationDate": "2022-06-16",
+      "license": null,
+      "standardizationStatus": "Published specification",
+      "sourceReferences": [
+        "https://json-schema.org/draft/2020-12"
+      ],
+      "verificationStatus": "source-checked",
+      "verificationDate": "2026-12-07",
+      "relevance": "Validate the structure of JSON artifacts.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-LANDINFRA",
+      "name": "LandInfra",
+      "abbreviation": null,
+      "category": "specification",
+      "informationDomains": [
+        "geospatial"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate georeferencing, feature exchange and spatial representations.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SPATIAL"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-LANDXML",
+      "name": "LandXML",
+      "abbreviation": null,
+      "category": "exchange-format",
+      "informationDomains": [
+        "bim-geometry"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate external asset and geometry representations.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-GEOMETRY"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-LAS",
+      "name": "LAS",
+      "abbreviation": null,
+      "category": "exchange-format",
+      "informationDomains": [
+        "reality-capture"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate observation metadata, capture data or evidence links.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-OBSERVATIONS"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-LAST-PLANNER-SYSTEM",
+      "name": "Last Planner System",
+      "abbreviation": null,
+      "category": "methodology",
+      "informationDomains": [
+        "scheduling-execution"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate planning data, production methods or execution constraints.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-EXECUTION"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-LAZ",
+      "name": "LAZ",
+      "abbreviation": null,
+      "category": "exchange-format",
+      "informationDomains": [
+        "reality-capture"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate observation metadata, capture data or evidence links.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-OBSERVATIONS"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-LEAN-CONSTRUCTION-INSTITUTE",
+      "name": "Lean Construction Institute",
+      "abbreviation": null,
+      "category": "organization",
+      "informationDomains": [
+        "united-states"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Investigate US-specific applicability, guidance or sources.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SPATIAL"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-LEGACY-U-S-SURVEY-FOOT",
+      "name": "Legacy U.S. survey foot",
+      "abbreviation": null,
+      "category": "unit",
+      "informationDomains": [
+        "united-states-geospatial"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate US reference frame, epoch, vertical datum or unit handling.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SPATIAL"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-LINE-OF-BALANCE",
+      "name": "Line of Balance",
+      "abbreviation": null,
+      "category": "methodology",
+      "informationDomains": [
+        "scheduling-execution"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate planning data, production methods or execution constraints.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-EXECUTION"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-LINKED-BUILDING-DATA",
+      "name": "Linked Building Data",
+      "abbreviation": null,
+      "category": "research-initiative",
+      "informationDomains": [
+        "digital-twin-research"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Compare scope, evaluation evidence and interoperability mechanisms.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-LOCAL-ENGINEERING-COORDINATE-SYSTEMS",
+      "name": "Local engineering coordinate systems",
+      "abbreviation": null,
+      "category": "reference-system",
+      "informationDomains": [
+        "united-states-geospatial"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate US reference frame, epoch, vertical datum or unit handling.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SPATIAL"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-LOCATION-BASED-SCHEDULING",
+      "name": "Location-Based Scheduling",
+      "abbreviation": null,
+      "category": "methodology",
+      "informationDomains": [
+        "scheduling-execution"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate planning data, production methods or execution constraints.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-EXECUTION"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-LOCATION-BREAKDOWN-STRUCTURE",
+      "name": "Location Breakdown Structure",
+      "abbreviation": null,
+      "category": "methodology",
+      "informationDomains": [
+        "scheduling-execution"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate planning data, production methods or execution constraints.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-EXECUTION"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-LORAWAN",
+      "name": "LoRaWAN",
+      "abbreviation": null,
+      "category": "protocol",
+      "informationDomains": [
+        "iot-state"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate event, device or state exchange.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-IOT"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-MAPLIBRE",
+      "name": "MapLibre",
+      "abbreviation": null,
+      "category": "open-source-implementation",
+      "informationDomains": [
+        "software"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-MASTERFORMAT",
+      "name": "MasterFormat",
+      "abbreviation": null,
+      "category": "classification",
+      "informationDomains": [
+        "resources-logistics"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate resource identity, classification or movement.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-RESOURCES"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-MICROSOFT-PROJECT",
+      "name": "Microsoft Project",
+      "abbreviation": null,
+      "category": "software-platform",
+      "informationDomains": [
+        "software"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-MICROSOFT-PROJECT-XML",
+      "name": "Microsoft Project XML",
+      "abbreviation": null,
+      "category": "exchange-format",
+      "informationDomains": [
+        "scheduling-execution"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate planning data, production methods or execution constraints.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-EXECUTION"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-MODBUS",
+      "name": "Modbus",
+      "abbreviation": null,
+      "category": "protocol",
+      "informationDomains": [
+        "iot-state"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate event, device or state exchange.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-IOT"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-MODERNIZED-NSRS-REFERENCE-FRAMES",
+      "name": "Modernized NSRS reference frames",
+      "abbreviation": null,
+      "category": "reference-system",
+      "informationDomains": [
+        "united-states-geospatial"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate US reference frame, epoch, vertical datum or unit handling.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SPATIAL"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-MONTE-CARLO-SIMULATION",
+      "name": "Monte Carlo Simulation",
+      "abbreviation": null,
+      "category": "methodology",
+      "informationDomains": [
+        "simulation-optimization"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate scenario representation or reproducible simulation.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SIMULATION"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-MPXJ",
+      "name": "MPXJ",
+      "abbreviation": null,
+      "category": "open-source-implementation",
+      "informationDomains": [
+        "software"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-MQTT",
+      "name": "MQTT",
+      "abbreviation": null,
+      "category": "protocol",
+      "informationDomains": [
+        "iot-state"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate event, device or state exchange.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-IOT"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-MTCONNECT",
+      "name": "MTConnect",
+      "abbreviation": null,
+      "category": "specification",
+      "informationDomains": [
+        "manufacturing-twins"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Compare manufacturing twin approaches with construction needs.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-MVD",
+      "name": "MVD",
+      "abbreviation": null,
+      "category": "specification",
+      "informationDomains": [
+        "information-management"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate information requirements, document exchange or classification.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-DOCUMENTS"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-NAD83",
+      "name": "NAD83",
+      "abbreviation": null,
+      "category": "reference-system",
+      "informationDomains": [
+        "united-states-geospatial"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate US reference frame, epoch, vertical datum or unit handling.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SPATIAL"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-NATIONAL-CAD-STANDARD",
+      "name": "National CAD Standard",
+      "abbreviation": null,
+      "category": "specification",
+      "informationDomains": [
+        "united-states"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Investigate US-specific applicability, guidance or sources.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SPATIAL"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-NATIONAL-DIGITAL-TWIN-PROGRAMME-UK",
+      "name": "National Digital Twin Programme UK",
+      "abbreviation": null,
+      "category": "research-initiative",
+      "informationDomains": [
+        "digital-twin-research"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Compare scope, evaluation evidence and interoperability mechanisms.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-NAVD88",
+      "name": "NAVD88",
+      "abbreviation": null,
+      "category": "reference-system",
+      "informationDomains": [
+        "united-states-geospatial"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate US reference frame, epoch, vertical datum or unit handling.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SPATIAL"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-NAVISWORKS",
+      "name": "Navisworks",
+      "abbreviation": null,
+      "category": "software-platform",
+      "informationDomains": [
+        "software"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-NBIMS-US",
+      "name": "NBIMS-US",
+      "abbreviation": null,
+      "category": "specification",
+      "informationDomains": [
+        "united-states"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Investigate US-specific applicability, guidance or sources.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SPATIAL"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-NGSI-LD",
+      "name": "NGSI-LD",
+      "abbreviation": null,
+      "category": "protocol",
+      "informationDomains": [
+        "iot-state"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate event, device or state exchange.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-IOT"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-NIBS",
+      "name": "NIBS",
+      "abbreviation": null,
+      "category": "organization",
+      "informationDomains": [
+        "united-states"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Investigate US-specific applicability, guidance or sources.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SPATIAL"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-NIST",
+      "name": "NIST",
+      "abbreviation": null,
+      "category": "organization",
+      "informationDomains": [
+        "united-states"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Investigate US-specific applicability, guidance or sources.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SPATIAL"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-NIST-DIGITAL-TWIN-CORE",
+      "name": "NIST Digital Twin Core",
+      "abbreviation": null,
+      "category": "research-initiative",
+      "informationDomains": [
+        "manufacturing-twins"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Compare manufacturing twin approaches with construction needs.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-NVIDIA-OMNIVERSE",
+      "name": "NVIDIA Omniverse",
+      "abbreviation": null,
+      "category": "software-platform",
+      "informationDomains": [
+        "software"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-OBJ",
+      "name": "OBJ",
+      "abbreviation": null,
+      "category": "exchange-format",
+      "informationDomains": [
+        "bim-geometry"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate external asset and geometry representations.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-GEOMETRY"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-OGC",
+      "name": "OGC",
+      "abbreviation": null,
+      "category": "organization",
+      "informationDomains": [
+        "united-states"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Investigate US-specific applicability, guidance or sources.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SPATIAL"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-OGC-API-FEATURES",
+      "name": "OGC API Features",
+      "abbreviation": null,
+      "category": "specification",
+      "informationDomains": [
+        "geospatial"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate georeferencing, feature exchange and spatial representations.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SPATIAL"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-OGC-API-TILES",
+      "name": "OGC API Tiles",
+      "abbreviation": null,
+      "category": "specification",
+      "informationDomains": [
+        "geospatial"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate georeferencing, feature exchange and spatial representations.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SPATIAL"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-OGC-OBSERVATIONS-AND-MEASUREMENTS",
+      "name": "OGC Observations and Measurements",
+      "abbreviation": null,
+      "category": "specification",
+      "informationDomains": [
+        "reality-capture"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate observation metadata, capture data or evidence links.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-OBSERVATIONS"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-OGC-SENSORTHINGS-API",
+      "name": "OGC SensorThings API",
+      "abbreviation": null,
+      "category": "specification",
+      "informationDomains": [
+        "reality-capture"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate observation metadata, capture data or evidence links.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-OBSERVATIONS"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-OGC-STANDARDS",
+      "name": "OGC standards",
+      "abbreviation": null,
+      "category": "unknown",
+      "informationDomains": [
+        "geospatial"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate georeferencing, feature exchange and spatial representations.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SPATIAL"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-OGC-URBAN-DIGITAL-TWIN-INTEROPERABILITY-PILOT",
+      "name": "OGC Urban Digital Twin Interoperability Pilot",
+      "abbreviation": "UDTIP",
+      "category": "research-initiative",
+      "informationDomains": [
+        "digital-twin-research"
+      ],
+      "responsibleOrganization": "Open Geospatial Consortium",
+      "officialUrl": "https://docs.ogc.org/per/24-067r1.html",
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": "Engineering report",
+      "sourceReferences": [
+        "https://docs.ogc.org/per/24-067r1.html"
+      ],
+      "verificationStatus": "source-checked",
+      "verificationDate": "2026-12-07",
+      "relevance": "Review reported urban interoperability scenarios and services.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-OMG",
+      "name": "OMG",
+      "abbreviation": null,
+      "category": "ontology",
+      "informationDomains": [
+        "semantics"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate shared terminology, constraint or provenance representation.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-OMNICLASS",
+      "name": "OmniClass",
+      "abbreviation": null,
+      "category": "classification",
+      "informationDomains": [
+        "resources-logistics"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate resource identity, classification or movement.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-RESOURCES"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-OPC-UA",
+      "name": "OPC UA",
+      "abbreviation": null,
+      "category": "protocol",
+      "informationDomains": [
+        "iot-state"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate event, device or state exchange.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-IOT"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-OPEN-DIGITAL-TWIN-WORKFLOW-STANDARD",
+      "name": "Open Digital Twin Workflow Standard",
+      "abbreviation": "ODTWS",
+      "category": "specification",
+      "informationDomains": [
+        "digital-twin-research"
+      ],
+      "responsibleOrganization": "ETH Zurich",
+      "officialUrl": "https://csfm.ethz.ch/en/research/integrative-projects/digital-twin/odtws.html",
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [
+        "https://csfm.ethz.ch/en/research/integrative-projects/digital-twin/odtws.html"
+      ],
+      "verificationStatus": "source-checked",
+      "verificationDate": "2026-12-07",
+      "relevance": "Review workflow component and metadata conventions.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-OPENAPI",
+      "name": "OpenAPI",
+      "abbreviation": null,
+      "category": "specification",
+      "informationDomains": [
+        "exchange-foundation"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate use in interoperable exchange, validation or packaging.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-OPENCDE-APIS",
+      "name": "openCDE APIs",
+      "abbreviation": null,
+      "category": "specification",
+      "informationDomains": [
+        "information-management"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate information requirements, document exchange or classification.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-DOCUMENTS"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-OPENLAYERS",
+      "name": "OpenLayers",
+      "abbreviation": null,
+      "category": "open-source-implementation",
+      "informationDomains": [
+        "software"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-OPENSCENARIO",
+      "name": "OpenSCENARIO",
+      "abbreviation": null,
+      "category": "specification",
+      "informationDomains": [
+        "simulation-optimization"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate scenario representation or reproducible simulation.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SIMULATION"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-OPENSPACE",
+      "name": "OpenSpace",
+      "abbreviation": null,
+      "category": "software-platform",
+      "informationDomains": [
+        "software"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-OPENUSD",
+      "name": "OpenUSD",
+      "abbreviation": null,
+      "category": "specification",
+      "informationDomains": [
+        "bim-geometry",
+        "software"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate external asset and geometry representations.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-GEOMETRY",
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-OPERATIONS-RESEARCH",
+      "name": "Operations Research",
+      "abbreviation": null,
+      "category": "methodology",
+      "informationDomains": [
+        "simulation-optimization"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate scenario representation or reproducible simulation.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SIMULATION"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-OR-TOOLS",
+      "name": "OR-Tools",
+      "abbreviation": null,
+      "category": "open-source-implementation",
+      "informationDomains": [
+        "simulation-optimization"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate scenario representation or reproducible simulation.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SIMULATION"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-OWL",
+      "name": "OWL",
+      "abbreviation": null,
+      "category": "ontology",
+      "informationDomains": [
+        "exchange-foundation"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate use in interoperable exchange, validation or packaging.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-OWL-TIME",
+      "name": "OWL-Time",
+      "abbreviation": null,
+      "category": "ontology",
+      "informationDomains": [
+        "semantics"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate shared terminology, constraint or provenance representation.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-PCD",
+      "name": "PCD",
+      "abbreviation": null,
+      "category": "exchange-format",
+      "informationDomains": [
+        "reality-capture"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate observation metadata, capture data or evidence links.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-OBSERVATIONS"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-PDAL",
+      "name": "PDAL",
+      "abbreviation": null,
+      "category": "open-source-implementation",
+      "informationDomains": [
+        "software"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-PERT",
+      "name": "PERT",
+      "abbreviation": null,
+      "category": "methodology",
+      "informationDomains": [
+        "scheduling-execution"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate planning data, production methods or execution constraints.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-EXECUTION"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-PLY",
+      "name": "PLY",
+      "abbreviation": null,
+      "category": "exchange-format",
+      "informationDomains": [
+        "bim-geometry",
+        "reality-capture"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate external asset and geometry representations.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-GEOMETRY",
+        "ORBIT-MOD-OBSERVATIONS"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-POTREE",
+      "name": "Potree",
+      "abbreviation": null,
+      "category": "open-source-implementation",
+      "informationDomains": [
+        "software"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-PRIMAVERA-P6",
+      "name": "Primavera P6",
+      "abbreviation": null,
+      "category": "software-platform",
+      "informationDomains": [
+        "software"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-PRIMAVERA-XER",
+      "name": "Primavera XER",
+      "abbreviation": null,
+      "category": "exchange-format",
+      "informationDomains": [
+        "scheduling-execution"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate planning data, production methods or execution constraints.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-EXECUTION"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-PRIMAVERA-XML",
+      "name": "Primavera XML",
+      "abbreviation": null,
+      "category": "exchange-format",
+      "informationDomains": [
+        "scheduling-execution"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate planning data, production methods or execution constraints.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-EXECUTION"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-PROCORE",
+      "name": "Procore",
+      "abbreviation": null,
+      "category": "software-platform",
+      "informationDomains": [
+        "software"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-PROJ",
+      "name": "PROJ",
+      "abbreviation": null,
+      "category": "open-source-implementation",
+      "informationDomains": [
+        "geospatial"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate georeferencing, feature exchange and spatial representations.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SPATIAL"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-PROJECT-HAYSTACK",
+      "name": "Project Haystack",
+      "abbreviation": null,
+      "category": "specification",
+      "informationDomains": [
+        "semantics"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate shared terminology, constraint or provenance representation.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-PROV-O",
+      "name": "PROV-O",
+      "abbreviation": null,
+      "category": "ontology",
+      "informationDomains": [
+        "semantics"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate shared terminology, constraint or provenance representation.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-QGIS",
+      "name": "QGIS",
+      "abbreviation": null,
+      "category": "open-source-implementation",
+      "informationDomains": [
+        "software"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-QUDT",
+      "name": "QUDT",
+      "abbreviation": null,
+      "category": "ontology",
+      "informationDomains": [
+        "semantics"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate shared terminology, constraint or provenance representation.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-RAMI-4-0",
+      "name": "RAMI 4.0",
+      "abbreviation": null,
+      "category": "methodology",
+      "informationDomains": [
+        "manufacturing-twins"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Compare manufacturing twin approaches with construction needs.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-RDF",
+      "name": "RDF",
+      "abbreviation": null,
+      "category": "ontology",
+      "informationDomains": [
+        "exchange-foundation"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate use in interoperable exchange, validation or packaging.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-REALESTATECORE",
+      "name": "RealEstateCore",
+      "abbreviation": null,
+      "category": "ontology",
+      "informationDomains": [
+        "semantics"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate shared terminology, constraint or provenance representation.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-REVIT",
+      "name": "Revit",
+      "abbreviation": null,
+      "category": "software-platform",
+      "informationDomains": [
+        "bim-geometry"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate external asset and geometry representations.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-GEOMETRY"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-RFC-3339",
+      "name": "RFC 3339",
+      "abbreviation": null,
+      "category": "specification",
+      "informationDomains": [
+        "exchange-foundation"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate use in interoperable exchange, validation or packaging.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-RO-CRATE",
+      "name": "RO-Crate",
+      "abbreviation": null,
+      "category": "specification",
+      "informationDomains": [
+        "exchange-foundation"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate use in interoperable exchange, validation or packaging.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-SAREF",
+      "name": "SAREF",
+      "abbreviation": null,
+      "category": "ontology",
+      "informationDomains": [
+        "semantics"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate shared terminology, constraint or provenance representation.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-SDEF",
+      "name": "SDEF",
+      "abbreviation": null,
+      "category": "exchange-format",
+      "informationDomains": [
+        "scheduling-execution"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate planning data, production methods or execution constraints.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-EXECUTION"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-SHACL",
+      "name": "SHACL",
+      "abbreviation": null,
+      "category": "specification",
+      "informationDomains": [
+        "semantics"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate shared terminology, constraint or provenance representation.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-SIMPY",
+      "name": "SimPy",
+      "abbreviation": null,
+      "category": "open-source-implementation",
+      "informationDomains": [
+        "simulation-optimization"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate scenario representation or reproducible simulation.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SIMULATION"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-SKOS",
+      "name": "SKOS",
+      "abbreviation": null,
+      "category": "ontology",
+      "informationDomains": [
+        "semantics"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate shared terminology, constraint or provenance representation.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-SPARKPLUG",
+      "name": "Sparkplug",
+      "abbreviation": null,
+      "category": "protocol",
+      "informationDomains": [
+        "iot-state"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate event, device or state exchange.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-IOT"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-SPECKLE",
+      "name": "Speckle",
+      "abbreviation": null,
+      "category": "open-source-implementation",
+      "informationDomains": [
+        "software"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-SSN-SOSA",
+      "name": "SSN/SOSA",
+      "abbreviation": null,
+      "category": "ontology",
+      "informationDomains": [
+        "semantics"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate shared terminology, constraint or provenance representation.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-SSP",
+      "name": "SSP",
+      "abbreviation": null,
+      "category": "specification",
+      "informationDomains": [
+        "simulation-optimization"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate scenario representation or reproducible simulation.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SIMULATION"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-STAC",
+      "name": "STAC",
+      "abbreviation": null,
+      "category": "specification",
+      "informationDomains": [
+        "reality-capture"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate observation metadata, capture data or evidence links.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-OBSERVATIONS"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-STATE-PLANE-COORDINATE-SYSTEMS",
+      "name": "State Plane Coordinate Systems",
+      "abbreviation": null,
+      "category": "reference-system",
+      "informationDomains": [
+        "united-states-geospatial"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate US reference frame, epoch, vertical datum or unit handling.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SPATIAL"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-STEP",
+      "name": "STEP",
+      "abbreviation": null,
+      "category": "exchange-format",
+      "informationDomains": [
+        "bim-geometry"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate external asset and geometry representations.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-GEOMETRY"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-STL",
+      "name": "STL",
+      "abbreviation": null,
+      "category": "exchange-format",
+      "informationDomains": [
+        "bim-geometry"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate external asset and geometry representations.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-GEOMETRY"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-SYNCHRO",
+      "name": "SYNCHRO",
+      "abbreviation": null,
+      "category": "software-platform",
+      "informationDomains": [
+        "software"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-TAKT-PLANNING",
+      "name": "Takt Planning",
+      "abbreviation": null,
+      "category": "methodology",
+      "informationDomains": [
+        "scheduling-execution"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate planning data, production methods or execution constraints.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-EXECUTION"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-TERRIAJS",
+      "name": "TerriaJS",
+      "abbreviation": null,
+      "category": "open-source-implementation",
+      "informationDomains": [
+        "software"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-THAT-OPEN-ENGINE",
+      "name": "That Open Engine",
+      "abbreviation": null,
+      "category": "open-source-implementation",
+      "informationDomains": [
+        "software"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-THREE-JS",
+      "name": "Three.js",
+      "abbreviation": null,
+      "category": "open-source-implementation",
+      "informationDomains": [
+        "software"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-TILOS",
+      "name": "TILOS",
+      "abbreviation": null,
+      "category": "software-platform",
+      "informationDomains": [
+        "software"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-TOUCHPLAN",
+      "name": "Touchplan",
+      "abbreviation": null,
+      "category": "software-platform",
+      "informationDomains": [
+        "software"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-UCUM",
+      "name": "UCUM",
+      "abbreviation": null,
+      "category": "specification",
+      "informationDomains": [
+        "exchange-foundation"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate use in interoperable exchange, validation or packaging.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-UFC",
+      "name": "UFC",
+      "abbreviation": null,
+      "category": "specification",
+      "informationDomains": [
+        "united-states"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Investigate US-specific applicability, guidance or sources.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SPATIAL"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-UFGS",
+      "name": "UFGS",
+      "abbreviation": null,
+      "category": "specification",
+      "informationDomains": [
+        "united-states"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Investigate US-specific applicability, guidance or sources.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SPATIAL"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-UNIFORMAT",
+      "name": "UniFormat",
+      "abbreviation": null,
+      "category": "classification",
+      "informationDomains": [
+        "resources-logistics"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate resource identity, classification or movement.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-RESOURCES"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-URI",
+      "name": "URI",
+      "abbreviation": null,
+      "category": "specification",
+      "informationDomains": [
+        "exchange-foundation"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate use in interoperable exchange, validation or packaging.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-USACE",
+      "name": "USACE",
+      "abbreviation": null,
+      "category": "organization",
+      "informationDomains": [
+        "united-states"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Investigate US-specific applicability, guidance or sources.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SPATIAL"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-UUID",
+      "name": "UUID",
+      "abbreviation": null,
+      "category": "specification",
+      "informationDomains": [
+        "exchange-foundation"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate use in interoperable exchange, validation or packaging.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-VERTICAL-DATUMS",
+      "name": "Vertical datums",
+      "abbreviation": null,
+      "category": "unknown",
+      "informationDomains": [
+        "united-states-geospatial"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate US reference frame, epoch, vertical datum or unit handling.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SPATIAL"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-VPLANNER",
+      "name": "vPlanner",
+      "abbreviation": null,
+      "category": "software-platform",
+      "informationDomains": [
+        "software"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-W3C-WEB-OF-THINGS",
+      "name": "W3C Web of Things",
+      "abbreviation": null,
+      "category": "specification",
+      "informationDomains": [
+        "iot-state"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate event, device or state exchange.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-IOT"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-WKT2",
+      "name": "WKT2",
+      "abbreviation": null,
+      "category": "specification",
+      "informationDomains": [
+        "geospatial"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate georeferencing, feature exchange and spatial representations.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SPATIAL"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-WORK-BREAKDOWN-STRUCTURE",
+      "name": "Work Breakdown Structure",
+      "abbreviation": null,
+      "category": "methodology",
+      "informationDomains": [
+        "scheduling-execution"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate planning data, production methods or execution constraints.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-EXECUTION"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-XMP",
+      "name": "XMP",
+      "abbreviation": null,
+      "category": "specification",
+      "informationDomains": [
+        "reality-capture"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate observation metadata, capture data or evidence links.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-OBSERVATIONS"
+      ]
+    }
+  ]
+}

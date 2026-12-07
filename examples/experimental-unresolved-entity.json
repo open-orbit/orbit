@@ -1,0 +1,33 @@
+{
+  "specificationVersion": "0.0.1-experimental",
+  "twin": {
+    "id": "staging-demo",
+    "name": "Staging Area A"
+  },
+  "entities": [
+    {
+      "id": "zone-a",
+      "type": "workspace",
+      "name": "Zone A"
+    },
+    {
+      "id": "delivery-a",
+      "type": "activity",
+      "name": "Stage delivery"
+    }
+  ],
+  "relationships": [
+    {
+      "type": "uses-workspace",
+      "source": "delivery-a",
+      "target": "unknown-zone"
+    }
+  ],
+  "representations": [
+    {
+      "entity": "zone-a",
+      "uri": "https://example.invalid/site-model.ifc",
+      "mediaType": "application/octet-stream"
+    }
+  ]
+}

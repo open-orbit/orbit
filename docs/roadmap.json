@@ -1,0 +1,90 @@
+{
+  "entries": [
+    {
+      "id": "ORBIT-PHASE-0000",
+      "phase": 0,
+      "name": "Project Foundation",
+      "maturity": "under-review",
+      "deliverable": "Scaffold, registries, experimental exchange and automated repository checks.",
+      "dependencies": [],
+      "openQuestion": "Which governance and licensing terms will maintainers approve?"
+    },
+    {
+      "id": "ORBIT-PHASE-0001",
+      "phase": 1,
+      "name": "Standards Landscape and Registry",
+      "maturity": "in-progress",
+      "deliverable": "Verified source records and requirement coverage matrix.",
+      "dependencies": [
+        "ORBIT-PHASE-0000"
+      ],
+      "openQuestion": "Which standards and projects warrant detailed evaluation?"
+    },
+    {
+      "id": "ORBIT-PHASE-0002",
+      "phase": 2,
+      "name": "Requirements Engineering",
+      "maturity": "planned",
+      "deliverable": "Reviewed requirements, scenarios and acceptance criteria.",
+      "dependencies": [
+        "ORBIT-PHASE-0001"
+      ],
+      "openQuestion": "Which scenario scope and metrics should anchor validation?"
+    },
+    {
+      "id": "ORBIT-PHASE-0003",
+      "phase": 3,
+      "name": "Conceptual Architecture",
+      "maturity": "planned",
+      "deliverable": "Reviewed concept model, boundaries, profiles and dependencies.",
+      "dependencies": [
+        "ORBIT-PHASE-0002"
+      ],
+      "openQuestion": "How should identity, change and provenance be modeled?"
+    },
+    {
+      "id": "ORBIT-PHASE-0004",
+      "phase": 4,
+      "name": "Technical Specification",
+      "maturity": "planned",
+      "deliverable": "Versioned normative language, schemas and conformance suites.",
+      "dependencies": [
+        "ORBIT-PHASE-0003"
+      ],
+      "openQuestion": "Which semantics should be mandatory for exchange?"
+    },
+    {
+      "id": "ORBIT-PHASE-0005",
+      "phase": 5,
+      "name": "Reference Implementation",
+      "maturity": "planned",
+      "deliverable": "Validator, interop demonstrators and candidate adapters.",
+      "dependencies": [
+        "ORBIT-PHASE-0004"
+      ],
+      "openQuestion": "Which independent tools and fixtures can exercise round trips?"
+    },
+    {
+      "id": "ORBIT-PHASE-0006",
+      "phase": 6,
+      "name": "Agentic AI Integration",
+      "maturity": "planned",
+      "deliverable": "Agent discovery, planning scenarios and reviewed decision support.",
+      "dependencies": [
+        "ORBIT-PHASE-0005"
+      ],
+      "openQuestion": "How should evidence and authorization be handled across systems?"
+    },
+    {
+      "id": "ORBIT-PHASE-0007",
+      "phase": 7,
+      "name": "Scientific Validation and Publication",
+      "maturity": "planned",
+      "deliverable": "Reproducible evaluation, review and publication materials.",
+      "dependencies": [
+        "ORBIT-PHASE-0006"
+      ],
+      "openQuestion": "What baselines and validation partners are suitable?"
+    }
+  ]
+}

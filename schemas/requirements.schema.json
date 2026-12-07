@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^ORBIT-REQ-[0-9]{4}$"
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "statement": {
+            "type": "string",
+            "minLength": 1
+          },
+          "status": {
+            "enum": [
+              "proposed"
+            ]
+          },
+          "useCases": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^ORBIT-UC-[0-9]{4}$"
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "modules": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^ORBIT-MOD-[A-Z]+$"
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "standards": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^ORBIT-STD-[A-Z0-9]+(-[A-Z0-9]+)*$"
+            },
+            "minItems": 0,
+            "uniqueItems": true
+          }
+        },
+        "required": [
+          "id",
+          "title",
+          "statement",
+          "status",
+          "useCases",
+          "modules",
+          "standards"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1,
+      "uniqueItems": false
+    }
+  },
+  "required": [
+    "entries"
+  ],
+  "additionalProperties": false
+}

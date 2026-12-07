@@ -1,0 +1,211 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^ORBIT-STD-[A-Z0-9]+(-[A-Z0-9]+)*$"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "abbreviation": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "category": {
+      "enum": [
+        "formal-standard",
+        "specification",
+        "ontology",
+        "research-initiative",
+        "exchange-format",
+        "protocol",
+        "methodology",
+        "software-platform",
+        "open-source-implementation",
+        "organization",
+        "reference-system",
+        "classification",
+        "unit",
+        "standard-component",
+        "unknown"
+      ]
+    },
+    "informationDomains": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "responsibleOrganization": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "officialUrl": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "uri",
+      "pattern": "^https://"
+    },
+    "specificationUrl": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "uri",
+      "pattern": "^https://"
+    },
+    "repositoryUrl": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "uri",
+      "pattern": "^https://"
+    },
+    "version": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "publicationDate": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    },
+    "license": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "standardizationStatus": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "sourceReferences": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "format": "uri",
+        "pattern": "^https://"
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "verificationStatus": {
+      "enum": [
+        "unverified",
+        "source-checked"
+      ]
+    },
+    "verificationDate": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    },
+    "relevance": {
+      "type": "string",
+      "minLength": 1
+    },
+    "potentialIntegrationPoints": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "knownLimitations": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "relatedModules": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^ORBIT-MOD-[A-Z]+$"
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    }
+  },
+  "required": [
+    "id",
+    "name",
+    "abbreviation",
+    "category",
+    "informationDomains",
+    "responsibleOrganization",
+    "officialUrl",
+    "specificationUrl",
+    "repositoryUrl",
+    "version",
+    "publicationDate",
+    "license",
+    "standardizationStatus",
+    "sourceReferences",
+    "verificationStatus",
+    "verificationDate",
+    "relevance",
+    "potentialIntegrationPoints",
+    "knownLimitations",
+    "relatedModules"
+  ],
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "verificationStatus": {
+            "const": "source-checked"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "verificationDate": {
+            "type": "string"
+          },
+          "sourceReferences": {
+            "minItems": 1
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "verificationDate": {
+            "type": "null"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^ORBIT-PHASE-[0-9]{4}$"
+          },
+          "phase": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "maturity": {
+            "enum": [
+              "under-review",
+              "in-progress",
+              "planned"
+            ]
+          },
+          "deliverable": {
+            "type": "string",
+            "minLength": 1
+          },
+          "dependencies": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^ORBIT-PHASE-[0-9]{4}$"
+            },
+            "minItems": 0,
+            "uniqueItems": true
+          },
+          "openQuestion": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "id",
+          "phase",
+          "name",
+          "maturity",
+          "deliverable",
+          "dependencies",
+          "openQuestion"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1,
+      "uniqueItems": false
+    }
+  },
+  "required": [
+    "entries"
+  ],
+  "additionalProperties": false
+}

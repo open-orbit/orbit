@@ -1,19 +1,35 @@
 # Validation
 
-From the repository root, use Python 3.10 or later and a virtual environment.
+Use Python 3.10 or newer from the repository root. The CI runtime is Python 3.12.
 
 ```sh
 python3 -m venv .venv
 . .venv/bin/activate
 python -m pip install -r tools/requirements.txt
-python tools/validate.py
+python tools/check.py
 ```
 
-The command checks indexed paths, validates each draft schema against its
-metaschema, and runs every registered fixture. A positive fixture must produce
-zero schema errors. A negative fixture must produce exactly one error with its
-declared `expectedKeyword`. Failures exit nonzero. Once dependencies are
-installed, validation runs locally without fetching ORBIT artifacts.
+Run just repository validation with `python tools/validate.py`. For automation,
+use `python tools/validate.py --format json`. The JSON response contains an
+`ok` boolean and an `errors` array with repository-relative `file`, JSON
+`pointer` (or `/line/N` for links), diagnostic `code` and readable `message`.
+The command exits nonzero for an unexpected validation result.
 
-These checks cover record structure. Project-level semantics such as
-identifier uniqueness require future rules.
+The validator checks strict JSON, Draft 2020-12 schemas, registries, trace IDs,
+module and profile dependencies, repository-relative paths and Markdown file
+links. Fixture expectations are recorded in [the manifest](orbit.json).
+Expected failures count as passing checks for negative fixtures. The experimental
+validator also checks entity IDs and links within the exchange.
+
+After dependencies are installed, checks run offline. Schemas and their references
+load from repository files. External representation URIs and bibliography URLs are
+never fetched. External links, Markdown fragment anchors, and scientific claims
+require review. See [tests](tests/README.md) for the regression suite.
+
+Run an individual fixture against its indexed specification to observe its raw
+result. The first command exits 0. The second exits 1 with `schema.required`.
+
+```sh
+python tools/validate.py --example examples/experimental-staging-area.json
+python tools/validate.py --example examples/experimental-missing-version.json --format json
+```

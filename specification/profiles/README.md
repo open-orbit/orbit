@@ -1,0 +1,15 @@
+# Candidate profiles
+
+Repository contributors maintain these proposed compositions. The canonical
+module references and dependencies are in [profiles.json](profiles.json).
+
+- **Construction Execution Planning** combines assets, locations, schedules,
+  work packages and state to plan production.
+- **United States Implementation Profile** adds region-specific survey and
+  information management considerations to execution planning. See the
+  [US geospatial notes](../../docs/geospatial-us.md).
+- **Infrastructure** explores linear or distributed assets and spatial representations.
+- **Building Operations** explores operational assets, device observations and maintenance.
+
+Profiles may eventually set mandatory and optional modules, supported versions,
+required constraints and conformance evidence. These proposals have no conformance claims.

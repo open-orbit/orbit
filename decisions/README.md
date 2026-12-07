@@ -1,10 +1,10 @@
-# Decision records
+# Architecture decision records
 
-| Record | Status |
-| --- | --- |
-| [0001. Draft twin record and validation](0001-draft-record.md) | Proposed |
-| [0002. Licensing and publication](0002-licensing.md) | Open |
+Repository contributors use [the ADR template](template.md) for architecture
+choices. Number records as `ORBIT-ADR-NNNN.md`. The [manifest](../orbit.json)
+indexes each record and its current status.
 
-Use a numbered Markdown file with a status, context, proposal or open
-questions, and the consequences of approval. Record maintainer approval when
-changing a status to Accepted. Link superseding records when a decision changes.
+Document context, alternatives, requirements and consequences. Start at
+Proposed or Open and record maintainer approval before using Accepted.
+Link superseding records and update the index when a status changes.
+Use [RFCs](../rfcs/README.md) for substantial community review.

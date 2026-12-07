@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^ORBIT-PROFILE-[A-Z]+$"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "maturity": {
+            "enum": [
+              "proposed"
+            ]
+          },
+          "modules": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^ORBIT-MOD-[A-Z]+$"
+            },
+            "minItems": 0,
+            "uniqueItems": true
+          },
+          "profileDependencies": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^ORBIT-PROFILE-[A-Z]+$"
+            },
+            "minItems": 0,
+            "uniqueItems": true
+          }
+        },
+        "required": [
+          "id",
+          "name",
+          "maturity",
+          "modules",
+          "profileDependencies"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1,
+      "uniqueItems": false
+    }
+  },
+  "required": [
+    "entries"
+  ],
+  "additionalProperties": false
+}

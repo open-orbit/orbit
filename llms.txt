@@ -1,0 +1,14 @@
+# ORBIT
+
+> Draft interoperability specification for digital twins in the built environment.
+
+## Start here
+
+- [README](README.md): Project scope and quick links
+- [Agent instructions](AGENTS.md): Repository workflow and sources of truth
+- [Project manifest](orbit.json): Discover specifications, schemas, registries and checks
+- [Architectural proposal](docs/architecture.md): Layers and information distinctions
+- [Experimental exchange](specification/core/experimental-exchange.md): Prototype data shape
+- [Standards registry](registry/standards.json): Research leads and verified source pointers
+- [Research](research/README.md): Hypothesis, related work and methodology
+- [Validation](VALIDATION.md): Run local checks
