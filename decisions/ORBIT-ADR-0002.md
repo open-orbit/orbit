@@ -32,3 +32,10 @@ separate decisions.
 
 See the open development and reuse policy in [VISION.md](../VISION.md) and
 the review process in [GOVERNANCE.md](../GOVERNANCE.md).
+
+## Public bootstrap
+
+The project owner subsequently authorized public release of the bootstrap
+repository and confirmed permission for the six supplied reference figures
+already present in its history. Their general downstream reuse terms remain
+separate from the ORBIT project license.

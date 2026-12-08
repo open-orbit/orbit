@@ -1,0 +1,1 @@
+open-diagram @ git+https://github.com/lukendeasy/open-diagram.git@3d281382eeae250069fdd19e6b72546cc2d95834

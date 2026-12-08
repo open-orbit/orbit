@@ -1,0 +1,109 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "organization": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https://"
+    },
+    "canonicalSpecification": {
+      "type": "string",
+      "minLength": 1
+    },
+    "repositories": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "url": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https://"
+          },
+          "responsibility": {
+            "type": "string",
+            "minLength": 1
+          },
+          "priority": {
+            "enum": [
+              "P0",
+              "P1",
+              "P2",
+              "P3"
+            ]
+          },
+          "status": {
+            "enum": [
+              "established",
+              "planned"
+            ]
+          },
+          "dependencies": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "canonicalResources": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[.a-zA-Z0-9_-]+(/[.a-zA-Z0-9_-]+)*$"
+            },
+            "uniqueItems": true
+          },
+          "supportedSpecificationVersions": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "agentEntryPoints": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "string",
+              "pattern": "^[.a-zA-Z0-9_-]+(/[.a-zA-Z0-9_-]+)*$"
+            }
+          }
+        },
+        "required": [
+          "id",
+          "name",
+          "url",
+          "responsibility",
+          "priority",
+          "status",
+          "dependencies",
+          "canonicalResources",
+          "supportedSpecificationVersions",
+          "agentEntryPoints"
+        ],
+        "additionalProperties": false
+      },
+      "uniqueItems": true
+    }
+  },
+  "required": [
+    "version",
+    "organization",
+    "canonicalSpecification",
+    "repositories"
+  ],
+  "additionalProperties": false
+}

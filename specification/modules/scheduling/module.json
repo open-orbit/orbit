@@ -1,0 +1,53 @@
+{
+  "id": "ORBIT-MOD-SCHEDULING",
+  "name": "Scheduling",
+  "description": "Activities, dependencies, calendars and schedules",
+  "scope": [
+    "Activities, dependencies, calendars and schedules"
+  ],
+  "maturity": "proposed",
+  "priority": "P0",
+  "normative": false,
+  "supportedSpecificationVersions": [],
+  "dependencies": [
+    "ORBIT-MOD-CORE"
+  ],
+  "entryPoints": {
+    "documentation": "specification/modules/scheduling/README.md",
+    "architecture": "docs/architecture.md",
+    "relatedProfile": "specification/profiles/staging-exchange/README.md"
+  },
+  "schemaReferences": [
+    "schemas/staging-exchange.schema.json"
+  ],
+  "requirementReferences": [
+    "ORBIT-REQ-0002",
+    "ORBIT-REQ-0003",
+    "ORBIT-REQ-0008",
+    "ORBIT-REQ-0011"
+  ],
+  "relatedStandards": [
+    "ORBIT-STD-BPMN",
+    "ORBIT-STD-IFC-4-3",
+    "ORBIT-STD-IFCTASK",
+    "ORBIT-STD-IFCWORKSCHEDULE",
+    "ORBIT-STD-MICROSOFT-PROJECT-XML",
+    "ORBIT-STD-PRIMAVERA-XER",
+    "ORBIT-STD-PROV-O"
+  ],
+  "examples": [
+    "examples/staging-exchange/staging-area.json"
+  ],
+  "validationCommands": [
+    "python tools/check.py"
+  ],
+  "conformanceReferences": [
+    "conformance/README.md"
+  ],
+  "knownLimitations": [
+    "This module has proposed scope and dependencies. Individual module conformance remains undefined."
+  ],
+  "openQuestions": [
+    "Which module-level semantics and compatibility constraints should enter the first coordinated release?"
+  ]
+}

@@ -16,3 +16,8 @@ required constraints and conformance evidence. These proposals have no conforman
 
 The [Staging Exchange 0.1 draft](staging-exchange/README.md) specifies the
 first narrow exchange profile and its conformance fixtures.
+
+- [Construction Execution Planning](construction-execution/README.md)
+- [United States Implementation Profile](united-states/README.md)
+- [Infrastructure](infrastructure/README.md)
+- [Building Operations](building-operations/README.md)

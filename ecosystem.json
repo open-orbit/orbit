@@ -1,0 +1,210 @@
+{
+  "version": 1,
+  "organization": "https://github.com/open-orbit",
+  "canonicalSpecification": "orbit:repo:orbit",
+  "repositories": [
+    {
+      "id": "orbit:repo:.github",
+      "name": ".github",
+      "url": "https://github.com/open-orbit/.github",
+      "responsibility": "Organization profile and conventions",
+      "priority": "P0",
+      "status": "established",
+      "dependencies": [
+        "orbit:repo:orbit",
+        "orbit:repo:orbit-registry"
+      ],
+      "canonicalResources": [
+        "profile/README.md"
+      ],
+      "supportedSpecificationVersions": [],
+      "agentEntryPoints": {
+        "instructions": "AGENTS.md",
+        "readingList": "llms.txt",
+        "manifest": "organization.json"
+      }
+    },
+    {
+      "id": "orbit:repo:orbit",
+      "name": "orbit",
+      "url": "https://github.com/open-orbit/orbit",
+      "responsibility": "Canonical specification, schemas, modules, profiles and conformance",
+      "priority": "P0",
+      "status": "established",
+      "dependencies": [],
+      "canonicalResources": [
+        "specification/README.md",
+        "registry/modules.json",
+        "conformance/README.md"
+      ],
+      "supportedSpecificationVersions": [
+        "0.1.0-draft.1"
+      ],
+      "agentEntryPoints": {
+        "instructions": "AGENTS.md",
+        "readingList": "llms.txt",
+        "manifest": "orbit.json"
+      }
+    },
+    {
+      "id": "orbit:repo:orbit-registry",
+      "name": "orbit-registry",
+      "url": "https://github.com/open-orbit/orbit-registry",
+      "responsibility": "Standards and research evidence",
+      "priority": "P0",
+      "status": "established",
+      "dependencies": [],
+      "canonicalResources": [
+        "registry.json",
+        "sources/README.md"
+      ],
+      "supportedSpecificationVersions": [],
+      "agentEntryPoints": {
+        "instructions": "AGENTS.md",
+        "readingList": "llms.txt",
+        "manifest": "registry.json"
+      }
+    },
+    {
+      "id": "orbit:repo:orbit-python",
+      "name": "orbit-python",
+      "url": "https://github.com/open-orbit/orbit-python",
+      "responsibility": "Python SDK",
+      "priority": "P1",
+      "status": "planned",
+      "dependencies": [
+        "orbit:repo:orbit"
+      ],
+      "canonicalResources": [],
+      "supportedSpecificationVersions": [],
+      "agentEntryPoints": {}
+    },
+    {
+      "id": "orbit:repo:orbit-typescript",
+      "name": "orbit-typescript",
+      "url": "https://github.com/open-orbit/orbit-typescript",
+      "responsibility": "TypeScript SDK",
+      "priority": "P1",
+      "status": "planned",
+      "dependencies": [
+        "orbit:repo:orbit"
+      ],
+      "canonicalResources": [],
+      "supportedSpecificationVersions": [],
+      "agentEntryPoints": {}
+    },
+    {
+      "id": "orbit:repo:orbit-validator",
+      "name": "orbit-validator",
+      "url": "https://github.com/open-orbit/orbit-validator",
+      "responsibility": "Independent conformance validator",
+      "priority": "P1",
+      "status": "planned",
+      "dependencies": [
+        "orbit:repo:orbit"
+      ],
+      "canonicalResources": [],
+      "supportedSpecificationVersions": [],
+      "agentEntryPoints": {}
+    },
+    {
+      "id": "orbit:repo:orbit-examples",
+      "name": "orbit-examples",
+      "url": "https://github.com/open-orbit/orbit-examples",
+      "responsibility": "Reference datasets and case studies",
+      "priority": "P1",
+      "status": "planned",
+      "dependencies": [
+        "orbit:repo:orbit"
+      ],
+      "canonicalResources": [],
+      "supportedSpecificationVersions": [],
+      "agentEntryPoints": {}
+    },
+    {
+      "id": "orbit:repo:open-orbit.github.io",
+      "name": "open-orbit.github.io",
+      "url": "https://github.com/open-orbit/open-orbit.github.io",
+      "responsibility": "Project website",
+      "priority": "P1",
+      "status": "planned",
+      "dependencies": [
+        "orbit:repo:orbit",
+        "orbit:repo:orbit-registry"
+      ],
+      "canonicalResources": [],
+      "supportedSpecificationVersions": [],
+      "agentEntryPoints": {}
+    },
+    {
+      "id": "orbit:repo:orbit-adapters",
+      "name": "orbit-adapters",
+      "url": "https://github.com/open-orbit/orbit-adapters",
+      "responsibility": "External integrations",
+      "priority": "P2",
+      "status": "planned",
+      "dependencies": [
+        "orbit:repo:orbit"
+      ],
+      "canonicalResources": [],
+      "supportedSpecificationVersions": [],
+      "agentEntryPoints": {}
+    },
+    {
+      "id": "orbit:repo:orbit-mcp",
+      "name": "orbit-mcp",
+      "url": "https://github.com/open-orbit/orbit-mcp",
+      "responsibility": "Optional Model Context Protocol implementation",
+      "priority": "P2",
+      "status": "planned",
+      "dependencies": [
+        "orbit:repo:orbit"
+      ],
+      "canonicalResources": [],
+      "supportedSpecificationVersions": [],
+      "agentEntryPoints": {}
+    },
+    {
+      "id": "orbit:repo:orbit-api",
+      "name": "orbit-api",
+      "url": "https://github.com/open-orbit/orbit-api",
+      "responsibility": "Optional reference API",
+      "priority": "P2",
+      "status": "planned",
+      "dependencies": [
+        "orbit:repo:orbit"
+      ],
+      "canonicalResources": [],
+      "supportedSpecificationVersions": [],
+      "agentEntryPoints": {}
+    },
+    {
+      "id": "orbit:repo:orbit-viewer",
+      "name": "orbit-viewer",
+      "url": "https://github.com/open-orbit/orbit-viewer",
+      "responsibility": "Reference visualization application",
+      "priority": "P2",
+      "status": "planned",
+      "dependencies": [
+        "orbit:repo:orbit"
+      ],
+      "canonicalResources": [],
+      "supportedSpecificationVersions": [],
+      "agentEntryPoints": {}
+    },
+    {
+      "id": "orbit:repo:orbit-planner",
+      "name": "orbit-planner",
+      "url": "https://github.com/open-orbit/orbit-planner",
+      "responsibility": "Construction execution planning application",
+      "priority": "P3",
+      "status": "planned",
+      "dependencies": [
+        "orbit:repo:orbit"
+      ],
+      "canonicalResources": [],
+      "supportedSpecificationVersions": [],
+      "agentEntryPoints": {}
+    }
+  ]
+}

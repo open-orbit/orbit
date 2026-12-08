@@ -1,0 +1,39 @@
+{
+  "id": "ORBIT-MOD-SIMULATION",
+  "name": "Simulation",
+  "description": "Scenarios, predictions and optimization",
+  "scope": [
+    "Scenarios, predictions and optimization"
+  ],
+  "maturity": "proposed",
+  "priority": "P1",
+  "normative": false,
+  "supportedSpecificationVersions": [],
+  "dependencies": [
+    "ORBIT-MOD-EXECUTION",
+    "ORBIT-MOD-STATE"
+  ],
+  "entryPoints": {
+    "documentation": "specification/modules/simulation/README.md",
+    "architecture": "docs/architecture.md"
+  },
+  "schemaReferences": [],
+  "requirementReferences": [
+    "ORBIT-REQ-0009"
+  ],
+  "relatedStandards": [
+    "ORBIT-STD-FMI",
+    "ORBIT-STD-SIMPY"
+  ],
+  "examples": [],
+  "validationCommands": [
+    "python tools/check.py"
+  ],
+  "conformanceReferences": [],
+  "knownLimitations": [
+    "This module has proposed scope and dependencies. Individual module conformance remains undefined."
+  ],
+  "openQuestions": [
+    "Which module-level semantics and compatibility constraints should enter the first coordinated release?"
+  ]
+}

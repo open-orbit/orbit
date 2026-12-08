@@ -1,0 +1,33 @@
+{
+  "id": "ORBIT-MOD-DOCUMENTS",
+  "name": "Documents",
+  "description": "Documents and information management",
+  "scope": [
+    "Documents and information management"
+  ],
+  "maturity": "proposed",
+  "priority": "P1",
+  "normative": false,
+  "supportedSpecificationVersions": [],
+  "dependencies": [
+    "ORBIT-MOD-CORE"
+  ],
+  "entryPoints": {
+    "documentation": "specification/modules/documents/README.md",
+    "architecture": "docs/architecture.md"
+  },
+  "schemaReferences": [],
+  "requirementReferences": [],
+  "relatedStandards": [],
+  "examples": [],
+  "validationCommands": [
+    "python tools/check.py"
+  ],
+  "conformanceReferences": [],
+  "knownLimitations": [
+    "This module has proposed scope and dependencies. Individual module conformance remains undefined."
+  ],
+  "openQuestions": [
+    "Which module-level semantics and compatibility constraints should enter the first coordinated release?"
+  ]
+}

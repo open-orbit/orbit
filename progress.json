@@ -1,0 +1,15 @@
+{
+  "scope": "Implementation milestones",
+  "milestones": [
+    {"id": "foundation", "status": "done", "title": "Repository foundation, governance and licenses", "reference": "LICENSE.md"},
+    {"id": "repositories", "status": "done", "title": "Three P0 repositories initialized", "reference": "ecosystem.json"},
+    {"id": "navigation", "status": "done", "title": "Agent discovery and 16 module manifests", "reference": "specification/modules/index.json"},
+    {"id": "registry", "status": "done", "title": "Independent registry and pinned evidence snapshot", "reference": "registry/snapshot.json"},
+    {"id": "pilot", "status": "done", "title": "Synthetic IFC, schedule and GIS exchange pilot", "reference": "research/staging-area-results.md"},
+    {"id": "draft", "status": "done", "title": "Staging Exchange 0.1 normative draft and validation fixtures", "reference": "specification/profiles/staging-exchange/README.md"},
+    {"id": "ratification", "status": "in-review", "title": "Ratify the first exchange profile", "reference": "rfcs/0001-staging-exchange.md"},
+    {"id": "real-data", "status": "planned", "title": "Round-trip representative Primavera XER and surveyed coordinates", "reference": "research/staging-area-pilot.md"},
+    {"id": "research", "status": "planned", "title": "Expand the evidence review and independent comparisons", "reference": "research/gap-review/README.md"},
+    {"id": "implementation", "status": "planned", "title": "Ship a versioned specification and independently tested reference tools", "reference": "ROADMAP.md"}
+  ]
+}

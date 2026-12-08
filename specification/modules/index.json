@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "manifests": {
+    "ORBIT-MOD-CORE": "specification/core/module.json",
+    "ORBIT-MOD-GEOMETRY": "specification/modules/geometry/module.json",
+    "ORBIT-MOD-SPATIAL": "specification/modules/spatial/module.json",
+    "ORBIT-MOD-SCHEDULING": "specification/modules/scheduling/module.json",
+    "ORBIT-MOD-EXECUTION": "specification/modules/execution/module.json",
+    "ORBIT-MOD-STATE": "specification/modules/state/module.json",
+    "ORBIT-MOD-RESOURCES": "specification/modules/resources/module.json",
+    "ORBIT-MOD-OBSERVATIONS": "specification/modules/observations/module.json",
+    "ORBIT-MOD-SIMULATION": "specification/modules/simulation/module.json",
+    "ORBIT-MOD-IOT": "specification/modules/iot/module.json",
+    "ORBIT-MOD-DOCUMENTS": "specification/modules/documents/module.json",
+    "ORBIT-MOD-LOGISTICS": "specification/modules/logistics/module.json",
+    "ORBIT-MOD-COST": "specification/modules/cost/module.json",
+    "ORBIT-MOD-SAFETY": "specification/modules/safety/module.json",
+    "ORBIT-MOD-OPERATIONS": "specification/modules/operations/module.json",
+    "ORBIT-MOD-SUSTAINABILITY": "specification/modules/sustainability/module.json"
+  }
+}

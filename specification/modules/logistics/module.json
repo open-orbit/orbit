@@ -1,0 +1,34 @@
+{
+  "id": "ORBIT-MOD-LOGISTICS",
+  "name": "Logistics",
+  "description": "Deliveries, storage and material flow",
+  "scope": [
+    "Deliveries, storage and material flow"
+  ],
+  "maturity": "proposed",
+  "priority": "P2",
+  "normative": false,
+  "supportedSpecificationVersions": [],
+  "dependencies": [
+    "ORBIT-MOD-RESOURCES",
+    "ORBIT-MOD-SPATIAL"
+  ],
+  "entryPoints": {
+    "documentation": "specification/modules/logistics/README.md",
+    "architecture": "docs/architecture.md"
+  },
+  "schemaReferences": [],
+  "requirementReferences": [],
+  "relatedStandards": [],
+  "examples": [],
+  "validationCommands": [
+    "python tools/check.py"
+  ],
+  "conformanceReferences": [],
+  "knownLimitations": [
+    "This module has proposed scope and dependencies. Individual module conformance remains undefined."
+  ],
+  "openQuestions": [
+    "Which module-level semantics and compatibility constraints should enter the first coordinated release?"
+  ]
+}

@@ -12,3 +12,9 @@
 - [Standards registry](registry/standards.json): Research leads and verified source pointers
 - [Research](research/README.md): Hypothesis, related work and methodology
 - [Validation](VALIDATION.md): Run local checks
+
+## Organization navigation
+
+- [Ecosystem manifest](ecosystem.json): Repository owners, dependencies and agent entry points
+- [Module manifest index](specification/modules/index.json): Canonical locations for all ORBIT modules
+- [Implementation milestones](progress.json): Scope and delivery status

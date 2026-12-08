@@ -51,7 +51,12 @@
     "pilotWorkflow": ".github/workflows/staging-pilot.yml",
     "gapReview": "research/gap-review/README.md",
     "stagingProfile": "specification/profiles/staging-exchange/README.md",
-    "licensing": "LICENSE.md"
+    "licensing": "LICENSE.md",
+    "ecosystem": "ecosystem.json",
+    "moduleManifests": "specification/modules/index.json",
+    "implementationProgress": "progress.json",
+    "organizationArchitecture": "docs/organization.md",
+    "registrySnapshot": "registry/snapshot.json"
   },
   "registries": {
     "modules": {
@@ -210,9 +215,11 @@
     "schemas/bibliography.schema.json",
     "schemas/conformance.schema.json",
     "schemas/coverage.schema.json",
+    "schemas/ecosystem.schema.json",
     "schemas/experimental-twin.schema.json",
     "schemas/gap-evidence.schema.json",
     "schemas/manifest.schema.json",
+    "schemas/module-manifest.schema.json",
     "schemas/modules.schema.json",
     "schemas/profiles.schema.json",
     "schemas/requirements.schema.json",
@@ -268,6 +275,11 @@
       "id": "ORBIT-ADR-0009",
       "status": "proposed",
       "path": "decisions/ORBIT-ADR-0009.md"
+    },
+    {
+      "id": "ORBIT-ADR-0010",
+      "status": "accepted",
+      "path": "decisions/ORBIT-ADR-0010.md"
     }
   ],
   "validation": {

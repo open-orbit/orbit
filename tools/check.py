@@ -1,4 +1,4 @@
-"""Run the repository validator and its tests."""
+"""Run repository checks and unit tests."""
 
 import subprocess
 import sys
@@ -8,13 +8,17 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 def main():
-    validation = subprocess.run([sys.executable, "tools/validate.py"], cwd=ROOT, check=False)
-    tests = subprocess.run(
-        [sys.executable, "-m", "unittest", "discover", "-s", "tests", "-v"],
-        cwd=ROOT,
-        check=False,
+    commands = (
+        ["tools/validate.py"],
+        ["tools/validate_ecosystem.py"],
+        ["tools/render_progress.py", "--check"],
+        ["-m", "unittest", "discover", "-s", "tests", "-v"],
     )
-    return int(validation.returncode != 0 or tests.returncode != 0)
+    results = [
+        subprocess.run([sys.executable, *command], cwd=ROOT, check=False)
+        for command in commands
+    ]
+    return int(any(result.returncode != 0 for result in results))
 
 
 if __name__ == "__main__":

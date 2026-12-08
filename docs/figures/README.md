@@ -28,3 +28,19 @@ readability. The screenshots preserve their original wording.
 | [Portable twin package](references/portable-twin-package.png) | Illustrative manifest and arrangement of exchange files |
 
 See the [license policy](../../LICENSE.md) for the status of supplied figures.
+
+## Generated overview diagrams
+
+- [System architecture](orbit-system-overview.svg)
+- [Repository ecosystem](orbit-repository-overview.svg)
+
+These two overviews are authored with
+[Open Diagram](https://github.com/lukendeasy/open-diagram), pinned in
+[diagram-requirements.txt](../../tools/diagram-requirements.txt). Its layout
+checks run during generation. Open Diagram is MIT-licensed and uses Inter
+under the SIL Open Font License 1.1.
+
+Run `python -m pip install -r tools/diagram-requirements.txt` and
+`python tools/render_diagrams.py` from the repository root. The hierarchical
+module dependency graph shows individual edges. Run
+`python tools/render_progress.py` after updating `progress.json`.

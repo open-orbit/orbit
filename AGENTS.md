@@ -37,3 +37,11 @@ The initial research focus is construction execution planning and production con
 
 Done means the checks pass, status and compatibility effects are explicit, paths and
 trace links resolve, and the review states the evidence and unresolved questions.
+
+## Working across repositories
+
+Read [ecosystem.json](ecosystem.json) to identify the owning repository and
+[specification/modules/index.json](specification/modules/index.json) to locate
+a module manifest. Propose standards evidence changes in the
+[ORBIT Registry](https://github.com/open-orbit/orbit-registry). Refresh the
+pinned snapshot here when integrating a reviewed registry commit.

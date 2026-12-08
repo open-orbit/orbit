@@ -1,0 +1,48 @@
+{
+  "id": "ORBIT-MOD-CORE",
+  "name": "Core",
+  "description": "Identity, entities, relationships and provenance",
+  "scope": [
+    "Identity, entities, relationships and provenance"
+  ],
+  "maturity": "proposed",
+  "priority": "P0",
+  "normative": false,
+  "supportedSpecificationVersions": [],
+  "dependencies": [],
+  "entryPoints": {
+    "documentation": "specification/core/README.md",
+    "architecture": "docs/architecture.md",
+    "relatedProfile": "specification/profiles/staging-exchange/README.md"
+  },
+  "schemaReferences": [
+    "schemas/staging-exchange.schema.json"
+  ],
+  "requirementReferences": [
+    "ORBIT-REQ-0002",
+    "ORBIT-REQ-0010",
+    "ORBIT-REQ-0012"
+  ],
+  "relatedStandards": [
+    "ORBIT-STD-IFC-4-3",
+    "ORBIT-STD-IFCTASK",
+    "ORBIT-STD-JSON-LD-1-1",
+    "ORBIT-STD-JSON-SCHEMA-DRAFT-2020-12",
+    "ORBIT-STD-SHACL"
+  ],
+  "examples": [
+    "examples/staging-exchange/staging-area.json"
+  ],
+  "validationCommands": [
+    "python tools/check.py"
+  ],
+  "conformanceReferences": [
+    "conformance/README.md"
+  ],
+  "knownLimitations": [
+    "This module has proposed scope and dependencies. Individual module conformance remains undefined."
+  ],
+  "openQuestions": [
+    "Which module-level semantics and compatibility constraints should enter the first coordinated release?"
+  ]
+}

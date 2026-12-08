@@ -33,3 +33,6 @@ result. The first command exits 0. The second exits 1 with `schema.required`.
 python tools/validate.py --example examples/experimental-staging-area.json
 python tools/validate.py --example examples/experimental-missing-version.json --format json
 ```
+
+The full check also validates ecosystem and module discovery, verifies the
+registry snapshot hashes and detects stale README milestone graphics.
