@@ -27,3 +27,5 @@ whether to act within their own approval processes.
 
 See the [proposed architecture](docs/architecture.md) and
 [research agenda](research/README.md).
+
+See [the repository license policy](LICENSE.md) for approved terms.

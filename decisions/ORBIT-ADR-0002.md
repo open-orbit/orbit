@@ -1,36 +1,34 @@
 # ORBIT-ADR-0002. Licensing and publication
 
-Status: Open
+Status: Accepted
 
-## Context
+## Decision
 
-ORBIT is intended for open development. Artifact types have different reuse needs.
+On 2026-12-07 the project owner explicitly approved Apache License 2.0 for
+software and SDKs, CC BY 4.0 for specification and documentation, CC0 for
+appropriate original examples, and retention of applicable terms for external
+materials. The approval applies to the private draft PR.
 
-## Proposal
-
-| Material | Proposed terms |
-| --- | --- |
-| Software and SDKs | Apache License 2.0 |
-| Specification and documentation | CC BY 4.0 |
-| Original example datasets | CC0 where appropriate |
-| External materials | Applicable original licenses and permissions |
+The [repository license policy](../LICENSE.md) records path scope,
+attribution and exceptions. Documentation and machine-readable specification
+materials are treated as specification or documentation. Executable validation
+tools and build configuration are treated as software.
 
 ## Alternatives considered
 
-Evaluate a single license where appropriate and review compatibility with
-upstream sources, contributors and intended downstream reuse.
+A single repository license would simplify file classification. Separate
+terms support reuse of software, normative text and synthetic examples under
+the approved conditions.
 
-## Consequences
+## Consequences and open decisions
 
-Record approval before adding license metadata or publishing the draft.
-Do not reproduce proprietary standards, classifications or datasets without
-permission. Determine contribution terms, attribution, patent treatment, and
-how shared files are classified.
+Include the published terms and check the provenance of contributions.
+Keep applicable external notices and permissions. The supplied reference
+images require rights verification before redistribution. Public release
+and any additional contribution or inbound licensing agreement require
+separate decisions.
 
 ## Related requirements
 
-Open development and reuse policy in [VISION.md](../VISION.md).
-
-## References
-
-See [GOVERNANCE.md](../GOVERNANCE.md).
+See the open development and reuse policy in [VISION.md](../VISION.md) and
+the review process in [GOVERNANCE.md](../GOVERNANCE.md).

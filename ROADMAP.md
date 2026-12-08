@@ -9,7 +9,7 @@ maturity and open questions. Phases can overlap as evidence becomes available.
 | 1. Standards Landscape and Registry | Verified source records and requirement coverage matrix. | in progress |
 | 2. Requirements Engineering | Reviewed requirements, scenarios and acceptance criteria. | in progress |
 | 3. Conceptual Architecture | Reviewed concept model, boundaries, profiles and dependencies. | planned |
-| 4. Technical Specification | Versioned normative language, schemas and conformance suites. | planned |
+| 4. Technical Specification | Versioned normative language, schemas and conformance suites. | in progress |
 | 5. Reference Implementation | Validator, interop demonstrators and candidate adapters. | planned |
 | 6. Agentic AI Integration | Agent discovery, planning scenarios and reviewed decision support. | planned |
 | 7. Scientific Validation and Publication | Reproducible evaluation, review and publication materials. | planned |
@@ -30,7 +30,7 @@ in the structured roadmap linked above.
 - [x] Create llms.txt
 - [x] Create the machine-readable repository index
 - [x] Prepare contribution guidelines and governance for review
-- [ ] Define licensing. See the [open proposal](decisions/ORBIT-ADR-0002.md).
+- [x] Define licensing. See the [approved decision](decisions/ORBIT-ADR-0002.md).
 - [x] Configure GitHub Actions and automated validation
 
 ### Phase 1 — Standards Landscape & Registry
@@ -45,7 +45,7 @@ in the structured roadmap linked above.
 - [ ] Catalog and assess US standards
 - [ ] Catalog scientific publications. See the [starter bibliography](research/bibliography.json).
 - [ ] Develop the interoperability coverage matrix. See the [pilot matrix](research/coverage.json).
-- [ ] Systematically validate the research gap
+- [ ] Systematically validate the research gap. See the [rapid assessment](research/gap-review/README.md).
 
 ### Phase 2 — Requirements Engineering
 
@@ -84,7 +84,7 @@ in the structured roadmap linked above.
 - [ ] Specify the Simulation module
 - [ ] Investigate portable digital twin packages
 - [ ] Develop API and event specifications
-- [ ] Define conformance requirements
+- [ ] Define conformance requirements. See the [Staging Exchange draft](specification/profiles/staging-exchange/README.md).
 
 ### Phase 5 — Reference Implementation
 

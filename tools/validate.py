@@ -2,10 +2,12 @@
 
 import argparse
 import json
+import math
 import os
 import re
 from collections import Counter
 from dataclasses import asdict, dataclass
+from graphlib import CycleError, TopologicalSorter
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
 
@@ -200,6 +202,7 @@ class Repository:
             return
 
         coverage_path, coverage = registries.pop("coverage")
+        gap_path, gap_evidence = registries.pop("gapEvidence")
         ids = {key: self.check_ids(path, "entries", entries) for key, (path, entries) in registries.items()}
         references = {
             "modules": {"moduleDependencies": "modules"},
@@ -230,6 +233,15 @@ class Repository:
 
         requirements = {entry["id"]: set(entry["standards"]) for entry in registries["requirements"][1]}
         self.check_coverage(coverage_path, coverage, requirements)
+        seen = set()
+        for index, entry in enumerate(gap_evidence):
+            standard = entry["standard"]
+            location = f"/entries/{index}/standard"
+            if standard in seen:
+                self.report(gap_path, location, "id.duplicate", f"Duplicate evidence entry: {standard}")
+            elif standard not in ids["standards"]:
+                self.report(gap_path, location, "reference.unresolved", f"Unknown standards entry: {standard}")
+            seen.add(standard)
 
     def check_coverage(self, path, coverage, requirements):
         seen = set()
@@ -248,6 +260,8 @@ class Repository:
         diagnostics = self.schema_errors(path, spec["schema"])
         if diagnostics == [] and spec["check"] == "twin-exchange":
             return exchange_errors(path, self.data[path])
+        if diagnostics == [] and spec["check"] == "staging-exchange":
+            return staging_errors(path, self.data[path])
         return diagnostics
 
     def check_fixtures(self, manifest):
@@ -335,6 +349,71 @@ def exchange_errors(path, exchange):
                 if ident not in seen:
                     errors.append(Diagnostic(path, f"/{collection}/{index}/{field}", "reference.unresolved",
                                              f"Unknown entity: {ident}"))
+    return errors
+
+
+def staging_errors(path, document):
+    errors = []
+
+    def report(location, code, message):
+        errors.append(Diagnostic(path, location, code, message))
+
+    def index_records(collection):
+        records = {}
+        for index, record in enumerate(document[collection]):
+            key = record["id"]
+            if key in records:
+                report(f"/{collection}/{index}/id", "id.duplicate", f"Duplicate {collection} ID: {key}")
+            records[key] = record
+        return records
+
+    sources = index_records("sources")
+    assets = index_records("assets")
+    activities = index_records("activities")
+    for collection, expected_kind in (("assets", "model"), ("activities", "schedule")):
+        seen = set()
+        for index, record in enumerate(document[collection]):
+            location = f"/{collection}/{index}"
+            source = record["source"]
+            if source not in sources:
+                report(f"{location}/source", "reference.unresolved", f"Unknown source: {source}")
+            elif sources[source]["kind"] != expected_kind:
+                report(f"{location}/source", "reference.source-kind", f"Expected a {expected_kind} source.")
+            identity = (source, record["nativeId"])
+            if identity in seen:
+                report(f"{location}/nativeId", "id.duplicate", f"Duplicate source-scoped ID: {identity}")
+            seen.add(identity)
+
+    for index, asset in enumerate(document["assets"]):
+        for axis, coordinate in enumerate(asset["position"]["eastNorthMetres"]):
+            if isinstance(coordinate, float) and not math.isfinite(coordinate):
+                report(f"/assets/{index}/position/eastNorthMetres/{axis}", "coordinate.nonfinite",
+                       "Projected coordinates must be finite.")
+
+    for index, link in enumerate(document["stagingLinks"]):
+        for field, records in (("asset", assets), ("activity", activities)):
+            if link[field] not in records:
+                report(f"/stagingLinks/{index}/{field}", "reference.unresolved", f"Unknown {field}: {link[field]}")
+
+    dependencies = {key: [] for key in activities}
+    pairs = set()
+    for index, edge in enumerate(document["precedence"]):
+        before, after = edge["predecessor"], edge["successor"]
+        location = f"/precedence/{index}"
+        pair = (before, after)
+        if pair in pairs:
+            report(location, "id.duplicate", f"Duplicate precedence pair: {pair}")
+        pairs.add(pair)
+        if before not in activities or after not in activities:
+            report(location, "reference.unresolved", f"Unknown activity in precedence pair: {pair}")
+        elif activities[before]["source"] != activities[after]["source"]:
+            report(location, "reference.schedule-scope", "Precedence endpoints must share a schedule source.")
+        else:
+            dependencies[after].append(before)
+    try:
+        TopologicalSorter(dependencies).prepare()
+    except CycleError as error:
+        report("/precedence", "dependency.cycle", "Circular precedence: " + " → ".join(error.args[1]))
     return errors
 
 

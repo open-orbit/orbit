@@ -7,3 +7,6 @@ See [the exchange notes](../specification/core/experimental-exchange.md) and
 
 The [staging-area pilot fixtures](staging-pilot/README.md) support the separate
 IFC and schedule experiment.
+
+The [Staging Exchange example](staging-exchange/staging-area.json) and the
+negative fixtures alongside it exercise the [draft profile](../specification/profiles/staging-exchange/README.md).

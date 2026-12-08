@@ -7,7 +7,7 @@
       "maturity": "under-review",
       "deliverable": "Scaffold, registries, experimental exchange and automated repository checks.",
       "dependencies": [],
-      "openQuestion": "Which governance and licensing terms will maintainers approve?"
+      "openQuestion": "When should maintainers approve public release and additional contribution terms?"
     },
     {
       "id": "ORBIT-PHASE-0001",
@@ -46,7 +46,7 @@
       "id": "ORBIT-PHASE-0004",
       "phase": 4,
       "name": "Technical Specification",
-      "maturity": "planned",
+      "maturity": "in-progress",
       "deliverable": "Versioned normative language, schemas and conformance suites.",
       "dependencies": [
         "ORBIT-PHASE-0003"

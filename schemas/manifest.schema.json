@@ -325,6 +325,36 @@
             "entrySchema"
           ],
           "additionalProperties": false
+        },
+        "gapEvidence": {
+          "type": "object",
+          "properties": {
+            "path": {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9_.-]+(/[A-Za-z0-9_.-]+)*$"
+            },
+            "schema": {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9_.-]+(/[A-Za-z0-9_.-]+)*$"
+            },
+            "entrySchema": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^[A-Za-z0-9_.-]+(/[A-Za-z0-9_.-]+)*$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [
+            "path",
+            "schema",
+            "entrySchema"
+          ],
+          "additionalProperties": false
         }
       },
       "required": [
@@ -336,7 +366,8 @@
         "bibliography",
         "conformance",
         "roadmap",
-        "coverage"
+        "coverage",
+        "gapEvidence"
       ],
       "additionalProperties": false
     },
@@ -366,7 +397,8 @@
           "check": {
             "enum": [
               "schema",
-              "twin-exchange"
+              "twin-exchange",
+              "staging-exchange"
             ]
           },
           "fixtures": {

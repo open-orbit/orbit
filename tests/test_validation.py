@@ -75,6 +75,21 @@ class RepositoryTests(unittest.TestCase):
         self.mutate("research/coverage.json", change_coverage)
         self.assertTrue({"id.duplicate", "reference.unresolved"} <= self.codes())
 
+    def test_gap_review_evidence_references_the_standards_registry(self):
+        self.mutate("research/gap-review/evidence.json",
+                    lambda data: data["entries"][0].update(standard="ORBIT-STD-MISSING"))
+        self.assertIn("reference.unresolved", self.codes())
+
+    def test_staging_exchange_enforces_precedence_cycle_check(self):
+        path = "examples/staging-exchange/staging-area.json"
+        self.mutate(path, lambda data: data["precedence"].append({
+            "predecessor": "delivery", "successor": "prep",
+            "type": "finish-to-start", "elapsedLagMinutes": 0,
+        }))
+        errors = Repository(self.root).run(path)
+        self.assertEqual([(error.code, error.pointer) for error in errors],
+                         [("dependency.cycle", "/precedence")])
+
     def test_missing_specification_file(self):
         (self.root / "specification/core/experimental-exchange.md").unlink()
         self.assertIn("file.missing", self.codes())

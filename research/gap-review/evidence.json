@@ -1,0 +1,285 @@
+{
+  "reviewDate": "2026-12-07",
+  "method": "rapid-systematic-evidence-assessment",
+  "entries": [
+    {
+      "standard": "ORBIT-STD-IFC-4-3",
+      "primarySources": [
+        "https://standards.buildingsmart.org/IFC/RELEASE/IFC4_3/",
+        "https://standards.buildingsmart.org/IFC/RELEASE/IFC4_3/HTML/lexical/IfcMapConversion.htm",
+        "https://standards.buildingsmart.org/IFC/RELEASE/IFC4_3/HTML/lexical/IfcTask.htm",
+        "https://standards.buildingsmart.org/IFC/RELEASE/IFC4_3/HTML/concepts/Object_Assignment/Control_Assignment/content.html"
+      ],
+      "domains": {
+        "assets": {
+          "rating": "documented",
+          "finding": "Asset entities and representation structures."
+        },
+        "spatial": {
+          "rating": "documented",
+          "finding": "Local engineering to map conversion."
+        },
+        "schedule": {
+          "rating": "documented",
+          "finding": "Task and work calendar constructs."
+        },
+        "resources": {
+          "rating": "documented",
+          "finding": "Resource schemas and assignments."
+        },
+        "observations": {
+          "rating": "partial",
+          "finding": "Performance history is modelled. Observation-source interchange for this scenario requires specific mapping."
+        }
+      },
+      "exchangeEvidence": "Formal exchange schema and view mechanisms. A portable cross-source execution profile with this review's conformance scope was not demonstrated in the sources.",
+      "adoptionEvidence": "Independent adoption across the scoped exchange was not measured."
+    },
+    {
+      "standard": "ORBIT-STD-BIM2TWIN",
+      "primarySources": [
+        "https://cordis.europa.eu/project/id/958398/results",
+        "https://bim2twin.eu/wp-content/uploads/2024/04/BIM2TWIN_D-9.10.pdf",
+        "https://doi.org/10.1016/j.autcon.2025.106111"
+      ],
+      "domains": {
+        "assets": {
+          "rating": "documented",
+          "finding": "BIM-linked construction representation."
+        },
+        "spatial": {
+          "rating": "partial",
+          "finding": "Site and design representation are documented. CRS handling was not established."
+        },
+        "schedule": {
+          "rating": "documented",
+          "finding": "Project intent and status use planning data."
+        },
+        "resources": {
+          "rating": "partial",
+          "finding": "Construction process inputs are discussed. A portable resource exchange was not established."
+        },
+        "observations": {
+          "rating": "documented",
+          "finding": "Raw monitoring and derived status are central to the architecture."
+        }
+      },
+      "exchangeEvidence": "Strong overlap through a platform, ontology and demonstrations. The reviewed records did not establish an independent five-domain exchange conformance suite.",
+      "adoptionEvidence": "Independent adoption across the scoped exchange was not measured."
+    },
+    {
+      "standard": "ORBIT-STD-ASHVIN",
+      "primarySources": [
+        "https://cordis.europa.eu/project/id/958161/reporting"
+      ],
+      "domains": {
+        "assets": {
+          "rating": "documented",
+          "finding": "Construction digital representations and project demonstrations."
+        },
+        "spatial": {
+          "rating": "partial",
+          "finding": "Site representations are present. The report does not establish CRS interchange."
+        },
+        "schedule": {
+          "rating": "partial",
+          "finding": "Planning and simulation applications overlap the scenario."
+        },
+        "resources": {
+          "rating": "partial",
+          "finding": "Productivity and resource-related applications overlap the question."
+        },
+        "observations": {
+          "rating": "documented",
+          "finding": "Monitoring feeds digital representations in reported applications."
+        }
+      },
+      "exchangeEvidence": "Reported platform and demonstrations. Independent exchange conformance for this exact profile remains unassessed.",
+      "adoptionEvidence": "Independent adoption across the scoped exchange was not measured."
+    },
+    {
+      "standard": "ORBIT-STD-DICON",
+      "primarySources": [
+        "https://research.aalto.fi/en/publications/a-shared-ontology-suite-for-digital-construction-workflow/"
+      ],
+      "domains": {
+        "assets": {
+          "rating": "documented",
+          "finding": "Entity terms appear in the ontology suite."
+        },
+        "spatial": {
+          "rating": "partial",
+          "finding": "Workflow context and locations overlap. CRS interchange is outside the reviewed evidence."
+        },
+        "schedule": {
+          "rating": "documented",
+          "finding": "Processes and activities are explicit ontology modules."
+        },
+        "resources": {
+          "rating": "documented",
+          "finding": "Agents and construction workflow inputs cover resource semantics."
+        },
+        "observations": {
+          "rating": "partial",
+          "finding": "Workflow and variable modelling can support monitoring. A portable observation profile was not established."
+        }
+      },
+      "exchangeEvidence": "Shared ontologies provide semantics. The reviewed article does not establish a complete exchange test suite for these five domains.",
+      "adoptionEvidence": "Independent adoption across the scoped exchange was not measured."
+    },
+    {
+      "standard": "ORBIT-STD-CSITE",
+      "primarySources": [
+        "https://repository.tudelft.nl/record/uuid%3Aae96d76b-cae1-4ce4-847b-0d046b580b5a",
+        "https://doi.org/10.1016/j.autcon.2023.105224"
+      ],
+      "domains": {
+        "assets": {
+          "rating": "documented",
+          "finding": "Production control model relates construction items to site work."
+        },
+        "spatial": {
+          "rating": "partial",
+          "finding": "Construction locations are relevant. Cross-source CRS handling was not established."
+        },
+        "schedule": {
+          "rating": "documented",
+          "finding": "Production control and task-related competency questions are central."
+        },
+        "resources": {
+          "rating": "partial",
+          "finding": "Resource-related production semantics overlap. Portable resource exchange was not demonstrated."
+        },
+        "observations": {
+          "rating": "partial",
+          "finding": "The site control experiment uses production evidence. Observation exchange conformance was not established."
+        }
+      },
+      "exchangeEvidence": "The published ontology and its evaluation are strong comparison baselines. Independent conformance to the exact joined exchange remains unassessed.",
+      "adoptionEvidence": "Independent adoption across the scoped exchange was not measured."
+    },
+    {
+      "standard": "ORBIT-STD-OPEN-DIGITAL-TWIN-WORKFLOW-STANDARD",
+      "primarySources": [
+        "https://odtp-org.github.io/ODTWS/odtws.html",
+        "https://csfm.ethz.ch/en/research/integrative-projects/digital-twin/odtws.html"
+      ],
+      "domains": {
+        "assets": {
+          "rating": "not-established",
+          "finding": "Reviewed contract addresses workflow components, not a construction asset vocabulary."
+        },
+        "spatial": {
+          "rating": "not-established",
+          "finding": "The workflow contract does not establish CRS semantics for this use case."
+        },
+        "schedule": {
+          "rating": "partial",
+          "finding": "Workflow orchestration is relevant. Construction scheduling semantics were not established."
+        },
+        "resources": {
+          "rating": "not-established",
+          "finding": "Construction resource semantics were not established."
+        },
+        "observations": {
+          "rating": "not-established",
+          "finding": "Construction observation semantics were not established."
+        }
+      },
+      "exchangeEvidence": "Versioned workflow draft and implementation context establish a packaging and orchestration comparator.",
+      "adoptionEvidence": "Independent adoption across the scoped exchange was not measured."
+    },
+    {
+      "standard": "ORBIT-STD-OGC-URBAN-DIGITAL-TWIN-INTEROPERABILITY-PILOT",
+      "primarySources": [
+        "https://docs.ogc.org/per/24-067r1.html"
+      ],
+      "domains": {
+        "assets": {
+          "rating": "documented",
+          "finding": "Pilot uses urban building models."
+        },
+        "spatial": {
+          "rating": "documented",
+          "finding": "Spatial services and georeferenced data play an explicit role."
+        },
+        "schedule": {
+          "rating": "not-established",
+          "finding": "Construction calendar and precedence exchange was not established."
+        },
+        "resources": {
+          "rating": "not-established",
+          "finding": "Construction resource assignment was not established."
+        },
+        "observations": {
+          "rating": "documented",
+          "finding": "Pilot demonstrates sensor and georeferenced imagery use cases."
+        }
+      },
+      "exchangeEvidence": "Multi-component implementation evidence exists for urban noise and Geo-AI cases. Those cases target a different scope.",
+      "adoptionEvidence": "Independent adoption across the scoped exchange was not measured."
+    },
+    {
+      "standard": "ORBIT-STD-ISO-23247",
+      "primarySources": [
+        "https://www.iso.org/standard/75066.html",
+        "https://www.iso.org/committee/54158/x/catalogue/"
+      ],
+      "domains": {
+        "assets": {
+          "rating": "partial",
+          "finding": "Manufacturing twin elements are relevant by analogy."
+        },
+        "spatial": {
+          "rating": "not-established",
+          "finding": "Construction georeferencing was not established in the public scope."
+        },
+        "schedule": {
+          "rating": "not-established",
+          "finding": "Construction activity exchange was not established in the public scope."
+        },
+        "resources": {
+          "rating": "partial",
+          "finding": "Manufacturing elements may inform resource modelling."
+        },
+        "observations": {
+          "rating": "partial",
+          "finding": "Monitoring and information exchange motivate comparison. Detailed clauses were not assessed."
+        }
+      },
+      "exchangeEvidence": "Manufacturing series with publicly documented exchange scope. Full normative clause mapping was outside this pass.",
+      "adoptionEvidence": "Independent adoption across the scoped exchange was not measured."
+    },
+    {
+      "standard": "ORBIT-STD-PRIMAVERA-XER",
+      "primarySources": [
+        "https://docs.oracle.com/cd/F88968_01/English/admin/p6_pro_importing_exporting/export_projects_to_an_xer_file.htm",
+        "https://docs.oracle.com/cd/G48897_01/p6help/en/94026.htm"
+      ],
+      "domains": {
+        "assets": {
+          "rating": "not-established",
+          "finding": "The reviewed import and export guidance does not establish asset-model identity."
+        },
+        "spatial": {
+          "rating": "not-established",
+          "finding": "The reviewed guidance does not establish CRS semantics."
+        },
+        "schedule": {
+          "rating": "documented",
+          "finding": "Oracle documents project, relationship and calendar exchange workflows."
+        },
+        "resources": {
+          "rating": "partial",
+          "finding": "Project transfer covers related resource assignments in vendor workflows. Broader resource semantics were not assessed."
+        },
+        "observations": {
+          "rating": "not-established",
+          "finding": "Observation exchange was not established."
+        }
+      },
+      "exchangeEvidence": "Vendor exchange evidence for scheduling, with product settings affecting preservation. Independent full-profile exchange was not established.",
+      "adoptionEvidence": "Independent adoption across the scoped exchange was not measured."
+    }
+  ]
+}

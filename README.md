@@ -13,7 +13,7 @@ and the full built environment lifecycle in view.
 
 ORBIT is in bootstrap. The experimental exchange example and its tests are
 available for review. The Universal Core, modules and implementation profiles are
-proposals. Licensing is [open](decisions/ORBIT-ADR-0002.md).
+proposals. See the [approved license policy](LICENSE.md).
 
 | Start with | Find |
 | --- | --- |

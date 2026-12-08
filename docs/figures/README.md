@@ -26,3 +26,5 @@ readability. The screenshots preserve their original wording.
 | [Activity semantics](references/cdt-semantics.svg) | Example links among activities, workspaces, assets and observations |
 | [Early module priorities](references/module-priorities.png) | Working list of modules and proposed priorities |
 | [Portable twin package](references/portable-twin-package.png) | Illustrative manifest and arrangement of exchange files |
+
+See the [license policy](../../LICENSE.md) for the status of supplied figures.

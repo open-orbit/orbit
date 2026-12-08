@@ -49,6 +49,19 @@
         "ORBIT-MOD-OPERATIONS"
       ],
       "profileDependencies": []
+    },
+    {
+      "id": "ORBIT-PROFILE-STAGING",
+      "name": "Staging Exchange 0.1",
+      "maturity": "proposed",
+      "modules": [
+        "ORBIT-MOD-CORE",
+        "ORBIT-MOD-GEOMETRY",
+        "ORBIT-MOD-SPATIAL",
+        "ORBIT-MOD-SCHEDULING",
+        "ORBIT-MOD-EXECUTION"
+      ],
+      "profileDependencies": []
     }
   ]
 }

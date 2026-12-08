@@ -9,5 +9,5 @@ metadata as unknown and identify the exact claim a source supports. For a model
 change, link the motivating use case and requirements, and update affected
 fixtures and traces. For substantial changes use the [RFC process](rfcs/README.md).
 
-Contribute original or authorized materials. Licensing and contribution terms
+Contribute original or authorized materials. Licensing is defined in the [repository policy](LICENSE.md). Additional contribution terms
 are under review in [ORBIT-ADR-0002](decisions/ORBIT-ADR-0002.md).
