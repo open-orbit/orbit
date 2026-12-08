@@ -14,3 +14,6 @@ observations survive exchange between independent tools under a published
 conformance contract. The [targeted search log](gap-review/search-log.md#phase-1-follow-up)
 records the counterevidence and outstanding comparison. Deployment evidence is
 insufficient to establish adoption across the reviewed approaches.
+
+The [Phase 1 validation plan](gap-review/validation-plan.md) defines the artifacts
+and decision criteria needed to close the remaining roadmap item.
