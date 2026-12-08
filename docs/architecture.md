@@ -27,7 +27,7 @@ Reference resolution, media types, integrity and access controls remain design t
 
 ## Architecture figures
 
-![Radial view of the ORBIT module dependencies, with Core at the centre](figures/orbit-module-architecture.svg)
+![Hierarchical view of ORBIT module dependencies, with Core at the top](figures/orbit-module-architecture.svg)
 
 See the [figure index](figures/README.md) for the overall architecture,
 composition, activity semantics and portable package sketches.

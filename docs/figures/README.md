@@ -2,9 +2,9 @@
 
 ## Current ORBIT draft
 
-![ORBIT module architecture with Core at the centre and arrows from prerequisites to dependent modules](orbit-module-architecture.svg)
+![ORBIT module architecture with Core at the top and arrows from prerequisites to dependent modules](orbit-module-architecture.svg)
 
-The radial diagram shows the 16 candidate modules and all 20 direct
+The hierarchical diagram shows the 16 candidate modules and all 20 direct
 dependencies in the [module registry](../../registry/modules.json). Each arrow
 runs from a prerequisite to the module that depends on it. P0 through P3 show
 implementation priority. See the [module register guide](../../specification/modules/README.md)
