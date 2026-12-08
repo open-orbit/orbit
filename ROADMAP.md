@@ -10,8 +10,8 @@ maturity and open questions. Phases can overlap as evidence becomes available.
 | 2. Requirements Engineering | Stakeholders, scenarios and a traceable requirements baseline. | under review |
 | 3. Conceptual Architecture | Universal Core, versioned composition and proposed architecture decisions. | under review |
 | 4. Technical Specification | Versioned composed-twin draft, module schemas, exchange interfaces and conformance suite. | under review |
-| 5. Reference Implementation | Validator, interop demonstrators and candidate adapters. | in progress |
-| 6. Agentic AI Integration | Agent discovery, planning scenarios and reviewed decision support. | planned |
+| 5. Reference Implementation | Independently tested SDKs, validator, input adapters, viewer and example datasets. | under review |
+| 6. Agentic AI Integration | Discoverable agent tools, a local MCP prototype, constraint evidence and reviewable proposals. | under review |
 | 7. Scientific Validation and Publication | Reproducible evaluation, review and publication materials. | planned |
 
 ## Delivery checklist
@@ -100,27 +100,32 @@ The proposed contracts have executable checks and await normative review.
 
 ### Phase 5 — Reference Implementation
 
-- [ ] Develop the Python SDK
-- [ ] Develop the TypeScript SDK
+The [reference baseline](docs/reference-implementations.md) is implemented.
+The [verification report](conformance/reference-implementation.md) records tested versions and scope.
+
+- [x] Develop the [Python SDK](https://github.com/open-orbit/orbit-python)
+- [x] Develop the [TypeScript SDK](https://github.com/open-orbit/orbit-typescript)
 - [x] Release the [ORBIT conformance validator](https://github.com/open-orbit/orbit-validator/releases/tag/v0.1.0) for Staging Exchange 0.1.0
-- [ ] Develop the IFC adapter
-- [ ] Develop the Primavera P6 adapter
-- [ ] Develop the GIS adapter
-- [ ] Develop the Cesium integration
-- [ ] Create example projects and test datasets
-- [x] Test independent implementations for [Staging Exchange 0.1.0](releases/0.1.0/README.md)
+- [x] Develop the [IFC placement adapter](https://github.com/open-orbit/orbit-adapters)
+- [x] Develop the [Primavera P6 XER adapter](https://github.com/open-orbit/orbit-adapters)
+- [x] Develop the [GIS adapter](https://github.com/open-orbit/orbit-adapters)
+- [x] Develop the [Cesium integration](https://github.com/open-orbit/orbit-viewer)
+- [x] Create [example projects and test datasets](https://github.com/open-orbit/orbit-examples)
+- [x] Test [independent implementations](conformance/reference-implementation.md) for Staging Exchange 0.1.0 and composed-twin 0.2.0-draft.1
 
 ### Phase 6 — Agentic AI Integration
 
-- [ ] Develop a machine-discoverable capability model
-- [ ] Create agent-readable entity documentation
-- [ ] Develop agent tool specifications
-- [ ] Investigate MCP integration
-- [ ] Enable semantic search
-- [ ] Demonstrate automated constraint analysis
-- [ ] Demonstrate agent-based execution planning
-- [ ] Develop agent interoperability tests
-- [ ] Define permissions and human approvals
+The [agent prototype](agent/README.md) demonstrates read and proposal capabilities with separate human review.
+
+- [x] Develop the [capability model](agent/capabilities.json)
+- [x] Create [agent-readable entity documentation](agent/entities.json)
+- [x] Define [agent tool inputs and outputs](agent/tools.json)
+- [x] Investigate [MCP integration](https://github.com/open-orbit/orbit-mcp) over local stdio
+- [x] Enable [local semantic search](https://github.com/open-orbit/orbit-planner)
+- [x] Demonstrate [automated constraint analysis](conformance/reference-implementation.md)
+- [x] Demonstrate [agent-based execution planning proposals](conformance/reference-implementation.md)
+- [x] Exercise [agent interoperability](https://github.com/open-orbit/orbit-mcp/tree/main/tests) with independent clients
+- [x] Define [permissions and human approvals](agent/permissions.json)
 
 ### Phase 7 — Scientific Validation & Publication
 

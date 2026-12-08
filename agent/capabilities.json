@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "status": "experimental",
+  "specificationVersion": "0.2.0-draft.1",
+  "entities": "agent/entities.json",
+  "tools": "agent/tools.json",
+  "permissions": "agent/permissions.json",
+  "implementationLock": "agent/implementation-lock.json",
+  "detail": "One explicitly loaded snapshot. Default read, opt-in proposal and no mutation action.",
+  "capabilities": [
+    {
+      "id": "ORBIT-CAP-0001",
+      "tool": "search_entities",
+      "permission": "read",
+      "description": "Rank local entity kinds, vocabulary and links.",
+      "toolContract": "agent/tools.json#/tools/0"
+    },
+    {
+      "id": "ORBIT-CAP-0002",
+      "tool": "inspect_entity",
+      "permission": "read",
+      "description": "Return one local entity and its source evidence.",
+      "toolContract": "agent/tools.json#/tools/1"
+    },
+    {
+      "id": "ORBIT-CAP-0003",
+      "tool": "analyze_work_package",
+      "permission": "read",
+      "description": "Check spatial overlap, explicit constraints and resource evidence.",
+      "toolContract": "agent/tools.json#/tools/2"
+    },
+    {
+      "id": "ORBIT-CAP-0004",
+      "tool": "propose_work_window",
+      "permission": "propose",
+      "description": "Compare candidate windows and return a reviewable proposal.",
+      "toolContract": "agent/tools.json#/tools/3"
+    }
+  ],
+  "transports": [
+    {
+      "id": "local",
+      "command": "orbit-plan",
+      "implementation": "https://github.com/open-orbit/orbit-planner/blob/36da3334f049bdd577087a84d9c8c589381b724f/planner.json"
+    },
+    {
+      "id": "mcp",
+      "command": "orbit-mcp",
+      "protocol": "2025-11-25",
+      "implementation": "https://github.com/open-orbit/orbit-mcp/blob/27cead258678bd3251c0521672c4e75d3bcea5a7/mcp.json"
+    }
+  ],
+  "toolContractSha256": "e606ea04fd74ce8f478b8e84752f2e4dc9ab740aa5c94f739abd3df5172a1e03"
+}

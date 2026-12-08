@@ -43,6 +43,7 @@ trace links resolve, and the review states the evidence and unresolved questions
 
 ## Working across repositories
 
+Use the [agent guide](agent/README.md) for capability scopes or tool contracts.
 Read [ecosystem.json](ecosystem.json) to identify the owning repository and
 [specification/modules/index.json](specification/modules/index.json) to locate
 a module manifest. Propose standards evidence changes in the

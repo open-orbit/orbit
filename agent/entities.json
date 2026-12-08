@@ -1,0 +1,989 @@
+{
+  "version": 1,
+  "specificationVersion": "0.2.0-draft.1",
+  "status": "proposed",
+  "entries": [
+    {
+      "kind": "asset",
+      "module": "ORBIT-MOD-CORE",
+      "summary": "A physical or logical subject with one stable URI.",
+      "schema": "schemas/0.2.0-draft.1/core.schema.json#/$defs/asset",
+      "fields": [
+        {
+          "name": "id",
+          "required": true,
+          "meaning": "Record URI, stable for the same entity across snapshots."
+        },
+        {
+          "name": "kind",
+          "required": true,
+          "meaning": "Record discriminator."
+        },
+        {
+          "name": "provenance",
+          "required": true,
+          "meaning": "Source, source-scoped native ID and optional derivation evidence."
+        },
+        {
+          "name": "name",
+          "required": false
+        }
+      ],
+      "localReferences": {},
+      "example": "examples/composed-twin/staging-site.json"
+    },
+    {
+      "kind": "representation",
+      "module": "ORBIT-MOD-GEOMETRY",
+      "summary": "External representation of an asset. Geometry stays with its own versioned artifact.",
+      "schema": "schemas/0.2.0-draft.1/geometry.schema.json#/$defs/representation",
+      "fields": [
+        {
+          "name": "id",
+          "required": true,
+          "meaning": "Record URI, stable for the same entity across snapshots."
+        },
+        {
+          "name": "kind",
+          "required": true,
+          "meaning": "Record discriminator."
+        },
+        {
+          "name": "provenance",
+          "required": true,
+          "meaning": "Source, source-scoped native ID and optional derivation evidence."
+        },
+        {
+          "name": "target",
+          "required": true
+        },
+        {
+          "name": "href",
+          "required": true,
+          "meaning": "Reference-only URI. The agent demonstration does not resolve it."
+        },
+        {
+          "name": "mediaType",
+          "required": true
+        },
+        {
+          "name": "sha256",
+          "required": false
+        }
+      ],
+      "localReferences": {
+        "target": [
+          "asset"
+        ]
+      },
+      "example": "examples/composed-twin/staging-site.json"
+    },
+    {
+      "kind": "frame",
+      "module": "ORBIT-MOD-SPATIAL",
+      "summary": "Explicit projected CRS, axis order and metre unit.",
+      "schema": "schemas/0.2.0-draft.1/spatial.schema.json#/$defs/frame",
+      "fields": [
+        {
+          "name": "id",
+          "required": true,
+          "meaning": "Record URI, stable for the same entity across snapshots."
+        },
+        {
+          "name": "kind",
+          "required": true,
+          "meaning": "Record discriminator."
+        },
+        {
+          "name": "provenance",
+          "required": true,
+          "meaning": "Source, source-scoped native ID and optional derivation evidence."
+        },
+        {
+          "name": "crs",
+          "required": true
+        },
+        {
+          "name": "axes",
+          "required": true
+        },
+        {
+          "name": "unit",
+          "required": true
+        }
+      ],
+      "localReferences": {},
+      "example": "examples/composed-twin/staging-site.json"
+    },
+    {
+      "kind": "position",
+      "module": "ORBIT-MOD-SPATIAL",
+      "summary": "An asset reference and a projected horizontal point.",
+      "schema": "schemas/0.2.0-draft.1/spatial.schema.json#/$defs/position",
+      "fields": [
+        {
+          "name": "id",
+          "required": true,
+          "meaning": "Record URI, stable for the same entity across snapshots."
+        },
+        {
+          "name": "kind",
+          "required": true,
+          "meaning": "Record discriminator."
+        },
+        {
+          "name": "provenance",
+          "required": true,
+          "meaning": "Source, source-scoped native ID and optional derivation evidence."
+        },
+        {
+          "name": "target",
+          "required": true
+        },
+        {
+          "name": "frame",
+          "required": true
+        },
+        {
+          "name": "eastNorthMetres",
+          "required": true,
+          "meaning": "Ordered pair of easting and northing in metres. Inspect the frame before interpreting."
+        }
+      ],
+      "localReferences": {
+        "target": [
+          "asset"
+        ],
+        "frame": [
+          "frame"
+        ]
+      },
+      "example": "examples/composed-twin/staging-site.json"
+    },
+    {
+      "kind": "workspace",
+      "module": "ORBIT-MOD-SPATIAL",
+      "summary": "An axis-aligned extent in a declared projected frame.",
+      "schema": "schemas/0.2.0-draft.1/spatial.schema.json#/$defs/workspace",
+      "fields": [
+        {
+          "name": "id",
+          "required": true,
+          "meaning": "Record URI, stable for the same entity across snapshots."
+        },
+        {
+          "name": "kind",
+          "required": true,
+          "meaning": "Record discriminator."
+        },
+        {
+          "name": "provenance",
+          "required": true,
+          "meaning": "Source, source-scoped native ID and optional derivation evidence."
+        },
+        {
+          "name": "frame",
+          "required": true
+        },
+        {
+          "name": "lowerEastNorthMetres",
+          "required": true
+        },
+        {
+          "name": "upperEastNorthMetres",
+          "required": true
+        }
+      ],
+      "localReferences": {
+        "frame": [
+          "frame"
+        ]
+      },
+      "example": "examples/composed-twin/staging-site.json"
+    },
+    {
+      "kind": "schedule",
+      "module": "ORBIT-MOD-SCHEDULING",
+      "summary": "An identified schedule baseline.",
+      "schema": "schemas/0.2.0-draft.1/scheduling.schema.json#/$defs/schedule",
+      "fields": [
+        {
+          "name": "id",
+          "required": true,
+          "meaning": "Record URI, stable for the same entity across snapshots."
+        },
+        {
+          "name": "kind",
+          "required": true,
+          "meaning": "Record discriminator."
+        },
+        {
+          "name": "provenance",
+          "required": true,
+          "meaning": "Source, source-scoped native ID and optional derivation evidence."
+        },
+        {
+          "name": "title",
+          "required": true
+        }
+      ],
+      "localReferences": {},
+      "example": "examples/composed-twin/staging-site.json"
+    },
+    {
+      "kind": "calendar",
+      "module": "ORBIT-MOD-SCHEDULING",
+      "summary": "Schedule-scoped calendar metadata and source definition reference.",
+      "schema": "schemas/0.2.0-draft.1/scheduling.schema.json#/$defs/calendar",
+      "fields": [
+        {
+          "name": "id",
+          "required": true,
+          "meaning": "Record URI, stable for the same entity across snapshots."
+        },
+        {
+          "name": "kind",
+          "required": true,
+          "meaning": "Record discriminator."
+        },
+        {
+          "name": "provenance",
+          "required": true,
+          "meaning": "Source, source-scoped native ID and optional derivation evidence."
+        },
+        {
+          "name": "schedule",
+          "required": true
+        },
+        {
+          "name": "timeZone",
+          "required": true
+        },
+        {
+          "name": "definition",
+          "required": true
+        }
+      ],
+      "localReferences": {
+        "schedule": [
+          "schedule"
+        ]
+      },
+      "example": "examples/composed-twin/staging-site.json"
+    },
+    {
+      "kind": "activity",
+      "module": "ORBIT-MOD-SCHEDULING",
+      "summary": "A planned unit of work scoped to a schedule.",
+      "schema": "schemas/0.2.0-draft.1/scheduling.schema.json#/$defs/activity",
+      "fields": [
+        {
+          "name": "id",
+          "required": true,
+          "meaning": "Record URI, stable for the same entity across snapshots."
+        },
+        {
+          "name": "kind",
+          "required": true,
+          "meaning": "Record discriminator."
+        },
+        {
+          "name": "provenance",
+          "required": true,
+          "meaning": "Source, source-scoped native ID and optional derivation evidence."
+        },
+        {
+          "name": "schedule",
+          "required": true
+        },
+        {
+          "name": "name",
+          "required": true
+        },
+        {
+          "name": "window",
+          "required": false,
+          "meaning": "Half-open range with known-offset start and exclusive end."
+        }
+      ],
+      "localReferences": {
+        "schedule": [
+          "schedule"
+        ]
+      },
+      "example": "examples/composed-twin/staging-site.json"
+    },
+    {
+      "kind": "precedence",
+      "module": "ORBIT-MOD-SCHEDULING",
+      "summary": "A directed, typed relation with explicit lag basis.",
+      "schema": "schemas/0.2.0-draft.1/scheduling.schema.json#/$defs/precedence",
+      "fields": [
+        {
+          "name": "id",
+          "required": true,
+          "meaning": "Record URI, stable for the same entity across snapshots."
+        },
+        {
+          "name": "kind",
+          "required": true,
+          "meaning": "Record discriminator."
+        },
+        {
+          "name": "provenance",
+          "required": true,
+          "meaning": "Source, source-scoped native ID and optional derivation evidence."
+        },
+        {
+          "name": "predecessor",
+          "required": true
+        },
+        {
+          "name": "successor",
+          "required": true
+        },
+        {
+          "name": "relation",
+          "required": true
+        },
+        {
+          "name": "lagMinutes",
+          "required": true,
+          "meaning": "Signed number in minutes. Interpret only with lagBasis."
+        },
+        {
+          "name": "lagBasis",
+          "required": true,
+          "meaning": "Elapsed clock time or working time on the stated schedule calendar."
+        },
+        {
+          "name": "calendar",
+          "required": false
+        }
+      ],
+      "localReferences": {
+        "predecessor": [
+          "activity"
+        ],
+        "successor": [
+          "activity"
+        ],
+        "calendar": [
+          "calendar"
+        ]
+      },
+      "example": "examples/composed-twin/staging-site.json"
+    },
+    {
+      "kind": "work-package",
+      "module": "ORBIT-MOD-EXECUTION",
+      "summary": "Activities, a workspace and a bounded execution window.",
+      "schema": "schemas/0.2.0-draft.1/execution.schema.json#/$defs/work-package",
+      "fields": [
+        {
+          "name": "id",
+          "required": true,
+          "meaning": "Record URI, stable for the same entity across snapshots."
+        },
+        {
+          "name": "kind",
+          "required": true,
+          "meaning": "Record discriminator."
+        },
+        {
+          "name": "provenance",
+          "required": true,
+          "meaning": "Source, source-scoped native ID and optional derivation evidence."
+        },
+        {
+          "name": "workspace",
+          "required": true
+        },
+        {
+          "name": "activities",
+          "required": true
+        },
+        {
+          "name": "window",
+          "required": true,
+          "meaning": "Half-open range with known-offset start and exclusive end."
+        }
+      ],
+      "localReferences": {
+        "workspace": [
+          "workspace"
+        ],
+        "activities": [
+          "activity"
+        ]
+      },
+      "example": "examples/composed-twin/staging-site.json"
+    },
+    {
+      "kind": "constraint",
+      "module": "ORBIT-MOD-EXECUTION",
+      "summary": "Typed restriction with target, validity and evidence.",
+      "schema": "schemas/0.2.0-draft.1/execution.schema.json#/$defs/constraint",
+      "fields": [
+        {
+          "name": "id",
+          "required": true,
+          "meaning": "Record URI, stable for the same entity across snapshots."
+        },
+        {
+          "name": "kind",
+          "required": true,
+          "meaning": "Record discriminator."
+        },
+        {
+          "name": "provenance",
+          "required": true,
+          "meaning": "Source, source-scoped native ID and optional derivation evidence."
+        },
+        {
+          "name": "target",
+          "required": true
+        },
+        {
+          "name": "constraintType",
+          "required": true
+        },
+        {
+          "name": "window",
+          "required": true,
+          "meaning": "Half-open range with known-offset start and exclusive end."
+        },
+        {
+          "name": "evidence",
+          "required": true
+        }
+      ],
+      "localReferences": {
+        "target": [
+          "activity",
+          "work-package",
+          "workspace"
+        ],
+        "evidence": [
+          "entity",
+          "source"
+        ]
+      },
+      "example": "examples/composed-twin/staging-site.json"
+    },
+    {
+      "kind": "proposal",
+      "module": "ORBIT-MOD-EXECUTION",
+      "summary": "Requested change tied to the originating baseline and proposer.",
+      "schema": "schemas/0.2.0-draft.1/execution.schema.json#/$defs/proposal",
+      "fields": [
+        {
+          "name": "id",
+          "required": true,
+          "meaning": "Record URI, stable for the same entity across snapshots."
+        },
+        {
+          "name": "kind",
+          "required": true,
+          "meaning": "Record discriminator."
+        },
+        {
+          "name": "provenance",
+          "required": true,
+          "meaning": "Source, source-scoped native ID and optional derivation evidence."
+        },
+        {
+          "name": "target",
+          "required": true
+        },
+        {
+          "name": "baselineRevision",
+          "required": true
+        },
+        {
+          "name": "proposedWindow",
+          "required": true
+        },
+        {
+          "name": "actor",
+          "required": true
+        },
+        {
+          "name": "createdAt",
+          "required": true
+        }
+      ],
+      "localReferences": {
+        "target": [
+          "activity",
+          "work-package"
+        ]
+      },
+      "example": "examples/composed-twin/staging-site.json"
+    },
+    {
+      "kind": "decision",
+      "module": "ORBIT-MOD-EXECUTION",
+      "summary": "Reviewer decision for one immutable proposal record.",
+      "schema": "schemas/0.2.0-draft.1/execution.schema.json#/$defs/decision",
+      "fields": [
+        {
+          "name": "id",
+          "required": true,
+          "meaning": "Record URI, stable for the same entity across snapshots."
+        },
+        {
+          "name": "kind",
+          "required": true,
+          "meaning": "Record discriminator."
+        },
+        {
+          "name": "provenance",
+          "required": true,
+          "meaning": "Source, source-scoped native ID and optional derivation evidence."
+        },
+        {
+          "name": "proposal",
+          "required": true
+        },
+        {
+          "name": "actor",
+          "required": true
+        },
+        {
+          "name": "outcome",
+          "required": true
+        },
+        {
+          "name": "decidedAt",
+          "required": true
+        }
+      ],
+      "localReferences": {
+        "proposal": [
+          "proposal"
+        ]
+      },
+      "example": "examples/composed-twin/staging-site.json"
+    },
+    {
+      "kind": "authorization",
+      "module": "ORBIT-MOD-EXECUTION",
+      "summary": "Separate permission evidence scoped to a decision, action and interval.",
+      "schema": "schemas/0.2.0-draft.1/execution.schema.json#/$defs/authorization",
+      "fields": [
+        {
+          "name": "id",
+          "required": true,
+          "meaning": "Record URI, stable for the same entity across snapshots."
+        },
+        {
+          "name": "kind",
+          "required": true,
+          "meaning": "Record discriminator."
+        },
+        {
+          "name": "provenance",
+          "required": true,
+          "meaning": "Source, source-scoped native ID and optional derivation evidence."
+        },
+        {
+          "name": "decision",
+          "required": true
+        },
+        {
+          "name": "actor",
+          "required": true
+        },
+        {
+          "name": "permission",
+          "required": true
+        },
+        {
+          "name": "action",
+          "required": true
+        },
+        {
+          "name": "window",
+          "required": true,
+          "meaning": "Half-open range with known-offset start and exclusive end."
+        }
+      ],
+      "localReferences": {
+        "decision": [
+          "decision"
+        ]
+      },
+      "example": "examples/composed-twin/staging-site.json"
+    },
+    {
+      "kind": "state-assertion",
+      "module": "ORBIT-MOD-STATE",
+      "summary": "Planned, observed, inferred or actual claim with effective and recorded times.",
+      "schema": "schemas/0.2.0-draft.1/state.schema.json#/$defs/state-assertion",
+      "fields": [
+        {
+          "name": "id",
+          "required": true,
+          "meaning": "Record URI, stable for the same entity across snapshots."
+        },
+        {
+          "name": "kind",
+          "required": true,
+          "meaning": "Record discriminator."
+        },
+        {
+          "name": "provenance",
+          "required": true,
+          "meaning": "Source, source-scoped native ID and optional derivation evidence."
+        },
+        {
+          "name": "subject",
+          "required": true
+        },
+        {
+          "name": "property",
+          "required": true
+        },
+        {
+          "name": "assertionKind",
+          "required": true
+        },
+        {
+          "name": "value",
+          "required": true
+        },
+        {
+          "name": "effectiveAt",
+          "required": true,
+          "meaning": "Real-world time to which a statement applies."
+        },
+        {
+          "name": "recordedAt",
+          "required": true,
+          "meaning": "Time when the evidence or assertion became known."
+        },
+        {
+          "name": "evidence",
+          "required": false
+        },
+        {
+          "name": "supersedes",
+          "required": false,
+          "meaning": "Later correction that retains the original evidence."
+        }
+      ],
+      "localReferences": {
+        "supersedes": [
+          "state-assertion"
+        ],
+        "evidence": [
+          "entity",
+          "source"
+        ],
+        "subject": [
+          "entity"
+        ]
+      },
+      "example": "examples/composed-twin/staging-site.json"
+    },
+    {
+      "kind": "resource",
+      "module": "ORBIT-MOD-RESOURCES",
+      "summary": "A labor, equipment or material resource.",
+      "schema": "schemas/0.2.0-draft.1/resources.schema.json#/$defs/resource",
+      "fields": [
+        {
+          "name": "id",
+          "required": true,
+          "meaning": "Record URI, stable for the same entity across snapshots."
+        },
+        {
+          "name": "kind",
+          "required": true,
+          "meaning": "Record discriminator."
+        },
+        {
+          "name": "provenance",
+          "required": true,
+          "meaning": "Source, source-scoped native ID and optional derivation evidence."
+        },
+        {
+          "name": "category",
+          "required": true
+        },
+        {
+          "name": "name",
+          "required": true
+        }
+      ],
+      "localReferences": {},
+      "example": "examples/composed-twin/staging-site.json"
+    },
+    {
+      "kind": "resource-assignment",
+      "module": "ORBIT-MOD-RESOURCES",
+      "summary": "Demand, target and quantity during a time window.",
+      "schema": "schemas/0.2.0-draft.1/resources.schema.json#/$defs/resource-assignment",
+      "fields": [
+        {
+          "name": "id",
+          "required": true,
+          "meaning": "Record URI, stable for the same entity across snapshots."
+        },
+        {
+          "name": "kind",
+          "required": true,
+          "meaning": "Record discriminator."
+        },
+        {
+          "name": "provenance",
+          "required": true,
+          "meaning": "Source, source-scoped native ID and optional derivation evidence."
+        },
+        {
+          "name": "resource",
+          "required": true
+        },
+        {
+          "name": "target",
+          "required": true
+        },
+        {
+          "name": "window",
+          "required": true,
+          "meaning": "Half-open range with known-offset start and exclusive end."
+        },
+        {
+          "name": "amount",
+          "required": true
+        },
+        {
+          "name": "unit",
+          "required": true
+        }
+      ],
+      "localReferences": {
+        "resource": [
+          "resource"
+        ],
+        "target": [
+          "activity",
+          "work-package"
+        ]
+      },
+      "example": "examples/composed-twin/staging-site.json"
+    },
+    {
+      "kind": "availability",
+      "module": "ORBIT-MOD-RESOURCES",
+      "summary": "Known amount or explicitly unknown capacity for a time window.",
+      "schema": "schemas/0.2.0-draft.1/resources.schema.json#/$defs/availability",
+      "fields": [
+        {
+          "name": "id",
+          "required": true,
+          "meaning": "Record URI, stable for the same entity across snapshots."
+        },
+        {
+          "name": "kind",
+          "required": true,
+          "meaning": "Record discriminator."
+        },
+        {
+          "name": "provenance",
+          "required": true,
+          "meaning": "Source, source-scoped native ID and optional derivation evidence."
+        },
+        {
+          "name": "resource",
+          "required": true
+        },
+        {
+          "name": "window",
+          "required": true,
+          "meaning": "Half-open range with known-offset start and exclusive end."
+        },
+        {
+          "name": "status",
+          "required": true,
+          "meaning": "Known or unknown. Unknown capacity cannot establish a numerical result."
+        },
+        {
+          "name": "amount",
+          "required": false
+        },
+        {
+          "name": "unit",
+          "required": false
+        }
+      ],
+      "localReferences": {
+        "resource": [
+          "resource"
+        ]
+      },
+      "example": "examples/composed-twin/staging-site.json"
+    },
+    {
+      "kind": "observation",
+      "module": "ORBIT-MOD-OBSERVATIONS",
+      "summary": "Field evidence with phenomenon and recorded time and optional correction lineage.",
+      "schema": "schemas/0.2.0-draft.1/observations.schema.json#/$defs/observation",
+      "fields": [
+        {
+          "name": "id",
+          "required": true,
+          "meaning": "Record URI, stable for the same entity across snapshots."
+        },
+        {
+          "name": "kind",
+          "required": true,
+          "meaning": "Record discriminator."
+        },
+        {
+          "name": "provenance",
+          "required": true,
+          "meaning": "Source, source-scoped native ID and optional derivation evidence."
+        },
+        {
+          "name": "target",
+          "required": true
+        },
+        {
+          "name": "property",
+          "required": true
+        },
+        {
+          "name": "phenomenonTime",
+          "required": true,
+          "meaning": "Time of the underlying observation, distinct from recordedAt."
+        },
+        {
+          "name": "recordedAt",
+          "required": true,
+          "meaning": "Time when the evidence or assertion became known."
+        },
+        {
+          "name": "result",
+          "required": true
+        },
+        {
+          "name": "unit",
+          "required": false
+        },
+        {
+          "name": "supersedes",
+          "required": false,
+          "meaning": "Later correction that retains the original evidence."
+        }
+      ],
+      "localReferences": {
+        "target": [
+          "activity",
+          "asset",
+          "work-package"
+        ],
+        "supersedes": [
+          "observation"
+        ]
+      },
+      "example": "examples/composed-twin/staging-site.json"
+    },
+    {
+      "kind": "scenario",
+      "module": "ORBIT-MOD-SIMULATION",
+      "summary": "A hypothetical alternative bound to baseline, model, inputs and assumptions.",
+      "schema": "schemas/0.2.0-draft.1/simulation.schema.json#/$defs/scenario",
+      "fields": [
+        {
+          "name": "id",
+          "required": true,
+          "meaning": "Record URI, stable for the same entity across snapshots."
+        },
+        {
+          "name": "kind",
+          "required": true,
+          "meaning": "Record discriminator."
+        },
+        {
+          "name": "provenance",
+          "required": true,
+          "meaning": "Source, source-scoped native ID and optional derivation evidence."
+        },
+        {
+          "name": "baselineRevision",
+          "required": true
+        },
+        {
+          "name": "model",
+          "required": true
+        },
+        {
+          "name": "assumptions",
+          "required": true
+        },
+        {
+          "name": "inputs",
+          "required": true
+        }
+      ],
+      "localReferences": {
+        "inputs": [
+          "entity",
+          "source"
+        ]
+      },
+      "example": "examples/composed-twin/staging-site.json"
+    },
+    {
+      "kind": "simulation-result",
+      "module": "ORBIT-MOD-SIMULATION",
+      "summary": "A metric for a scenario, separate from observation evidence.",
+      "schema": "schemas/0.2.0-draft.1/simulation.schema.json#/$defs/simulation-result",
+      "fields": [
+        {
+          "name": "id",
+          "required": true,
+          "meaning": "Record URI, stable for the same entity across snapshots."
+        },
+        {
+          "name": "kind",
+          "required": true,
+          "meaning": "Record discriminator."
+        },
+        {
+          "name": "provenance",
+          "required": true,
+          "meaning": "Source, source-scoped native ID and optional derivation evidence."
+        },
+        {
+          "name": "scenario",
+          "required": true
+        },
+        {
+          "name": "metric",
+          "required": true
+        },
+        {
+          "name": "value",
+          "required": true
+        },
+        {
+          "name": "unit",
+          "required": true
+        },
+        {
+          "name": "computedAt",
+          "required": true
+        }
+      ],
+      "localReferences": {
+        "scenario": [
+          "scenario"
+        ]
+      },
+      "example": "examples/composed-twin/staging-site.json"
+    }
+  ]
+}

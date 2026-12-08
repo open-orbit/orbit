@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "specificationRevision": "dce4ec5c5df409b11f987a24daaa9f5f34fa69cb",
+  "repositories": {
+    "orbit-python": {
+      "revision": "60d42512c6fb3b08e748d3135b5ee34f17d09c60",
+      "manifest": "sdk.json"
+    },
+    "orbit-typescript": {
+      "revision": "00aad14f8be16785d425accd42a4a30f3dd5332e",
+      "manifest": "sdk.json"
+    },
+    "orbit-adapters": {
+      "revision": "8752384343b560b858aee9b68c6cc0c0fe9a0f30",
+      "manifest": "adapters.json"
+    },
+    "orbit-examples": {
+      "revision": "b12dda79c3595edb9d2f5ddd0bfb491656512022",
+      "manifest": "examples.json"
+    },
+    "orbit-viewer": {
+      "revision": "a4789cdb7e7983b623ce07a8080044fd8754508a",
+      "manifest": "viewer.json"
+    },
+    "orbit-planner": {
+      "revision": "36da3334f049bdd577087a84d9c8c589381b724f",
+      "manifest": "planner.json"
+    },
+    "orbit-mcp": {
+      "revision": "27cead258678bd3251c0521672c4e75d3bcea5a7",
+      "manifest": "mcp.json"
+    }
+  }
+}

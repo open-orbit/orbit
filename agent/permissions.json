@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "status": "proposed",
+  "scope": "One local composed-twin snapshot selected by the operator",
+  "permissions": {
+    "read": {"agentInvocable": true, "tools": ["search_entities", "inspect_entity", "analyze_work_package"]},
+    "propose": {"agentInvocable": true, "tools": ["propose_work_window"]},
+    "approve-proposals": {"agentInvocable": false, "tools": []}
+  },
+  "defaultSession": ["read"],
+  "operatorOptIn": ["propose"],
+  "approval": {
+    "verifiedIdentitySource": "trusted host session outside the agent tool call",
+    "decisionFields": ["decision", "reviewer", "action", "proposalSha256", "snapshotSha256", "validFrom", "validUntil"],
+    "requiredPermission": "approve-proposals",
+    "action": "reschedule-work-package",
+    "checks": ["exact proposal digest", "exact snapshot bytes and baseline revision", "current half-open validity window", "recomputed supported constraints"],
+    "allowedOutcome": "approved-for-simulation",
+    "auditOutcomeFields": ["status", "reviewer", "proposalSha256", "mutationPerformed"]
+  },
+  "executionActions": []
+}

@@ -23,6 +23,10 @@
 - [Phase 2 requirements](requirements/README.md): Stakeholders, use cases, requirement categories, standards and acceptance cases
 - [Competency questions](requirements/competency-questions.json): Trace scenario questions to requirements and expected answers
 
+- [Reference implementations](docs/reference-implementations.md): SDKs, input adapters, Cesium and examples
+- [Agent capabilities](agent/capabilities.json): Machine-readable tools, permissions and transport
+- [Agent entity index](agent/entities.json): Record schemas, sources and references
+
 ## Organization navigation
 
 - [Ecosystem manifest](ecosystem.json): Repository owners, dependencies and agent entry points

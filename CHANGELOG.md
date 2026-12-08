@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- Publish versioned Python and TypeScript SDKs, the IFC/P6/GIS adapters,
+  Cesium integration and the synthetic example projects.
+- Document agent capabilities and run local semantic search, constraint
+  evidence, proposal and human review through a reproducible MCP pilot.
+
 - Propose the composed-twin Core and eight module contracts in draft 0.2.0-draft.1.
 - Add schema and semantic checks, a JSON-LD projection, portable directory,
   immutable revision API and revision notification contracts for review.
