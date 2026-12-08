@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "cases": [
+    {
+      "id": "ORBIT-CASE-0001",
+      "title": "Delivery staging and scheduling handover",
+      "evidenceType": "synthetic-measured-baseline",
+      "useCases": ["ORBIT-UC-0001", "ORBIT-UC-0002", "ORBIT-UC-0003", "ORBIT-UC-0012"],
+      "input": "examples/staging-pilot/pilot.json",
+      "result": "research/exchange-comparison-results.json",
+      "purpose": "Compare preservation under IFC-native, native files with an explicit crosswalk and Staging Exchange 0.1.0."
+    },
+    {
+      "id": "ORBIT-CASE-0002",
+      "title": "Beam-installation planning and evidence exchange",
+      "evidenceType": "synthetic-measured",
+      "useCases": ["ORBIT-UC-0004", "ORBIT-UC-0005", "ORBIT-UC-0006", "ORBIT-UC-0007", "ORBIT-UC-0008", "ORBIT-UC-0010", "ORBIT-UC-0011", "ORBIT-UC-0012"],
+      "input": "https://github.com/open-orbit/orbit-examples/blob/b12dda79c3595edb9d2f5ddd0bfb491656512022/cases/planning/snapshot.json",
+      "result": "research/phase-seven/results.json",
+      "purpose": "Measure five-domain record preservation across two SDK directions and assess local versus MCP agent tool behavior."
+    },
+    {
+      "id": "ORBIT-CASE-0003",
+      "title": "Public survey and scheduling control data",
+      "evidenceType": "public-source-narrow-measurements",
+      "useCases": ["ORBIT-UC-0001", "ORBIT-UC-0003"],
+      "input": "examples/external-benchmark/sources.json",
+      "result": "research/external-benchmark-results.json",
+      "purpose": "Verify a published US survey mark and preservation of selected records in two public XER examples."
+    }
+  ]
+}

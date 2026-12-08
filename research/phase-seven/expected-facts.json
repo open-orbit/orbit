@@ -1,0 +1,303 @@
+{
+  "version": 1,
+  "case": "ORBIT-CASE-0002",
+  "comparison": "exact JSON values for selected groups",
+  "facts": [
+    {
+      "id": "asset-identity",
+      "domain": "assets",
+      "collection": "entities",
+      "record": "urn:example:record:crane-pad",
+      "expected": {
+        "kind": "asset",
+        "provenance": {
+          "source": "urn:example:source:1",
+          "nativeId": "crane-pad"
+        }
+      }
+    },
+    {
+      "id": "model-source",
+      "domain": "assets",
+      "collection": "sources",
+      "record": "urn:example:source:1",
+      "expected": {
+        "system": "urn:example:system:ifc",
+        "revision": "model-2",
+        "uri": "https://data.example/ifc/export-2"
+      }
+    },
+    {
+      "id": "representation",
+      "domain": "assets",
+      "collection": "entities",
+      "record": "urn:example:record:representation",
+      "expected": {
+        "target": "urn:example:record:crane-pad",
+        "href": "urn:example:representation:control",
+        "mediaType": "model/gltf+json"
+      }
+    },
+    {
+      "id": "asset-activity-link",
+      "domain": "assets",
+      "collection": "relationships",
+      "record": "urn:example:record:link",
+      "expected": {
+        "type": "urn:open-orbit:relationship:related-to",
+        "source": "urn:example:record:crane-pad",
+        "target": "urn:example:record:install"
+      }
+    },
+    {
+      "id": "coordinate-frame",
+      "domain": "spatial",
+      "collection": "entities",
+      "record": "urn:example:record:site-frame",
+      "expected": {
+        "crs": "http://www.opengis.net/def/crs/EPSG/0/32618",
+        "axes": [
+          "easting",
+          "northing"
+        ],
+        "unit": "m"
+      }
+    },
+    {
+      "id": "projected-position",
+      "domain": "spatial",
+      "collection": "entities",
+      "record": "urn:example:record:position",
+      "expected": {
+        "target": "urn:example:record:crane-pad",
+        "frame": "urn:example:record:site-frame",
+        "eastNorthMetres": [
+          499996,
+          4500003
+        ]
+      }
+    },
+    {
+      "id": "workspace-bounds",
+      "domain": "spatial",
+      "collection": "entities",
+      "record": "urn:example:record:staging-area",
+      "expected": {
+        "frame": "urn:example:record:site-frame",
+        "lowerEastNorthMetres": [
+          499990,
+          4500000
+        ],
+        "upperEastNorthMetres": [
+          500010,
+          4500020
+        ]
+      }
+    },
+    {
+      "id": "workspace-activity-binding",
+      "domain": "spatial",
+      "collection": "entities",
+      "record": "urn:example:record:install-package",
+      "expected": {
+        "workspace": "urn:example:record:staging-area",
+        "activities": [
+          "urn:example:record:install"
+        ],
+        "window": {
+          "start": "2026-01-19T09:00:00Z",
+          "end": "2026-01-19T11:00:00Z"
+        }
+      }
+    },
+    {
+      "id": "schedule-baseline",
+      "domain": "schedule",
+      "collection": "sources",
+      "record": "urn:example:source:schedule",
+      "expected": {
+        "system": "urn:example:system:scheduler",
+        "revision": "baseline-2",
+        "uri": "https://data.example/schedule/baseline-2"
+      }
+    },
+    {
+      "id": "activity-identity-and-time",
+      "domain": "schedule",
+      "collection": "entities",
+      "record": "urn:example:record:install",
+      "expected": {
+        "schedule": "urn:example:record:schedule",
+        "provenance": {
+          "source": "urn:example:source:schedule",
+          "nativeId": "install"
+        },
+        "window": {
+          "start": "2026-01-19T09:00:00Z",
+          "end": "2026-01-19T11:00:00Z"
+        }
+      }
+    },
+    {
+      "id": "precedence-direction",
+      "domain": "schedule",
+      "collection": "entities",
+      "record": "urn:example:record:dependency",
+      "expected": {
+        "predecessor": "urn:example:record:setup",
+        "successor": "urn:example:record:install",
+        "relation": "finish-to-start"
+      }
+    },
+    {
+      "id": "working-lag",
+      "domain": "schedule",
+      "collection": "entities",
+      "record": "urn:example:record:dependency",
+      "expected": {
+        "lagMinutes": 60,
+        "lagBasis": "working",
+        "calendar": "urn:example:record:calendar"
+      }
+    },
+    {
+      "id": "calendar-reference",
+      "domain": "schedule",
+      "collection": "entities",
+      "record": "urn:example:record:calendar",
+      "expected": {
+        "schedule": "urn:example:record:schedule",
+        "timeZone": "America/New_York",
+        "definition": "https://data.example/calendars/morning"
+      }
+    },
+    {
+      "id": "equipment-identity",
+      "domain": "resources",
+      "collection": "entities",
+      "record": "urn:example:record:crane",
+      "expected": {
+        "category": "equipment",
+        "name": "Crane",
+        "provenance": {
+          "source": "urn:example:source:planner",
+          "nativeId": "crane"
+        }
+      }
+    },
+    {
+      "id": "quantity-and-assignment",
+      "domain": "resources",
+      "collection": "entities",
+      "record": "urn:example:record:assignment",
+      "expected": {
+        "resource": "urn:example:record:crane",
+        "target": "urn:example:record:install",
+        "amount": 1,
+        "unit": "ea",
+        "window": {
+          "start": "2026-01-19T09:00:00Z",
+          "end": "2026-01-19T11:00:00Z"
+        }
+      }
+    },
+    {
+      "id": "known-capacity",
+      "domain": "resources",
+      "collection": "entities",
+      "record": "urn:example:record:available",
+      "expected": {
+        "resource": "urn:example:record:crane",
+        "status": "known",
+        "amount": 1,
+        "unit": "ea",
+        "window": {
+          "start": "2026-01-19T11:00:00Z",
+          "end": "2026-01-19T13:00:00Z"
+        }
+      }
+    },
+    {
+      "id": "known-zero-capacity",
+      "domain": "resources",
+      "collection": "entities",
+      "record": "urn:example:record:crane-removed",
+      "expected": {
+        "resource": "urn:example:record:crane",
+        "status": "known",
+        "amount": 0,
+        "unit": "ea",
+        "window": {
+          "start": "2026-01-19T09:00:00Z",
+          "end": "2026-01-19T11:00:00Z"
+        }
+      }
+    },
+    {
+      "id": "original-observation",
+      "domain": "observations",
+      "collection": "entities",
+      "record": "urn:example:record:observed",
+      "expected": {
+        "target": "urn:example:record:install",
+        "phenomenonTime": "2026-01-19T10:00:00Z",
+        "recordedAt": "2026-01-19T10:15:00Z",
+        "result": 0.25,
+        "unit": "ratio"
+      }
+    },
+    {
+      "id": "correction-lineage",
+      "domain": "observations",
+      "collection": "entities",
+      "record": "urn:example:record:corrected",
+      "expected": {
+        "target": "urn:example:record:install",
+        "supersedes": "urn:example:record:observed",
+        "phenomenonTime": "2026-01-19T10:00:00Z",
+        "recordedAt": "2026-01-19T10:45:00Z",
+        "result": 0.3
+      }
+    },
+    {
+      "id": "observation-source",
+      "domain": "observations",
+      "collection": "sources",
+      "record": "urn:example:source:observations",
+      "expected": {
+        "system": "urn:example:system:field-inspection",
+        "revision": "observations-1",
+        "uri": "https://data.example/observations/1"
+      }
+    },
+    {
+      "id": "actual-assertion-evidence",
+      "domain": "observations",
+      "collection": "entities",
+      "record": "urn:example:record:actual",
+      "expected": {
+        "subject": "urn:example:record:install",
+        "assertionKind": "actual",
+        "evidence": [
+          "urn:example:record:corrected"
+        ],
+        "effectiveAt": "2026-01-19T10:00:00Z",
+        "recordedAt": "2026-01-19T10:45:00Z",
+        "value": 0.3
+      }
+    },
+    {
+      "id": "separate-planned-assertion",
+      "domain": "observations",
+      "collection": "entities",
+      "record": "urn:example:record:plan",
+      "expected": {
+        "subject": "urn:example:record:install",
+        "assertionKind": "planned",
+        "effectiveAt": "2026-01-19T11:00:00Z",
+        "recordedAt": "2026-01-19T09:00:00Z",
+        "value": 1
+      }
+    }
+  ]
+}

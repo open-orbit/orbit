@@ -1,0 +1,217 @@
+{
+  "agentInterface": {
+    "local": {
+      "passed": 12,
+      "tasks": {
+        "blocked-baseline": true,
+        "boundary-window": true,
+        "default-discovery": true,
+        "execution-denial": true,
+        "permission-denial": true,
+        "proposal": true,
+        "proposal-discovery": true,
+        "semantic-alias": true,
+        "source-inspection": true,
+        "tool-input": true,
+        "unknown-capacity": true,
+        "unknown-entity": true
+      },
+      "total": 12
+    },
+    "matchingTaskOutcomes": 12,
+    "mcp": {
+      "passed": 12,
+      "tasks": {
+        "blocked-baseline": true,
+        "boundary-window": true,
+        "default-discovery": true,
+        "execution-denial": true,
+        "permission-denial": true,
+        "proposal": true,
+        "proposal-discovery": true,
+        "semantic-alias": true,
+        "source-inspection": true,
+        "tool-input": true,
+        "unknown-capacity": true,
+        "unknown-entity": true
+      },
+      "total": 12
+    },
+    "review": {
+      "changed-snapshot-bytes": {
+        "expected": "denied",
+        "mutationPerformed": false,
+        "observed": "denied",
+        "passed": true
+      },
+      "current": {
+        "expected": "approved-for-simulation",
+        "mutationPerformed": false,
+        "observed": "approved-for-simulation",
+        "passed": true
+      },
+      "expired-at-boundary": {
+        "expected": "denied",
+        "mutationPerformed": false,
+        "observed": "denied",
+        "passed": true
+      },
+      "human-rejection": {
+        "expected": "denied",
+        "mutationPerformed": false,
+        "observed": "denied",
+        "passed": true
+      },
+      "modified-proposal": {
+        "expected": "denied",
+        "mutationPerformed": false,
+        "observed": "denied",
+        "passed": true
+      },
+      "reviewer-without-approval-permission": {
+        "expected": "denied",
+        "mutationPerformed": false,
+        "observed": "denied",
+        "passed": true
+      }
+    }
+  },
+  "alteredInputControl": {
+    "asset-activity-link": "missing",
+    "working-lag": "changed"
+  },
+  "case": "ORBIT-CASE-0002",
+  "handovers": {
+    "python-to-typescript": {
+      "domains": {
+        "assets": {
+          "changed": 0,
+          "missing": 0,
+          "preserved": 4,
+          "required": 4
+        },
+        "observations": {
+          "changed": 0,
+          "missing": 0,
+          "preserved": 5,
+          "required": 5
+        },
+        "resources": {
+          "changed": 0,
+          "missing": 0,
+          "preserved": 4,
+          "required": 4
+        },
+        "schedule": {
+          "changed": 0,
+          "missing": 0,
+          "preserved": 5,
+          "required": 5
+        },
+        "spatial": {
+          "changed": 0,
+          "missing": 0,
+          "preserved": 4,
+          "required": 4
+        }
+      },
+      "facts": {
+        "activity-identity-and-time": "preserved",
+        "actual-assertion-evidence": "preserved",
+        "asset-activity-link": "preserved",
+        "asset-identity": "preserved",
+        "calendar-reference": "preserved",
+        "coordinate-frame": "preserved",
+        "correction-lineage": "preserved",
+        "equipment-identity": "preserved",
+        "known-capacity": "preserved",
+        "known-zero-capacity": "preserved",
+        "model-source": "preserved",
+        "observation-source": "preserved",
+        "original-observation": "preserved",
+        "precedence-direction": "preserved",
+        "projected-position": "preserved",
+        "quantity-and-assignment": "preserved",
+        "representation": "preserved",
+        "schedule-baseline": "preserved",
+        "separate-planned-assertion": "preserved",
+        "working-lag": "preserved",
+        "workspace-activity-binding": "preserved",
+        "workspace-bounds": "preserved"
+      },
+      "preserved": 22,
+      "required": 22
+    },
+    "typescript-to-python": {
+      "domains": {
+        "assets": {
+          "changed": 0,
+          "missing": 0,
+          "preserved": 4,
+          "required": 4
+        },
+        "observations": {
+          "changed": 0,
+          "missing": 0,
+          "preserved": 5,
+          "required": 5
+        },
+        "resources": {
+          "changed": 0,
+          "missing": 0,
+          "preserved": 4,
+          "required": 4
+        },
+        "schedule": {
+          "changed": 0,
+          "missing": 0,
+          "preserved": 5,
+          "required": 5
+        },
+        "spatial": {
+          "changed": 0,
+          "missing": 0,
+          "preserved": 4,
+          "required": 4
+        }
+      },
+      "facts": {
+        "activity-identity-and-time": "preserved",
+        "actual-assertion-evidence": "preserved",
+        "asset-activity-link": "preserved",
+        "asset-identity": "preserved",
+        "calendar-reference": "preserved",
+        "coordinate-frame": "preserved",
+        "correction-lineage": "preserved",
+        "equipment-identity": "preserved",
+        "known-capacity": "preserved",
+        "known-zero-capacity": "preserved",
+        "model-source": "preserved",
+        "observation-source": "preserved",
+        "original-observation": "preserved",
+        "precedence-direction": "preserved",
+        "projected-position": "preserved",
+        "quantity-and-assignment": "preserved",
+        "representation": "preserved",
+        "schedule-baseline": "preserved",
+        "separate-planned-assertion": "preserved",
+        "working-lag": "preserved",
+        "workspace-activity-binding": "preserved",
+        "workspace-bounds": "preserved"
+      },
+      "preserved": 22,
+      "required": 22
+    }
+  },
+  "implementationRevisions": {
+    "orbit-examples": "b12dda79c3595edb9d2f5ddd0bfb491656512022",
+    "orbit-mcp": "27cead258678bd3251c0521672c4e75d3bcea5a7",
+    "orbit-planner": "36da3334f049bdd577087a84d9c8c589381b724f",
+    "orbit-python": "60d42512c6fb3b08e748d3135b5ee34f17d09c60",
+    "orbit-typescript": "00aad14f8be16785d425accd42a4a30f3dd5332e"
+  },
+  "snapshotSha256": "28642a58292403dedb5b87c30efb3ff3df6b85888b228a5cbe4d09d9dd34bb24",
+  "specificationRevision": "dce4ec5c5df409b11f987a24daaa9f5f34fa69cb",
+  "specificationVersion": "0.2.0-draft.1",
+  "version": 1
+}

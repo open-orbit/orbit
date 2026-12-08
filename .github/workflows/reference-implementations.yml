@@ -3,6 +3,9 @@ on:
   push:
     paths:
       - 'agent/**'
+      - 'research/phase-seven/**'
+      - 'tools/evaluate_phase_seven.py'
+      - 'tools/phase-seven-roundtrip.mjs'
       - 'conformance/phase-five-six-results.json'
       - 'tools/fetch_reference_repos.py'
       - 'tools/run_reference_demo.py'
@@ -10,6 +13,9 @@ on:
   pull_request:
     paths:
       - 'agent/**'
+      - 'research/phase-seven/**'
+      - 'tools/evaluate_phase_seven.py'
+      - 'tools/phase-seven-roundtrip.mjs'
       - 'conformance/phase-five-six-results.json'
       - 'tools/fetch_reference_repos.py'
       - 'tools/run_reference_demo.py'
@@ -49,3 +55,7 @@ jobs:
         run: |
           python tools/run_reference_demo.py "$RUNNER_TEMP/orbit-reference" > "$RUNNER_TEMP/orbit-reference-report.json"
           diff -u conformance/phase-five-six-results.json "$RUNNER_TEMP/orbit-reference-report.json"
+      - name: Reproduce the research evaluation
+        run: |
+          python tools/evaluate_phase_seven.py "$RUNNER_TEMP/orbit-reference" > "$RUNNER_TEMP/orbit-research-report.json"
+          diff -u research/phase-seven/results.json "$RUNNER_TEMP/orbit-research-report.json"
