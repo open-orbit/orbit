@@ -1,19 +1,21 @@
-<p align="center"><img src="docs/brand/orbit-logo.png" width="420" alt="Open ORBIT logo"></p>
+<img src="docs/brand/orbit-logo.png" width="96" alt="Open ORBIT logo">
 
-# ORBIT specification
+# Open ORBIT
+
+ORBIT is an open specification for exchanging construction digital twin data.
+Its first profile links a model object, its location and the schedule activity
+that uses it. In the [staging-area example](examples/staging-exchange/0.1.0/staging-area.json),
+those links tell a planner where a delivery goes and when it can start.
 
 [Documentation website](https://open-orbit.github.io/) ·
 [Specification](specification/README.md) ·
-[Modules](specification/modules/index.json) ·
-[Roadmap](ROADMAP.md) ·
-[Standards Registry](https://github.com/open-orbit/orbit-registry) ·
-[Release 0.1.0](releases/0.1.0/README.md) ·
-[Contribute](CONTRIBUTING.md)
+[Research and replication](research/phase-seven/README.md) ·
+[Standards Registry](https://github.com/open-orbit/orbit-registry)
 
-ORBIT is an open, modular, JSON-first interoperability specification for the
-built environment. The initial use case links model objects, locations and
-schedules for construction execution planning. Existing formats remain
-sources of truth for their domain data.
+| Version | Scope and status |
+| --- | --- |
+| [Staging Exchange 0.1.0](releases/0.1.0/README.md) | Accepted profile for a staging location and its delivery schedule. |
+| [Composed Twin 0.2.0-draft.1](releases/0.2.0-draft.1/README.md) | Draft for review, with a wider set of modules and reproducible research results. |
 
 ## Project progress
 
@@ -21,7 +23,13 @@ sources of truth for their domain data.
 
 ![14 of 16 milestones complete](docs/figures/progress.svg)
 
-**Completed**
+**Remaining**
+
+- [Ratify and release the broader specification](research/phase-seven/release-scope.md)
+- [Run an independent replication or field case with partners](research/phase-seven/partnerships.md)
+
+<details>
+<summary>Completed milestones</summary>
 
 - [Repository foundation, governance and licenses](LICENSE.md)
 - [Three P0 repositories initialized](ecosystem.json)
@@ -38,43 +46,40 @@ sources of truth for their domain data.
 - [Publish the Phase 7 evaluation and working manuscript](releases/0.2.0-draft.1/README.md)
 - [Publish the English documentation site](docs/README.md)
 
-**Remaining**
-
-- [Ratify and release the broader specification](research/phase-seven/release-scope.md)
-- [Run an independent replication or field case with partners](research/phase-seven/partnerships.md)
+</details>
 
 <!-- progress:end -->
 
-## Architecture
+See the [roadmap](ROADMAP.md) for the full delivery checklist.
+
+## Work with ORBIT
+
+| Task | Starting point |
+| --- | --- |
+| Check an exchange file | [Staging profile](specification/profiles/staging-exchange/README.md), [JSON Schema](schemas/staging-exchange-0.1.0.schema.json) and [validator](https://github.com/open-orbit/orbit-validator/releases/tag/v0.1.0) |
+| Build an integration | [Reference implementations](docs/reference-implementations.md), [module index](specification/modules/index.json) and [draft exchange contracts](specification/exchange/README.md) |
+| Reproduce the results | [Construction cases and methods](research/phase-seven/README.md), [working manuscript](research/phase-seven/manuscript.md) and [research gap assessment](research/gap-review/README.md) |
+
+<details>
+<summary>Architecture diagram</summary>
 
 [![ORBIT architecture from source systems through modules and profiles to applications](docs/figures/orbit-system-overview.svg)](docs/architecture.md)
 
-[Module dependency graph](docs/figures/orbit-module-architecture.svg) ·
-[Repository architecture](docs/organization.md) ·
-[Architecture figures](docs/figures/README.md)
+[Module dependencies](docs/figures/orbit-module-architecture.svg) ·
+[Repository structure](docs/organization.md) ·
+[Other figures](docs/figures/README.md)
 
-## Choose a starting point
+</details>
 
-| If you are… | Start here |
-| --- | --- |
-| Implementing an exchange | [Staging Exchange 0.1.0](specification/profiles/staging-exchange/README.md), [fixtures](examples/staging-exchange/0.1.0/staging-area.json) and the [installable validator](https://github.com/open-orbit/orbit-validator/releases/tag/v0.1.0) |
-| Evaluating interoperability | [Pilot measurements](research/staging-area-results.md), [gap assessment](research/gap-review/README.md), [Phase 1 validation plan](research/gap-review/validation-plan.md) and [registry](https://github.com/open-orbit/orbit-registry) |
-| Prototyping a composed twin | [Core draft](specification/core/universal-core.md), [module composition](specification/composition.md) and [technical contracts](specification/exchange/README.md) |
-| Building or validating an implementation | [Reference implementations](docs/reference-implementations.md) and [verification report](conformance/reference-implementation.md) |
-| Connecting an agent | [Agent guide](agent/README.md) and [machine-readable capabilities](agent/capabilities.json) |
-| Reproducing the evidence | [Phase 7 results and manuscript](research/phase-seven/README.md) |
-| Reviewing project requirements | [Phase 2 baseline](requirements/README.md) and [competency questions](requirements/competency-questions.json) |
-| Working with a coding or research agent | [AGENTS.md](AGENTS.md), [orbit.json](orbit.json), [ecosystem.json](ecosystem.json) and [llms.txt](llms.txt) |
+## Contribute
 
-## Validate locally
-
-Use Python 3.12 and a virtual environment.
+Start with the [contribution guide](CONTRIBUTING.md) and [validation guide](VALIDATION.md).
+Use Python 3.12 and a virtual environment for the repository checks.
 
 ```sh
 python -m pip install -r tools/requirements.txt
 python tools/check.py
 ```
 
-See [validation](VALIDATION.md) for individual fixture diagnostics and
-[diagram authoring](docs/figures/README.md) to regenerate the graphics.
-Staging Exchange 0.1.0 is accepted. The broader ORBIT specification remains in development. See [license terms](LICENSE.md).
+[Repository manifest](orbit.json) · [Agent guide](AGENTS.md) ·
+[Reading list](llms.txt) · [Licenses](LICENSE.md)
