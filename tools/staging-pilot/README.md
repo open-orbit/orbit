@@ -19,6 +19,10 @@ The command emits JSON and exits nonzero when a measurement or expected
 diagnostic differs. Pass `--output <new-directory>` to keep the rewritten IFC
 and schedule files. The source files remain the inputs for each run.
 
+For the horizontal GIS check, PROJ and Proj4js compare the IFC-derived UTM
+point in longitude/latitude and round-trip it in projected metres. The
+runner also checks a known point on the UTM zone's central meridian.
+
 The pilot has its own [CI workflow](../../.github/workflows/staging-pilot.yml).
 The standard repository checks in [VALIDATION.md](../../VALIDATION.md) require
 neither a Node installation nor a Java runtime. See the

@@ -23,6 +23,47 @@
     "northing",
     "height"
   ],
+  "horizontalGisCheck": {
+    "discrepanciesMetres": {
+      "engineAgreement": 9.666096358938559e-10,
+      "proj4jsControlPoint": 0.0,
+      "proj4jsRoundTrip": 1.0982599495976003e-09,
+      "projControlPoint": 0.0,
+      "projRoundTrip": 1.0982599495976003e-09
+    },
+    "eastNorthMetres": [
+      499996.0,
+      4500003.0
+    ],
+    "engines": {
+      "proj": {
+        "lonLat": [
+          -75.00004731279739,
+          40.65088354192012
+        ],
+        "pyproj": "3.7.2",
+        "version": "9.5.1"
+      },
+      "proj4js": {
+        "lonLat": [
+          -75.00004731279739,
+          40.65088354192013
+        ],
+        "version": "2.23.0"
+      }
+    },
+    "horizontalToleranceMetres": 0.001,
+    "sourceAxisOrder": [
+      "easting",
+      "northing"
+    ],
+    "sourceCrs": "EPSG:32618",
+    "targetAxisOrder": [
+      "longitude",
+      "latitude"
+    ],
+    "targetCrs": "EPSG:4326"
+  },
   "ifc": {
     "ifcopenshell-reading-web-ifc": {
       "assignments": [

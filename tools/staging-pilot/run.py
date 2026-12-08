@@ -16,6 +16,8 @@ import jpype
 import jpype.imports
 import mpxj  # Registers the MPXJ classpath before the JVM starts.
 
+from gis import check_horizontal_crs
+
 HERE = Path(__file__).resolve().parent
 FIXTURES = HERE.parents[1] / "examples" / "staging-pilot"
 XML_NS = {"p": "http://schemas.microsoft.com/project"}
@@ -177,6 +179,11 @@ def run(output):
         if residuals[name] > expected["toleranceMetres"]:
             raise ValueError(f"{name}: spatial residual {residuals[name]} exceeds tolerance")
 
+    exported = observations["ifcopenshell-reading-web-ifc"]
+    gis = check_horizontal_crs(
+        exported["conversion"]["crs"], projected_point(exported), expected["toleranceMetres"]
+    )
+
     unlocated = output / "missing-map-conversion.ifc"
     incomplete = ifcopenshell.open(str(ifc_path))
     incomplete.remove(incomplete.by_type("IfcMapConversion")[0])
@@ -226,6 +233,7 @@ def run(output):
             "schedule": {**schedule, "sha256": fingerprint(schedule_path)},
         },
         "ifc": observations, "spatialResidualMetres": residuals,
+        "horizontalGisCheck": gis,
         "fixtureAxisOrder": expected["axes"],
         "missingTransform": "unresolved",
         "schedules": schedule_readings,
