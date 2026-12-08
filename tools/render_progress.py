@@ -12,7 +12,7 @@ END = "<!-- progress:end -->"
 def outputs():
     data = json.loads((ROOT / "progress.json").read_text())
     items = data["milestones"]
-    labels = {"done": "Completed", "in-review": "In review", "planned": "Remaining"}
+    labels = {"planned": "Remaining", "in-review": "In review", "done": "Completed milestones"}
     if not items or len({item["id"] for item in items}) != len(items):
         raise ValueError("Milestone IDs must be unique and the list must not be empty.")
     for item in items:
@@ -36,7 +36,9 @@ def outputs():
     lines = [f"![{fraction}](docs/figures/progress.svg)", ""]
     for state, label in labels.items():
         entries = [f"- [{item['title']}]({item['reference']})" for item in items if item["status"] == state]
-        if entries:
+        if entries and state == "done":
+            lines += ["<details>", f"<summary>{label}</summary>", "", *entries, "", "</details>", ""]
+        elif entries:
             lines += [f"**{label}**", "", *entries, ""]
     readme = ROOT / "README.md"
     before, remainder = readme.read_text().split(START, 1)
