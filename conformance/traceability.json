@@ -151,6 +151,51 @@
         "examples/staging-exchange/cross-source-precedence.json",
         "examples/staging-exchange/invalid-position.json"
       ]
+    },
+    {
+      "id": "ORBIT-TEST-0017",
+      "title": "Accepted Staging Exchange 0.1.0 structural verification",
+      "requirement": "ORBIT-REQ-0001",
+      "status": "available",
+      "fixtures": [
+        "examples/staging-exchange/0.1.0/staging-area.json",
+        "examples/staging-exchange/0.1.0/invalid-position.json",
+        "examples/staging-exchange/0.1.0/wrong-source-kind.json"
+      ]
+    },
+    {
+      "id": "ORBIT-TEST-0018",
+      "title": "Accepted Staging Exchange 0.1.0 structural verification",
+      "requirement": "ORBIT-REQ-0002",
+      "status": "available",
+      "fixtures": [
+        "examples/staging-exchange/0.1.0/staging-area.json",
+        "examples/staging-exchange/0.1.0/missing-activity.json",
+        "examples/staging-exchange/0.1.0/duplicate-native-id.json"
+      ]
+    },
+    {
+      "id": "ORBIT-TEST-0019",
+      "title": "Accepted Staging Exchange 0.1.0 structural verification",
+      "requirement": "ORBIT-REQ-0003",
+      "status": "available",
+      "fixtures": [
+        "examples/staging-exchange/0.1.0/staging-area.json",
+        "examples/staging-exchange/0.1.0/cyclic-precedence.json",
+        "examples/staging-exchange/0.1.0/repeated-precedence-pair.json",
+        "examples/staging-exchange/0.1.0/cross-source-precedence.json"
+      ]
+    },
+    {
+      "id": "ORBIT-TEST-0020",
+      "title": "Accepted Staging Exchange 0.1.0 structural verification",
+      "requirement": "ORBIT-REQ-0012",
+      "status": "available",
+      "fixtures": [
+        "examples/staging-exchange/0.1.0/staging-area.json",
+        "examples/staging-exchange/0.1.0/missing-activity.json",
+        "examples/staging-exchange/0.1.0/invalid-position.json"
+      ]
     }
   ]
 }

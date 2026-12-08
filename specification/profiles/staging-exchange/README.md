@@ -1,8 +1,7 @@
-# Staging Exchange 0.1
+# Staging Exchange 0.1.0
 
-Status: Draft for maintainer review. The clauses below are normative within this
-draft. Conformance claims identify the exact draft version. This document is
-subject to change before ratification.
+Status: Accepted on 2026-12-07. Conformance claims identify the exact profile
+version. The five rules retain the substance of [draft.1](draft-1.md).
 
 ## Scope
 
@@ -16,9 +15,9 @@ conformance remain separate work.
 ## Normative clauses
 
 **ORBIT-STG-001. Document contract.** A conforming document MUST satisfy the
-[Staging Exchange JSON Schema](../../../schemas/staging-exchange.schema.json)
+[Staging Exchange JSON Schema](../../../schemas/staging-exchange-0.1.0.schema.json)
 and carry the profile marker `ORBIT-PROFILE-STAGING` and version
-`0.1.0-draft.1`. JSON objects MUST have unique member names.
+`0.1.0`. JSON objects MUST have unique member names.
 [MUST follows BCP 14](https://www.rfc-editor.org/rfc/rfc8174.html).
 
 **ORBIT-STG-002. Identity and provenance.** Source IDs MUST be unique within the
@@ -38,7 +37,7 @@ assertion by the producer. The schema checks its syntax. A positional
 conformance claim additionally requires verifying the CRS definition and
 checking positions against an independently established control point with a
 stated tolerance. Height, coordinate epoch and transformation history are
-outside this draft profile.
+outside this profile.
 
 **ORBIT-STG-004. Staging links.** Each asset-to-activity pair MUST resolve to
 one asset and one activity in the same document. The asset is the place used
@@ -47,7 +46,7 @@ by the linked activity. Each pair MUST occur at most once.
 **ORBIT-STG-005. Precedence.** Each precedence pair MUST resolve to a
 predecessor and successor from the same schedule source. Each ordered pair
 MUST occur at most once. Precedence MUST be acyclic. The sole relation in
-this draft is finish-to-start, with integer elapsed lag minutes greater than
+this profile is finish-to-start, with integer elapsed lag minutes greater than
 or equal to zero. Elapsed lag is clock time. Producers MUST reject or report
 a mapping loss before emitting an input calendar-based lag as elapsed minutes
 unless the converted meaning is supported by the source and explicitly
@@ -65,6 +64,6 @@ version, fixture suite and any separately tested positional claims. The example
 asserts a synthetic CRS and the tests do not certify field accuracy.
 
 Run `python tools/check.py` or inspect a single case using the
-[validator instructions](../../../VALIDATION.md). The
-[conformance trace](../../../conformance/traceability.json) indexes the experimental
-tests. See [the proposed decision record](../../../decisions/ORBIT-ADR-0009.md).
+[validator instructions](../../../VALIDATION.md). The [versioned conformance suite](../../../conformance/staging-exchange-0.1.0.md)
+records the independent checks. See the [decision](../../../decisions/ORBIT-ADR-0009.md)
+and [approved RFC](../../../rfcs/0001-staging-exchange.md).

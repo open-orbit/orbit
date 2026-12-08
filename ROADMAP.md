@@ -84,7 +84,7 @@ in the structured roadmap linked above.
 - [ ] Specify the Simulation module
 - [ ] Investigate portable digital twin packages
 - [ ] Develop API and event specifications
-- [ ] Define conformance requirements. See the [Staging Exchange draft](specification/profiles/staging-exchange/README.md).
+- [ ] Define conformance requirements. See the [accepted Staging Exchange 0.1.0 profile](specification/profiles/staging-exchange/README.md).
 
 ### Phase 5 — Reference Implementation
 

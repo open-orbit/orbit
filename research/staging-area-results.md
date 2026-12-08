@@ -64,3 +64,6 @@ partial consumer. Complete independent conformance remains open.
 
 See [the runner](../tools/staging-pilot/README.md) and the
 [machine-readable observations](staging-area-observations.json).
+
+The later [0.1.0 verification](../conformance/staging-exchange-0.1.0.md)
+adds a second producer and cross-validation with both implementations.

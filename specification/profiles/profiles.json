@@ -52,8 +52,8 @@
     },
     {
       "id": "ORBIT-PROFILE-STAGING",
-      "name": "Staging Exchange 0.1",
-      "maturity": "proposed",
+      "name": "Staging Exchange 0.1.0",
+      "maturity": "accepted",
       "modules": [
         "ORBIT-MOD-CORE",
         "ORBIT-MOD-GEOMETRY",

@@ -97,6 +97,17 @@ class RepositoryTests(unittest.TestCase):
         path.write_text('{"profile": "a", "profile": "b"}', encoding="utf-8")
         self.assertEqual([error.code for error in validate_staging_file(path)], ["json.invalid"])
 
+    def test_staging_acceptance_changes_the_version_marker_only(self):
+        release = json.loads((self.root / "schemas/staging-exchange-0.1.0.schema.json").read_text())
+        legacy = json.loads((self.root / "schemas/staging-exchange.schema.json").read_text())
+        self.assertEqual(release["properties"]["version"], {"const": "0.1.0"})
+        self.assertEqual(legacy["properties"]["version"], {"const": "0.1.0-draft.1"})
+        release["properties"]["version"] = legacy["properties"]["version"]
+        self.assertEqual(release, legacy)
+        for version in ("staging-area.json", "0.1.0/staging-area.json"):
+            document = self.root / "examples" / "staging-exchange" / version
+            self.assertEqual(validate_staging_file(document), [])
+
     def test_missing_specification_file(self):
         (self.root / "specification/core/experimental-exchange.md").unlink()
         self.assertIn("file.missing", self.codes())

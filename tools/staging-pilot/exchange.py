@@ -1,4 +1,4 @@
-"""Build the Staging Exchange draft document for the verified pilot crosswalk."""
+"""Build the Staging Exchange document for the verified pilot crosswalk."""
 
 
 class MappingLoss(ValueError):
@@ -22,7 +22,7 @@ def build_exchange(model, schedule, east_north, provenance):
     activity_ids = {uid: f"activity-{uid}" for uid in native_ids}
     return {
         "profile": "ORBIT-PROFILE-STAGING",
-        "version": "0.1.0-draft.1",
+        "version": "0.1.0",
         "sources": [
             {"id": source, "kind": source, **provenance[source]}
             for source in ("model", "schedule")

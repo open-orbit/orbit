@@ -1,0 +1,49 @@
+{
+  "stagingExchange": {
+    "artifact": "staging-exchange.json",
+    "consumer": {
+      "links": [
+        {
+          "activityUid": "20",
+          "elementGuid": "0000000000000000000002",
+          "modelRevision": "baseline-01",
+          "position": {
+            "crs": "EPSG:32618",
+            "eastNorthMetres": [
+              499996,
+              4500003
+            ]
+          },
+          "scheduleRevision": "elapsed-lag-01"
+        }
+      ],
+      "precedence": [
+        {
+          "elapsedLagMinutes": 60,
+          "predecessorUid": "10",
+          "successorUid": "20",
+          "type": "finish-to-start"
+        }
+      ]
+    },
+    "elapsedSourceSha256": "83236d69632465007cd1b084b079e80172d18fbe359d6f9e032a9d88f324b6a4",
+    "profile": "ORBIT-PROFILE-STAGING",
+    "validatedArtifacts": [
+      "staging-exchange.json",
+      "staging-exchange-node.json"
+    ],
+    "version": "0.1.0",
+    "workingTimeLagRejected": {
+      "node": true,
+      "python": "The source must explicitly use elapsed minutes or elapsed hours."
+    }
+  },
+  "tools": {
+    "ifcopenshell": "0.9.0.post1",
+    "java": "21.0.13.1",
+    "mpxj": "16.10.0",
+    "node": "v23.11.0",
+    "python": "3.12.0",
+    "web-ifc": "0.0.81"
+  }
+}

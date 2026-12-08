@@ -56,3 +56,11 @@ local copies with the names in the [input manifest](../../examples/external-benc
 Use `--survey-only` for the offline control check. The pilot workflow runs
 the survey check on changes. Its manual `external_xer` option runs the complete
 benchmark. See [measured results](../../research/external-benchmark.md).
+
+## Accepted profile checks
+
+The pilot includes two independent producers and writes `staging-exchange.json`
+and `staging-exchange-node.json` with version `0.1.0`. The Python and Ajv
+validators check both outputs. Both producers reject the original
+working-time input. Run the independent fixture suite with
+`node --test tools/staging-pilot/staging-conformance.test.mjs`.

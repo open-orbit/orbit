@@ -58,7 +58,9 @@
     "externalBenchmark": "research/external-benchmark.md",
     "externalBenchmarkResults": "research/external-benchmark-results.json",
     "organizationArchitecture": "docs/organization.md",
-    "registrySnapshot": "registry/snapshot.json"
+    "registrySnapshot": "registry/snapshot.json",
+    "stagingConformance": "conformance/staging-exchange-0.1.0.md",
+    "stagingConformanceObservations": "conformance/staging-exchange-0.1.0-observations.json"
   },
   "registries": {
     "modules": {
@@ -160,7 +162,7 @@
     {
       "id": "staging-exchange",
       "status": "draft",
-      "document": "specification/profiles/staging-exchange/README.md",
+      "document": "specification/profiles/staging-exchange/draft-1.md",
       "schema": "schemas/staging-exchange.schema.json",
       "check": "staging-exchange",
       "fixtures": [
@@ -211,6 +213,61 @@
           ]
         }
       ]
+    },
+    {
+      "id": "staging-exchange-0.1.0",
+      "status": "accepted",
+      "document": "specification/profiles/staging-exchange/README.md",
+      "schema": "schemas/staging-exchange-0.1.0.schema.json",
+      "check": "staging-exchange",
+      "fixtures": [
+        {
+          "path": "examples/staging-exchange/0.1.0/staging-area.json",
+          "errors": []
+        },
+        {
+          "path": "examples/staging-exchange/0.1.0/duplicate-native-id.json",
+          "errors": [
+            "id.duplicate"
+          ]
+        },
+        {
+          "path": "examples/staging-exchange/0.1.0/missing-activity.json",
+          "errors": [
+            "reference.unresolved"
+          ]
+        },
+        {
+          "path": "examples/staging-exchange/0.1.0/wrong-source-kind.json",
+          "errors": [
+            "reference.source-kind"
+          ]
+        },
+        {
+          "path": "examples/staging-exchange/0.1.0/cyclic-precedence.json",
+          "errors": [
+            "dependency.cycle"
+          ]
+        },
+        {
+          "path": "examples/staging-exchange/0.1.0/repeated-precedence-pair.json",
+          "errors": [
+            "id.duplicate"
+          ]
+        },
+        {
+          "path": "examples/staging-exchange/0.1.0/cross-source-precedence.json",
+          "errors": [
+            "reference.schedule-scope"
+          ]
+        },
+        {
+          "path": "examples/staging-exchange/0.1.0/invalid-position.json",
+          "errors": [
+            "schema.maxItems"
+          ]
+        }
+      ]
     }
   ],
   "schemaFiles": [
@@ -226,6 +283,7 @@
     "schemas/profiles.schema.json",
     "schemas/requirements.schema.json",
     "schemas/roadmap.schema.json",
+    "schemas/staging-exchange-0.1.0.schema.json",
     "schemas/staging-exchange.schema.json",
     "schemas/standard-entry.schema.json",
     "schemas/standards-registry.schema.json",
@@ -275,7 +333,7 @@
     },
     {
       "id": "ORBIT-ADR-0009",
-      "status": "proposed",
+      "status": "accepted",
       "path": "decisions/ORBIT-ADR-0009.md"
     },
     {

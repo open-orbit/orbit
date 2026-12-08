@@ -383,7 +383,8 @@
           "status": {
             "enum": [
               "draft",
-              "experimental"
+              "experimental",
+              "accepted"
             ]
           },
           "document": {

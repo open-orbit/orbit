@@ -3,7 +3,11 @@
   "private": true,
   "type": "module",
   "dependencies": {
+    "ajv": "8.20.0",
+    "ajv-formats": "3.0.1",
+    "jsonc-parser": "3.3.1",
     "proj4": "2.23.0",
+    "saxes": "6.0.0",
     "web-ifc": "0.0.81"
   }
 }

@@ -21,7 +21,10 @@ MANIFEST = "orbit.json"
 MANIFEST_SCHEMA = "schemas/manifest.schema.json"
 SCHEMA_BASE = "https://example.invalid/orbit/schemas/"
 FORMAT_CHECKER = FormatChecker()
-STAGING_SCHEMA = "schemas/staging-exchange.schema.json"
+STAGING_SCHEMAS = {
+    "0.1.0-draft.1": "schemas/staging-exchange.schema.json",
+    "0.1.0": "schemas/staging-exchange-0.1.0.schema.json",
+}
 SKIP = {".git", ".venv", ".venv-pilot", "__pycache__", "node_modules"}
 
 
@@ -425,7 +428,9 @@ def validate_staging_file(path):
         document = read_json_file(path)
     except (OSError, ValueError) as error:
         return [Diagnostic(name, "", "json.invalid", str(error))]
-    schema = read_json_file(ROOT / STAGING_SCHEMA)
+    declared = document.get("version") if isinstance(document, dict) else None
+    version = declared if isinstance(declared, str) and declared in STAGING_SCHEMAS else "0.1.0"
+    schema = read_json_file(ROOT / STAGING_SCHEMAS[version])
     validator = Draft202012Validator(schema, format_checker=FORMAT_CHECKER)
     diagnostics = [
         Diagnostic(name, pointer(error.absolute_path), f"schema.{error.validator}", error.message)
@@ -439,7 +444,7 @@ def main():
     parser.add_argument("--format", choices=("text", "json"), default="text")
     selection = parser.add_mutually_exclusive_group()
     selection.add_argument("--example", help="Validate an indexed example without applying its expected outcome.")
-    selection.add_argument("--staging-exchange", type=Path, metavar="FILE", help="Validate a Staging Exchange draft document.")
+    selection.add_argument("--staging-exchange", type=Path, metavar="FILE", help="Validate a versioned Staging Exchange document.")
     args = parser.parse_args()
     diagnostics = (validate_staging_file(args.staging_exchange)
                    if args.staging_exchange is not None else Repository(ROOT).run(args.example))

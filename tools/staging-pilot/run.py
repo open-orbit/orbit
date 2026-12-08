@@ -154,7 +154,7 @@ def resolve_link(activities, task_uid, project_key=None):
     return {"status": "resolved", "matches": 1, "activity": matches[0]}
 
 
-def exchange_round_trip(output, schedule_path, source_schedule, model, model_revision, expected):
+def exchange_round_trip(output, ifc_path, schedule_path, source_schedule, model, model_revision, expected):
     try:
         for predecessor in source_schedule["predecessors"]:
             elapsed_lag(predecessor)
@@ -179,28 +179,48 @@ def exchange_round_trip(output, schedule_path, source_schedule, model, model_rev
     write_schedule(variant_path, rewritten)
     schedule = read_schedule(rewritten, variant["taskUid"])
     position = projected_point(model)[:2]
-    exchange = build_exchange(model, schedule, position, {
+    provenance = {
         "model": {"system": "Synthetic IFC model", "revision": model_revision,
                   "uri": "urn:orbit:pilot:staging-model:site"},
         "schedule": {"system": "Synthetic MSPDI schedule", "revision": variant["revision"],
                      "uri": "urn:orbit:pilot:staging-schedule:elapsed-lag-01"},
-    })
+    }
+    exchange = build_exchange(model, schedule, position, provenance)
     exchange_path = output / "staging-exchange.json"
     exchange_path.write_text(json.dumps(exchange, indent=2, allow_nan=False) + "\n", encoding="utf-8")
-    subprocess.run([sys.executable, str(HERE.parent / "validate.py"), "--staging-exchange", str(exchange_path)],
-                   check=True, capture_output=True, text=True)
-    result = subprocess.check_output(["node", str(HERE / "read-exchange.mjs"), str(exchange_path)], text=True)
-    consumed = json.loads(result)
-    compare("Independent exchange consumer", consumed, {
+    parameters = output / "exchange-inputs.json"
+    parameters.write_text(json.dumps({"elementGuid": model["elementGuid"], "taskUid": variant["taskUid"],
+                                      "provenance": provenance}), encoding="utf-8")
+    rejected_path = output / "rejected-working-time.json"
+    refused = subprocess.run(["node", str(HERE / "write-exchange.mjs"), str(ifc_path), str(schedule_path),
+                              str(parameters), str(rejected_path)], check=False, capture_output=True, text=True)
+    if refused.returncode == 0 or rejected_path.exists() or "outside the elapsed-time" not in refused.stderr:
+        raise ValueError("The independent producer must reject the original working-time predecessor.")
+    js_path = output / "staging-exchange-node.json"
+    subprocess.run(["node", str(HERE / "write-exchange.mjs"), str(ifc_path), str(variant_path),
+                    str(parameters), str(js_path)], check=True)
+    compare("Independent producers", json.loads(js_path.read_text(encoding="utf-8")), exchange)
+    consumed = {}
+    for produced in (exchange_path, js_path):
+        validation = subprocess.run([sys.executable, str(HERE.parent / "validate.py"), "--staging-exchange",
+                                     str(produced)], capture_output=True, text=True, check=False)
+        if validation.returncode:
+            raise ValueError(f"Rejected generated file {produced.name}: {validation.stdout}{validation.stderr}")
+        result = subprocess.check_output(["node", str(HERE / "read-exchange.mjs"), str(produced)], text=True)
+        consumed[produced.name] = json.loads(result)
+    expected_consumer = {
         "links": [{"modelRevision": model_revision, "scheduleRevision": variant["revision"],
                    "elementGuid": model["elementGuid"], "activityUid": variant["taskUid"],
                    "position": {"crs": expected["crs"], "eastNorthMetres": expected["projectedPoint"][:2]}}],
         "precedence": [{"predecessorUid": variant["predecessorUid"], "successorUid": variant["taskUid"],
                         "type": "finish-to-start", "elapsedLagMinutes": variant["lagTenthsOfAMinute"] // 10}],
-    })
+    }
+    for filename, view in consumed.items():
+        compare(f"Independent consumer of {filename}", view, expected_consumer)
     return {"artifact": exchange_path.name, "profile": exchange["profile"], "version": exchange["version"],
-            "workingTimeLagRejected": rejected, "elapsedSourceSha256": fingerprint(variant_path),
-            "consumer": consumed}
+            "workingTimeLagRejected": {"python": rejected, "node": True},
+            "elapsedSourceSha256": fingerprint(variant_path),
+            "consumer": expected_consumer, "validatedArtifacts": list(consumed)}
 
 
 def run(output):
@@ -272,7 +292,7 @@ def run(output):
     compare("project-scoped link", scoped, {"status": "resolved", "matches": 1, "activity": activity})
     compare("unscoped link", unscoped, {"status": "ambiguous", "matches": 2})
     compare("missing link", missing, {"status": "missing", "matches": 0})
-    contract = exchange_round_trip(output, schedule_path, schedule_readings["source"],
+    contract = exchange_round_trip(output, ifc_path, schedule_path, schedule_readings["source"],
                                    exported, model["revision"], expected)
     return {
         "tools": {
