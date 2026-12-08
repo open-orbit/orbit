@@ -1,0 +1,136 @@
+{
+  "openapi": "3.1.1",
+  "info": {
+    "title": "ORBIT snapshot retrieval draft",
+    "version": "0.2.0-draft.1",
+    "description": "Read a fixed ORBIT draft snapshot revision. Service access policy is deployment-specific."
+  },
+  "servers": [
+    {
+      "url": "https://service.example"
+    }
+  ],
+  "paths": {
+    "/twins/{twinKey}/revisions/{revision}": {
+      "get": {
+        "operationId": "getTwinRevision",
+        "parameters": [
+          {
+            "name": "twinKey",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*$"
+            },
+            "description": "Service-local key for the twin URI."
+          },
+          {
+            "name": "revision",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*$"
+            },
+            "description": "Immutable revision token scoped to the twin."
+          },
+          {
+            "name": "If-None-Match",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "An immutable snapshot.",
+            "headers": {
+              "ETag": {
+                "schema": {
+                  "type": "string"
+                },
+                "description": "Opaque validator for the selected representation.",
+                "required": true
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "../../schemas/0.2.0-draft.1/twin.schema.json"
+                }
+              }
+            }
+          },
+          "304": {
+            "description": "The requested representation matches If-None-Match. No body.",
+            "headers": {
+              "ETag": {
+                "schema": {
+                  "type": "string"
+                },
+                "description": "Opaque validator for the selected representation."
+              }
+            }
+          },
+          "400": {
+            "description": "The path or request is malformed.",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Problem"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "The requested immutable revision is unavailable to the caller.",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Problem"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "Problem": {
+        "description": "ORBIT draft subset of RFC 9457 problem details.",
+        "type": "object",
+        "required": [
+          "type",
+          "title",
+          "status"
+        ],
+        "properties": {
+          "type": {
+            "type": "string",
+            "format": "uri-reference"
+          },
+          "title": {
+            "type": "string"
+          },
+          "detail": {
+            "type": "string"
+          },
+          "instance": {
+            "type": "string",
+            "format": "uri-reference"
+          },
+          "status": {
+            "type": "integer",
+            "minimum": 400,
+            "maximum": 599
+          }
+        }
+      }
+    }
+  }
+}

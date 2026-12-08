@@ -67,7 +67,16 @@
     "stagingConformanceObservations": "conformance/staging-exchange-0.1.0-observations.json",
     "release": "releases/0.1.0/README.md",
     "phaseOneEvidence": "research/phase-one.md",
-    "phaseOneValidation": "research/gap-review/validation-plan.md"
+    "phaseOneValidation": "research/gap-review/validation-plan.md",
+    "universalCore": "specification/core/universal-core.md",
+    "moduleComposition": "specification/composition.md",
+    "draftExchange": "specification/exchange/README.md",
+    "portablePackage": "specification/exchange/portable-package.md",
+    "draftOpenApi": "specification/exchange/openapi.json",
+    "draftSemanticContext": "semantics/context-0.2.0-draft.1.jsonld",
+    "draftMappings": "mappings/composed-twin-0.2.0-draft.1.json",
+    "draftConformance": "conformance/composed-twin-0.2.0-draft.1.md",
+    "composedTwinRfc": "rfcs/0002-composed-twin.md"
   },
   "registries": {
     "modules": {
@@ -285,9 +294,124 @@
           ]
         }
       ]
+    },
+    {
+      "id": "ORBIT-SPEC-COMPOSED-TWIN-0.2.0-DRAFT.1",
+      "status": "draft",
+      "document": "specification/core/universal-core.md",
+      "schema": "schemas/0.2.0-draft.1/twin.schema.json",
+      "check": "composed-twin",
+      "fixtures": [
+        {
+          "path": "examples/composed-twin/staging-site.json",
+          "errors": []
+        },
+        {
+          "path": "examples/composed-twin/core-only.json",
+          "errors": []
+        },
+        {
+          "path": "examples/composed-twin/authorization-after-rejection.json",
+          "errors": [
+            "authorization.decision"
+          ]
+        },
+        {
+          "path": "examples/composed-twin/backdated-correction.json",
+          "errors": [
+            "revision.correction"
+          ]
+        },
+        {
+          "path": "examples/composed-twin/required-unknown-extension.json",
+          "errors": [
+            "extension.unsupported"
+          ]
+        },
+        {
+          "path": "examples/composed-twin/undeclared-module.json",
+          "errors": [
+            "module.undeclared"
+          ]
+        },
+        {
+          "path": "examples/composed-twin/unsatisfied-module-dependency.json",
+          "errors": [
+            "schema.dependentRequired"
+          ]
+        },
+        {
+          "path": "examples/composed-twin/working-lag-without-calendar.json",
+          "errors": [
+            "schema.oneOf"
+          ]
+        },
+        {
+          "path": "examples/composed-twin/wrong-reference-kind.json",
+          "errors": [
+            "reference.kind"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ORBIT-SPEC-PORTABLE-PACKAGE-0.2.0-DRAFT.1",
+      "status": "draft",
+      "document": "specification/exchange/portable-package.md",
+      "schema": "schemas/0.2.0-draft.1/package.schema.json",
+      "check": "portable-package",
+      "fixtures": [
+        {
+          "path": "examples/portable-package/manifest.json",
+          "errors": []
+        },
+        {
+          "path": "examples/portable-package/wrong-digest.json",
+          "errors": [
+            "package.digest"
+          ]
+        },
+        {
+          "path": "examples/portable-package/wrong-media-type.json",
+          "errors": [
+            "package.representation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ORBIT-SPEC-REVISION-EVENT-0.2.0-DRAFT.1",
+      "status": "draft",
+      "document": "specification/exchange/api-events.md",
+      "schema": "schemas/0.2.0-draft.1/revision-published.schema.json",
+      "check": "schema",
+      "fixtures": [
+        {
+          "path": "examples/revision-event/published.json",
+          "errors": []
+        },
+        {
+          "path": "examples/revision-event/invalid-revision.json",
+          "errors": [
+            "schema.pattern"
+          ]
+        }
+      ]
     }
   ],
   "schemaFiles": [
+    "schemas/0.2.0-draft.1/core.schema.json",
+    "schemas/0.2.0-draft.1/execution.schema.json",
+    "schemas/0.2.0-draft.1/geometry.schema.json",
+    "schemas/0.2.0-draft.1/observations.schema.json",
+    "schemas/0.2.0-draft.1/package.schema.json",
+    "schemas/0.2.0-draft.1/resources.schema.json",
+    "schemas/0.2.0-draft.1/revision-published.schema.json",
+    "schemas/0.2.0-draft.1/scheduling.schema.json",
+    "schemas/0.2.0-draft.1/simulation.schema.json",
+    "schemas/0.2.0-draft.1/spatial.schema.json",
+    "schemas/0.2.0-draft.1/state.schema.json",
+    "schemas/0.2.0-draft.1/twin.schema.json",
     "schemas/bibliography.schema.json",
     "schemas/competency-questions.schema.json",
     "schemas/conformance.schema.json",
@@ -359,6 +483,16 @@
       "id": "ORBIT-ADR-0010",
       "status": "accepted",
       "path": "decisions/ORBIT-ADR-0010.md"
+    },
+    {
+      "id": "ORBIT-ADR-0011",
+      "status": "proposed",
+      "path": "decisions/ORBIT-ADR-0011.md"
+    },
+    {
+      "id": "ORBIT-ADR-0012",
+      "status": "proposed",
+      "path": "decisions/ORBIT-ADR-0012.md"
     }
   ],
   "validation": {

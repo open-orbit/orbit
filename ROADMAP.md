@@ -8,8 +8,8 @@ maturity and open questions. Phases can overlap as evidence becomes available.
 | 0. Project Foundation | Scaffold, registries, experimental exchange and automated repository checks. | under review |
 | 1. Standards Landscape and Registry | Verified source records and requirement coverage matrix. | in progress |
 | 2. Requirements Engineering | Stakeholders, scenarios and a traceable requirements baseline. | under review |
-| 3. Conceptual Architecture | Reviewed concept model, boundaries, profiles and dependencies. | planned |
-| 4. Technical Specification | Versioned normative language, schemas and conformance suites. | in progress |
+| 3. Conceptual Architecture | Universal Core, versioned composition and proposed architecture decisions. | under review |
+| 4. Technical Specification | Versioned composed-twin draft, module schemas, exchange interfaces and conformance suite. | under review |
 | 5. Reference Implementation | Validator, interop demonstrators and candidate adapters. | in progress |
 | 6. Agentic AI Integration | Agent discovery, planning scenarios and reviewed decision support. | planned |
 | 7. Scientific Validation and Publication | Reproducible evaluation, review and publication materials. | planned |
@@ -66,31 +66,37 @@ Requirement approval and normative changes use the established review process.
 
 ### Phase 3 — Conceptual Architecture
 
-- [ ] Develop the ORBIT Universal Core
-- [ ] Define entity and identity models
-- [ ] Define the relationship model
-- [ ] Define the temporal model
-- [ ] Define the dynamic state model
-- [ ] Define provenance and versioning
-- [ ] Define the module architecture
-- [ ] Define digital twin composition
-- [ ] Develop the extension mechanism
-- [x] Document [initial architecture decision records](decisions/README.md) for review
+The [architecture baseline](docs/architecture.md) is complete for review in
+[RFC 0002](rfcs/0002-composed-twin.md).
+
+- [x] Develop the [ORBIT Universal Core](specification/core/universal-core.md)
+- [x] Define entity and identity models
+- [x] Define the relationship model
+- [x] Define the temporal model
+- [x] Define the [dynamic state model](specification/modules/state/specification.md)
+- [x] Define provenance and versioning
+- [x] Define the [module architecture](specification/modules/README.md)
+- [x] Define [digital twin composition](specification/composition.md)
+- [x] Develop the extension mechanism
+- [x] Document proposed [identity and time](decisions/ORBIT-ADR-0011.md) and [composition and extensions](decisions/ORBIT-ADR-0012.md) decisions
 
 ### Phase 4 — Technical Specification
 
-- [ ] Develop the JSON Schema architecture
-- [ ] Develop JSON-LD contexts and semantic mappings
-- [ ] Specify the Geometry module
-- [ ] Specify the Geospatial module
-- [ ] Specify the Scheduling module
-- [ ] Specify the Execution Planning module
-- [ ] Specify the Resources module
-- [ ] Specify the Observations module
-- [ ] Specify the Simulation module
-- [ ] Investigate portable digital twin packages
-- [ ] Develop API and event specifications
-- [ ] Define conformance requirements. See the [accepted Staging Exchange 0.1.0 profile](specification/profiles/staging-exchange/README.md).
+The [technical baseline](specification/exchange/README.md) is `0.2.0-draft.1`.
+The proposed contracts have executable checks and await normative review.
+
+- [x] Develop the [JSON Schema architecture](schemas/README.md)
+- [x] Develop [JSON-LD contexts and semantic mappings](semantics/README.md)
+- [x] Specify [Geometry](specification/modules/geometry/specification.md)
+- [x] Specify [Geospatial](specification/modules/spatial/specification.md)
+- [x] Specify [Scheduling](specification/modules/scheduling/specification.md)
+- [x] Specify [Execution Planning](specification/modules/execution/specification.md)
+- [x] Specify [Resources](specification/modules/resources/specification.md)
+- [x] Specify [Observations](specification/modules/observations/specification.md)
+- [x] Specify [Simulation](specification/modules/simulation/specification.md)
+- [x] Investigate [portable digital twin packages](specification/exchange/portable-package.md)
+- [x] Develop [API and event specifications](specification/exchange/api-events.md)
+- [x] Define [draft conformance requirements](conformance/composed-twin-0.2.0-draft.1.md). The [accepted Staging Exchange 0.1.0 profile](specification/profiles/staging-exchange/README.md) has its own suite.
 
 ### Phase 5 — Reference Implementation
 

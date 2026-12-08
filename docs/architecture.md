@@ -2,32 +2,31 @@
 
 | Layer | Responsibility |
 | --- | --- |
-| Existing sources | BIM, CAD, GIS, schedules, IoT, reality capture, ERP and common data environments |
-| Adapters | Translate and link source records while preserving identifiers and provenance |
-| Universal Core | Investigate identity, entities, relationships, time, state, provenance, representations, versioning and composition |
-| Domain modules | Add bounded semantics around shared concepts |
-| Interoperability services | Explore validation, packaging, APIs and exchange |
-| Applications | Apply profiles to planning, production control, infrastructure and operations |
+| Existing sources | BIM, CAD, GIS, schedules, equipment, observations, source documents and common data environments |
+| Adapters | Translate source records and preserve identifiers, versions and provenance |
+| [Universal Core](../specification/core/universal-core.md) | Scoped identity, typed entities and relationships, effective and recorded times, provenance and immutable snapshot revisions |
+| [Modules and profiles](../specification/composition.md) | Versioned domain records, explicit dependencies, scoped deployment profiles and controlled extensions |
+| [Exchange](../specification/exchange/README.md) | Structural and semantic checks, portable packages, immutable reads and revision notifications |
+| Consumers | Construction planning, production control, linked-data inspection and independently implemented tools |
 
-The [module registry](../registry/modules.json) separates priority from maturity.
-Its dependencies are hypotheses for review. See the
-[profiles](../specification/profiles/README.md) for candidate compositions.
+A construction object can have separate geometry and geographic position
+records. An activity can refer to a schedule and a workspace through its work
+package. Resource availability, observations and simulated outcomes retain
+their own timelines and evidence. State assertions keep plans, field evidence
+and derived claims distinguishable. Proposed actions, review decisions and
+permission records remain explicit. The [combined example](../examples/composed-twin/staging-site.json)
+shows these records with model, schedule, inspection and planning sources.
 
-A physical system exists independently of its digital representations.
-An observation records evidence with a source and time. An inference is derived
-and should identify supporting evidence and method. Plans express intended
-states. Simulations express hypothetical scenarios. A decision records a choice.
-Authorization for actions belongs to the responsible system and its operator.
-These distinctions are described in the [glossary](../GLOSSARY.md) and need
-formal modeling before conformance can be defined.
-
-External representations such as IFC, glTF, point clouds, images, rasters and
-simulation files can be referenced without embedding large binaries in JSON.
-Reference resolution, media types, integrity and access controls remain design topics.
+The [module registry](../registry/modules.json) separates priority from
+maturity. The [draft schema](../schemas/0.2.0-draft.1/twin.schema.json)
+implements a proposed subset for conformance development. The
+[accepted Staging Exchange profile](../specification/profiles/staging-exchange/README.md)
+retains its narrower published scope. See [RFC 0002](../rfcs/0002-composed-twin.md)
+for the proposed wider contract and open decisions.
 
 ## Architecture figures
 
 ![Hierarchical view of ORBIT module dependencies, with Core at the top](figures/orbit-module-architecture.svg)
 
-See the [figure index](figures/README.md) for the overall architecture,
-composition, activity semantics and portable package sketches.
+See the [figure index](figures/README.md) for composition, activity semantics
+and portable package illustrations.

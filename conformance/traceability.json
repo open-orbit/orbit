@@ -336,6 +336,76 @@
       "requirement": "ORBIT-REQ-0032",
       "status": "planned",
       "fixtures": []
+    },
+    {
+      "id": "ORBIT-TEST-0041",
+      "title": "Draft position and frame references",
+      "requirement": "ORBIT-REQ-0001",
+      "status": "experimental",
+      "fixtures": [
+        "examples/composed-twin/staging-site.json",
+        "examples/composed-twin/undeclared-module.json"
+      ]
+    },
+    {
+      "id": "ORBIT-TEST-0042",
+      "title": "Draft target reference types",
+      "requirement": "ORBIT-REQ-0002",
+      "status": "experimental",
+      "fixtures": [
+        "examples/composed-twin/staging-site.json",
+        "examples/composed-twin/wrong-reference-kind.json"
+      ]
+    },
+    {
+      "id": "ORBIT-TEST-0043",
+      "title": "Draft working lag and required calendar",
+      "requirement": "ORBIT-REQ-0003",
+      "status": "experimental",
+      "fixtures": [
+        "examples/composed-twin/staging-site.json",
+        "examples/composed-twin/working-lag-without-calendar.json"
+      ]
+    },
+    {
+      "id": "ORBIT-TEST-0044",
+      "title": "Draft workspace and package composition",
+      "requirement": "ORBIT-REQ-0004",
+      "status": "experimental",
+      "fixtures": [
+        "examples/composed-twin/staging-site.json",
+        "examples/composed-twin/unsatisfied-module-dependency.json"
+      ]
+    },
+    {
+      "id": "ORBIT-TEST-0045",
+      "title": "Draft observations and correction time",
+      "requirement": "ORBIT-REQ-0007",
+      "status": "experimental",
+      "fixtures": [
+        "examples/composed-twin/staging-site.json",
+        "examples/composed-twin/backdated-correction.json"
+      ]
+    },
+    {
+      "id": "ORBIT-TEST-0046",
+      "title": "Draft pinned composition and extension handling",
+      "requirement": "ORBIT-REQ-0012",
+      "status": "experimental",
+      "fixtures": [
+        "examples/composed-twin/core-only.json",
+        "examples/composed-twin/required-unknown-extension.json"
+      ]
+    },
+    {
+      "id": "ORBIT-TEST-0047",
+      "title": "Draft decision and authorization separation",
+      "requirement": "ORBIT-REQ-0030",
+      "status": "experimental",
+      "fixtures": [
+        "examples/composed-twin/staging-site.json",
+        "examples/composed-twin/authorization-after-rejection.json"
+      ]
     }
   ]
 }

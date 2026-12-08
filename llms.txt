@@ -8,7 +8,11 @@
 - [Agent instructions](AGENTS.md): Repository workflow and sources of truth
 - [Project manifest](orbit.json): Discover specifications, schemas, registries and checks
 - [Architectural proposal](docs/architecture.md): Layers and information distinctions
-- [Experimental exchange](specification/core/experimental-exchange.md): Prototype data shape
+- [Universal Core draft](specification/core/universal-core.md): Identity, time, relationships and provenance
+- [Composition](specification/composition.md): Modules, versions and extensions
+- [Technical contracts](specification/exchange/README.md): Draft snapshot, packaging, APIs and notifications
+- [Draft conformance](conformance/composed-twin-0.2.0-draft.1.md): Versioned sample suite and acceptance rules
+- [Experimental exchange](specification/core/experimental-exchange.md): Historical prototype data shape
 - [Standards registry](registry/standards.json): Research leads and verified source pointers
 - [Research](research/README.md): Hypothesis, related work and methodology
 - [Validation](VALIDATION.md): Run local checks

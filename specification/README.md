@@ -3,7 +3,9 @@
 Repository contributors maintain proposed and accepted exchange rules here.
 New normative rules require recorded approval.
 
-- [Core](core/README.md)
+- [Universal Core draft](core/universal-core.md) and [module composition](composition.md)
+- [Composed-twin technical contracts](exchange/README.md)
+- [Core prototypes and manifest](core/README.md)
 - [Modules](modules/README.md)
 - [Profiles](profiles/README.md)
 - [Technology candidates](technology.md)

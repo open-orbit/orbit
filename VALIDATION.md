@@ -43,3 +43,17 @@ same schema and semantic rules as the registered fixtures.
 ```sh
 python tools/validate.py --staging-exchange /path/to/staging-exchange.json --format json
 ```
+
+The [composed-twin draft suite](conformance/composed-twin-0.2.0-draft.1.md)
+checks the proposed snapshot, event and package directory. Validate an
+externally generated draft snapshot by its own marker:
+
+```sh
+python tools/validate.py --composed-twin /path/to/snapshot.json --format json
+python tools/validate.py --example examples/portable-package/manifest.json
+```
+
+Repository tests expand the JSON-LD graph and validate the OpenAPI contract
+with resolvers restricted to local schema resources. The fixture tree uses
+synthetic data. Field accuracy and receiving-system behavior need independent
+evidence.
