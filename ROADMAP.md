@@ -12,7 +12,7 @@ maturity and open questions. Phases can overlap as evidence becomes available.
 | 4. Technical Specification | Versioned composed-twin draft, module schemas, exchange interfaces and conformance suite. | under review |
 | 5. Reference Implementation | Independently tested SDKs, validator, input adapters, viewer and example datasets. | under review |
 | 6. Agentic AI Integration | Discoverable agent tools, a local MCP prototype, constraint evidence and reviewable proposals. | under review |
-| 7. Scientific Validation and Publication | Reproducible evaluation, review and publication materials. | planned |
+| 7. Scientific Validation and Publication | Three cases, quantitative evidence, manuscript and public documentation. | under review |
 
 ## Delivery checklist
 
@@ -129,11 +129,11 @@ The [agent prototype](agent/README.md) demonstrates read and proposal capabiliti
 
 ### Phase 7 — Scientific Validation & Publication
 
-- [ ] Develop construction case studies
-- [ ] Evaluate interoperability quantitatively
-- [ ] Evaluate agentic AI compatibility
-- [ ] Compare with existing standards
-- [ ] Prepare scientific publications
-- [ ] Publish the public documentation website
-- [ ] Publish the first stable release
-- [ ] Engage industry and research partners
+- [x] Develop and document three [construction cases](research/phase-seven/README.md#cases)
+- [x] Quantify preservation in the [pinned interoperability evaluation](research/phase-seven/results.json)
+- [x] Evaluate agent-interface compatibility with [scripted tasks and approval controls](research/phase-seven/README.md#metrics-and-controls)
+- [x] Compare existing [standards and research baselines](research/phase-seven/standards-comparison.md)
+- [x] Prepare a [working manuscript](research/phase-seven/manuscript.md) and [reproduction instructions](research/phase-seven/README.md#reproduce)
+- [x] Publish the [public documentation website](https://open-orbit.github.io/)
+- [ ] Publish the first broader stable release after the [scope and approval decision](research/phase-seven/release-scope.md).
+- [ ] Engage industry and research partners. The [replication invitation and candidate channels](research/phase-seven/partnerships.md) are public and participation is open.

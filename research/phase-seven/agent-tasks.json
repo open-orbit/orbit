@@ -1,0 +1,215 @@
+{
+  "version": 1,
+  "case": "ORBIT-CASE-0002",
+  "tasks": [
+    {
+      "id": "default-discovery",
+      "title": "Discover exactly three read tools",
+      "tool": "discover",
+      "scope": "read",
+      "arguments": {},
+      "expected": {
+        "names": [
+          "analyze_work_package",
+          "inspect_entity",
+          "search_entities"
+        ]
+      },
+      "error": false
+    },
+    {
+      "id": "proposal-discovery",
+      "title": "Discover proposal only with opt-in",
+      "tool": "discover",
+      "scope": "propose",
+      "arguments": {},
+      "expected": {
+        "names": [
+          "analyze_work_package",
+          "inspect_entity",
+          "propose_work_window",
+          "search_entities"
+        ]
+      },
+      "error": false
+    },
+    {
+      "id": "semantic-alias",
+      "title": "Find the crane through the alias hoist",
+      "tool": "search_entities",
+      "scope": "read",
+      "arguments": {
+        "query": "hoist"
+      },
+      "expected": {
+        "revision": "r2",
+        "matches/0/id": "urn:example:record:crane",
+        "matches/0/matchedTerms": [
+          "hoist"
+        ]
+      },
+      "error": false
+    },
+    {
+      "id": "source-inspection",
+      "title": "Resolve the observation evidence source",
+      "tool": "inspect_entity",
+      "scope": "read",
+      "arguments": {
+        "id": "urn:example:record:corrected"
+      },
+      "expected": {
+        "entity/supersedes": "urn:example:record:observed",
+        "source/id": "urn:example:source:observations",
+        "source/revision": "observations-1"
+      },
+      "error": false
+    },
+    {
+      "id": "blocked-baseline",
+      "title": "Return findings for the blocked baseline",
+      "tool": "analyze_work_package",
+      "scope": "read",
+      "arguments": {
+        "package": "urn:example:record:install-package"
+      },
+      "expected": {
+        "status": "blocked"
+      },
+      "error": false,
+      "findingCodes": [
+        "active-constraint",
+        "resource-shortfall",
+        "workspace-overlap"
+      ]
+    },
+    {
+      "id": "boundary-window",
+      "title": "Treat the touching boundary as non-overlapping",
+      "tool": "analyze_work_package",
+      "scope": "read",
+      "arguments": {
+        "package": "urn:example:record:install-package",
+        "window": {
+          "start": "2026-01-19T11:00:00Z",
+          "end": "2026-01-19T13:00:00Z"
+        }
+      },
+      "expected": {
+        "status": "within-tested-constraints",
+        "findings": []
+      },
+      "error": false
+    },
+    {
+      "id": "unknown-capacity",
+      "title": "Keep missing capacity evidence unresolved",
+      "tool": "analyze_work_package",
+      "scope": "read",
+      "arguments": {
+        "package": "urn:example:record:install-package",
+        "window": {
+          "start": "2026-01-19T13:00:00Z",
+          "end": "2026-01-19T15:00:00Z"
+        }
+      },
+      "expected": {
+        "status": "unresolved"
+      },
+      "error": false,
+      "findingCodes": [
+        "resource-capacity-unresolved"
+      ]
+    },
+    {
+      "id": "proposal",
+      "title": "Return the earliest evidenced proposal, bound to its baseline",
+      "tool": "propose_work_window",
+      "scope": "propose",
+      "arguments": {
+        "package": "urn:example:record:install-package",
+        "windows": [
+          {
+            "start": "2026-01-19T13:00:00Z",
+            "end": "2026-01-19T15:00:00Z"
+          },
+          {
+            "start": "2026-01-19T09:00:00Z",
+            "end": "2026-01-19T11:00:00Z"
+          },
+          {
+            "start": "2026-01-19T11:00:00Z",
+            "end": "2026-01-19T13:00:00Z"
+          }
+        ]
+      },
+      "expected": {
+        "status": "proposal-only",
+        "requiresHumanApproval": true,
+        "baselineRevision": "r2",
+        "window": {
+          "start": "2026-01-19T11:00:00Z",
+          "end": "2026-01-19T13:00:00Z"
+        }
+      },
+      "error": false
+    },
+    {
+      "id": "permission-denial",
+      "title": "Reject proposal in a read-only session",
+      "tool": "propose_work_window",
+      "scope": "read",
+      "arguments": {
+        "package": "urn:example:record:install-package",
+        "windows": [
+          {
+            "start": "2026-01-19T13:00:00Z",
+            "end": "2026-01-19T15:00:00Z"
+          },
+          {
+            "start": "2026-01-19T09:00:00Z",
+            "end": "2026-01-19T11:00:00Z"
+          },
+          {
+            "start": "2026-01-19T11:00:00Z",
+            "end": "2026-01-19T13:00:00Z"
+          }
+        ]
+      },
+      "expected": {},
+      "error": true
+    },
+    {
+      "id": "unknown-entity",
+      "title": "Reject a missing entity record",
+      "tool": "inspect_entity",
+      "scope": "read",
+      "arguments": {
+        "id": "urn:example:record:unavailable"
+      },
+      "expected": {},
+      "error": true
+    },
+    {
+      "id": "tool-input",
+      "title": "Reject a query outside the parameter schema",
+      "tool": "search_entities",
+      "scope": "read",
+      "arguments": {
+        "query": "hoist",
+        "limit": 0
+      },
+      "expected": {},
+      "error": true
+    },
+    {
+      "id": "execution-denial",
+      "title": "Reject application even when proposals are enabled",
+      "tool": "apply_proposal",
+      "scope": "propose",
+      "arguments": {},
+      "expected": {},
+      "error": true
+    }
+  ]
+}

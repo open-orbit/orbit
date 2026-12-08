@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Publish the Phase 7 case evidence, reproducibility protocol and working manuscript.
+- Launch the English documentation website for specification, tools and research.
+
 - Publish versioned Python and TypeScript SDKs, the IFC/P6/GIS adapters,
   Cesium integration and the synthetic example projects.
 - Document agent capabilities and run local semantic search, constraint

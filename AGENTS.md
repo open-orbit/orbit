@@ -32,7 +32,9 @@ The initial research focus is construction execution planning and production con
    [RFC procedure](rfcs/README.md) for substantial changes.
    Only recorded approval changes a decision to Accepted.
 5. Verify research claims at primary sources. Record provenance and verification
-   scope in the relevant registry or bibliography. Never invent sources, identifiers,
+   scope in the relevant registry or bibliography. For measured case evidence,
+   use the [Phase 7 evaluation](research/phase-seven/README.md) and its pinned inputs.
+   Never invent sources, identifiers,
    standards metadata, licenses or integration capabilities. Mark unknowns as unknown.
    Avoid duplicating instructions or copying proprietary material.
 6. Follow [VALIDATION.md](VALIDATION.md), then run `python tools/check.py`.

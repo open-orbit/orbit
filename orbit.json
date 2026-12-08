@@ -84,7 +84,13 @@
     "agentEntityIndex": "agent/entities.json",
     "agentTools": "agent/tools.json",
     "agentPermissions": "agent/permissions.json",
-    "implementationLock": "agent/implementation-lock.json"
+    "implementationLock": "agent/implementation-lock.json",
+    "scientificEvaluation": "research/phase-seven/README.md",
+    "caseStudies": "research/phase-seven/cases.json",
+    "scientificResults": "research/phase-seven/results.json",
+    "workingManuscript": "research/phase-seven/manuscript.md",
+    "replicationPartners": "research/phase-seven/partnerships.md",
+    "researchArtifact": "releases/0.2.0-draft.1/README.md"
   },
   "registries": {
     "modules": {

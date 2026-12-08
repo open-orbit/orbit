@@ -27,6 +27,10 @@
 - [Agent capabilities](agent/capabilities.json): Machine-readable tools, permissions and transport
 - [Agent entity index](agent/entities.json): Record schemas, sources and references
 
+- [Scientific evaluation](research/phase-seven/README.md): Cases, interoperability metrics and agent-interface evidence
+- [Working manuscript](research/phase-seven/manuscript.md): Methods, results and validity limits
+- [Public documentation](https://open-orbit.github.io/): Specification, tools and research navigation
+
 ## Organization navigation
 
 - [Ecosystem manifest](ecosystem.json): Repository owners, dependencies and agent entry points

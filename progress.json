@@ -1,5 +1,5 @@
 {
-  "scope": "Implementation milestones",
+  "scope": "Project delivery milestones",
   "milestones": [
     {"id": "foundation", "status": "done", "title": "Repository foundation, governance and licenses", "reference": "LICENSE.md"},
     {"id": "repositories", "status": "done", "title": "Three P0 repositories initialized", "reference": "ecosystem.json"},
@@ -10,6 +10,12 @@
     {"id": "ratification", "status": "done", "title": "Ratify Staging Exchange 0.1.0", "reference": "rfcs/0001-staging-exchange.md"},
     {"id": "real-data", "status": "done", "title": "Round-trip representative Primavera XER and surveyed coordinates", "reference": "research/external-benchmark.md"},
     {"id": "research", "status": "done", "title": "Expand the evidence review and independent comparisons", "reference": "research/exchange-comparison.md"},
-    {"id": "implementation", "status": "done", "title": "Release Staging Exchange 0.1.0 and the independently tested validator", "reference": "releases/0.1.0/README.md"}
+    {"id": "implementation", "status": "done", "title": "Release Staging Exchange 0.1.0 and the independently tested validator", "reference": "releases/0.1.0/README.md"},
+    {"id": "composed-twin-draft", "status": "done", "title": "Publish the composed-twin draft and conformance suite", "reference": "specification/exchange/README.md"},
+    {"id": "reference-implementations", "status": "done", "title": "Verify independent SDKs and the MCP prototype", "reference": "conformance/reference-implementation.md"},
+    {"id": "research-artifact", "status": "done", "title": "Publish the Phase 7 evaluation and working manuscript", "reference": "releases/0.2.0-draft.1/README.md"},
+    {"id": "public-documentation", "status": "done", "title": "Publish the English documentation site", "reference": "docs/README.md"},
+    {"id": "composed-twin-release", "status": "planned", "title": "Ratify and release the broader specification", "reference": "research/phase-seven/release-scope.md"},
+    {"id": "external-participation", "status": "planned", "title": "Run an independent replication or field case with partners", "reference": "research/phase-seven/partnerships.md"}
   ]
 }
