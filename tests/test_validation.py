@@ -8,7 +8,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from tools.validate import ROOT, Repository
+from tools.validate import ROOT, Repository, validate_staging_file
 
 
 class RepositoryTests(unittest.TestCase):
@@ -89,6 +89,13 @@ class RepositoryTests(unittest.TestCase):
         errors = Repository(self.root).run(path)
         self.assertEqual([(error.code, error.pointer) for error in errors],
                          [("dependency.cycle", "/precedence")])
+
+    def test_staging_validator_accepts_unindexed_input_and_rejects_duplicate_keys(self):
+        path = self.root.parent / "producer-output.json"
+        shutil.copyfile(self.root / "examples/staging-exchange/staging-area.json", path)
+        self.assertEqual(validate_staging_file(path), [])
+        path.write_text('{"profile": "a", "profile": "b"}', encoding="utf-8")
+        self.assertEqual([error.code for error in validate_staging_file(path)], ["json.invalid"])
 
     def test_missing_specification_file(self):
         (self.root / "specification/core/experimental-exchange.md").unlink()

@@ -44,3 +44,23 @@ loss against this synthetic baseline.
 The UTM control point uses the zone 18N central meridian at the equator.
 The projection parameters and ordered axes are listed in the
 [EPSG:32618 definition](https://epsg.io/32618).
+
+## Staging Exchange producer and consumer
+
+The Python pilot produces a draft Staging Exchange document from the
+cross-read IFC model and MPXJ-rewritten synthetic schedule. A separate
+JavaScript consumer resolves the staging link and confirms the project
+revisions, IFC GUID, projected position, MSPDI task UID, predecessor
+direction and 60 elapsed minutes. The repository validator accepts the file.
+
+The original synthetic schedule uses format 5. The exporter reports a mapping
+loss because the draft only supports elapsed time. The separately declared
+elapsed variant uses format 6, survives the MPXJ rewrite, and supplies the
+positive export case. The original schedule and its calendar exception
+remain the baseline for the raw format round trip. Calendar exceptions
+are outside the draft profile. This experiment uses one fixture and a
+partial consumer. Complete independent conformance remains open.
+[Microsoft MSPDI task schema](https://learn.microsoft.com/en-us/office-project/xml-data-interchange/xml-schema-for-the-tasks-element?view=project-client-odc).
+
+See [the runner](../tools/staging-pilot/README.md) and the
+[machine-readable observations](staging-area-observations.json).

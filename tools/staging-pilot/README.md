@@ -10,7 +10,7 @@ From the repository root:
 ```sh
 python3.12 -m venv .venv-pilot
 . .venv-pilot/bin/activate
-python -m pip install -r tools/staging-pilot/requirements.txt
+python -m pip install -r tools/staging-pilot/requirements.txt -r tools/requirements.txt
 npm ci --prefix tools/staging-pilot --ignore-scripts
 python tools/staging-pilot/run.py
 ```
@@ -27,3 +27,17 @@ The pilot has its own [CI workflow](../../.github/workflows/staging-pilot.yml).
 The standard repository checks in [VALIDATION.md](../../VALIDATION.md) require
 neither a Node installation nor a Java runtime. See the
 [results and scope](../../research/staging-area-results.md).
+
+## Staging Exchange producer and consumer
+
+Run the pilot with `--output <new-directory>` to retain
+`staging-exchange.json`. The pilot exports source-scoped IDs, source revisions,
+the projected staging point, the activity link and elapsed precedence.
+The Python validator checks the output against the draft. A separate
+JavaScript reader resolves the links and compares source fields.
+
+The original MSPDI fixture uses working-time lag. The producer explicitly
+rejects that lag. A separately identified synthetic variant declares elapsed
+hours at the source, is rewritten by MPXJ, and is then eligible for export.
+This design exercises both outcomes without substituting clock time for a
+work calendar. See the [results](../../research/staging-area-results.md).
