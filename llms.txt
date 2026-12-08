@@ -15,6 +15,9 @@
 
 - [Release 0.1.0](releases/0.1.0/README.md): Accepted Staging Exchange, conformance bundle and validator
 - [Phase 1 evidence](research/phase-one.md): Verified standards coverage and open research questions
+- [Phase 1 validation plan](research/gap-review/validation-plan.md): Screening, benchmark, adoption and closure criteria
+- [Phase 2 requirements](requirements/README.md): Stakeholders, use cases, requirement categories, standards and acceptance cases
+- [Competency questions](requirements/competency-questions.json): Trace scenario questions to requirements and expected answers
 
 ## Organization navigation
 

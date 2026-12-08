@@ -196,6 +196,146 @@
         "examples/staging-exchange/0.1.0/missing-activity.json",
         "examples/staging-exchange/0.1.0/invalid-position.json"
       ]
+    },
+    {
+      "id": "ORBIT-TEST-0021",
+      "title": "Transform and verify project coordinates",
+      "requirement": "ORBIT-REQ-0013",
+      "status": "planned",
+      "fixtures": []
+    },
+    {
+      "id": "ORBIT-TEST-0022",
+      "title": "Resolve element-to-activity links in source scope",
+      "requirement": "ORBIT-REQ-0014",
+      "status": "planned",
+      "fixtures": []
+    },
+    {
+      "id": "ORBIT-TEST-0023",
+      "title": "Identify schedule lineage and lag basis",
+      "requirement": "ORBIT-REQ-0015",
+      "status": "planned",
+      "fixtures": []
+    },
+    {
+      "id": "ORBIT-TEST-0024",
+      "title": "Check workspace and time-window conflicts",
+      "requirement": "ORBIT-REQ-0016",
+      "status": "planned",
+      "fixtures": []
+    },
+    {
+      "id": "ORBIT-TEST-0025",
+      "title": "Evaluate whether a constraint applies",
+      "requirement": "ORBIT-REQ-0017",
+      "status": "planned",
+      "fixtures": []
+    },
+    {
+      "id": "ORBIT-TEST-0026",
+      "title": "Check resource availability for an assignment",
+      "requirement": "ORBIT-REQ-0018",
+      "status": "planned",
+      "fixtures": []
+    },
+    {
+      "id": "ORBIT-TEST-0027",
+      "title": "Attach and retrieve field evidence by target and time",
+      "requirement": "ORBIT-REQ-0019",
+      "status": "planned",
+      "fixtures": []
+    },
+    {
+      "id": "ORBIT-TEST-0028",
+      "title": "Compare plan and actual at a reproducible cutoff",
+      "requirement": "ORBIT-REQ-0020",
+      "status": "planned",
+      "fixtures": []
+    },
+    {
+      "id": "ORBIT-TEST-0029",
+      "title": "Compare two execution scenarios",
+      "requirement": "ORBIT-REQ-0021",
+      "status": "planned",
+      "fixtures": []
+    },
+    {
+      "id": "ORBIT-TEST-0030",
+      "title": "Describe constraint findings for agent review",
+      "requirement": "ORBIT-REQ-0022",
+      "status": "planned",
+      "fixtures": []
+    },
+    {
+      "id": "ORBIT-TEST-0031",
+      "title": "Record proposals, decisions and authority separately",
+      "requirement": "ORBIT-REQ-0023",
+      "status": "planned",
+      "fixtures": []
+    },
+    {
+      "id": "ORBIT-TEST-0032",
+      "title": "Compare an exchange across independent readers",
+      "requirement": "ORBIT-REQ-0024",
+      "status": "planned",
+      "fixtures": []
+    },
+    {
+      "id": "ORBIT-TEST-0033",
+      "title": "Version compatibility",
+      "requirement": "ORBIT-REQ-0025",
+      "status": "planned",
+      "fixtures": []
+    },
+    {
+      "id": "ORBIT-TEST-0034",
+      "title": "Outcome reproducibility",
+      "requirement": "ORBIT-REQ-0026",
+      "status": "planned",
+      "fixtures": []
+    },
+    {
+      "id": "ORBIT-TEST-0035",
+      "title": "Offline structural validation",
+      "requirement": "ORBIT-REQ-0027",
+      "status": "planned",
+      "fixtures": []
+    },
+    {
+      "id": "ORBIT-TEST-0036",
+      "title": "Positional accuracy and tolerance",
+      "requirement": "ORBIT-REQ-0028",
+      "status": "planned",
+      "fixtures": []
+    },
+    {
+      "id": "ORBIT-TEST-0037",
+      "title": "Diagnosable and recoverable exchange errors",
+      "requirement": "ORBIT-REQ-0029",
+      "status": "planned",
+      "fixtures": []
+    },
+    {
+      "id": "ORBIT-TEST-0038",
+      "title": "Approval integrity and least privilege",
+      "requirement": "ORBIT-REQ-0030",
+      "status": "planned",
+      "fixtures": []
+    },
+    {
+      "id": "ORBIT-TEST-0039",
+      "title": "Data minimization in shared evidence",
+      "requirement": "ORBIT-REQ-0031",
+      "status": "planned",
+      "fixtures": []
+    },
+    {
+      "id": "ORBIT-TEST-0040",
+      "title": "Portable inspection format",
+      "requirement": "ORBIT-REQ-0032",
+      "status": "planned",
+      "fixtures": []
     }
   ]
 }

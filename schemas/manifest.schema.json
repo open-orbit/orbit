@@ -355,6 +355,12 @@
             "entrySchema"
           ],
           "additionalProperties": false
+        },
+        "stakeholders": {
+          "$ref": "#/properties/registries/properties/useCases"
+        },
+        "competencyQuestions": {
+          "$ref": "#/properties/registries/properties/useCases"
         }
       },
       "required": [
@@ -367,7 +373,9 @@
         "conformance",
         "roadmap",
         "coverage",
-        "gapEvidence"
+        "gapEvidence",
+        "stakeholders",
+        "competencyQuestions"
       ],
       "additionalProperties": false
     },

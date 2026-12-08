@@ -19,7 +19,9 @@
   },
   "schemaReferences": [],
   "requirementReferences": [
-    "ORBIT-REQ-0009"
+    "ORBIT-REQ-0009",
+    "ORBIT-REQ-0021",
+    "ORBIT-REQ-0026"
   ],
   "relatedStandards": [
     "ORBIT-STD-FMI",

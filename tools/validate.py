@@ -214,6 +214,8 @@ class Repository:
             "standards": {"relatedModules": "modules"},
             "profiles": {"modules": "modules", "profileDependencies": "profiles"},
             "requirements": {"useCases": "useCases", "modules": "modules", "standards": "standards"},
+            "useCases": {"actors": "stakeholders"},
+            "competencyQuestions": {"useCase": "useCases", "requirements": "requirements"},
             "bibliography": {"standardId": "standards"},
             "conformance": {"requirement": "requirements", "fixtures": "fixtures"},
             "roadmap": {"dependencies": "roadmap"},
@@ -238,6 +240,7 @@ class Repository:
 
         requirements = {entry["id"]: set(entry["standards"]) for entry in registries["requirements"][1]}
         self.check_coverage(coverage_path, coverage, requirements)
+        self.check_requirements(registries, coverage)
         seen = set()
         for index, entry in enumerate(gap_evidence):
             standard = entry["standard"]
@@ -247,6 +250,48 @@ class Repository:
             elif standard not in ids["standards"]:
                 self.report(gap_path, location, "reference.unresolved", f"Unknown standards entry: {standard}")
             seen.add(standard)
+
+    def check_requirements(self, registries, coverage):
+        requirement_path, records = registries["requirements"]
+        requirements = {entry["id"]: entry for entry in records}
+        coverage_pairs = {(row["requirement"], row["standard"]) for row in coverage}
+        kinds_by_case = {}
+        for index, entry in enumerate(records):
+            for use_case in entry["useCases"]:
+                kinds_by_case.setdefault(use_case, set()).add(entry["kind"])
+            comparison = entry["standardComparison"]
+            pair = (comparison["evidenceRequirement"], comparison["standard"])
+            if comparison["standard"] not in entry["standards"] or pair not in coverage_pairs:
+                self.report(requirement_path, f"/entries/{index}/standardComparison", "reference.unresolved",
+                            "The comparison must list the standard and cite its pair in the pinned coverage matrix.")
+
+        question_path, questions = registries["competencyQuestions"]
+        questioned_cases = {question["useCase"] for question in questions}
+        questioned_requirements = set()
+        for index, question in enumerate(questions):
+            for ident in question["requirements"]:
+                requirement = requirements.get(ident)
+                if requirement is None:
+                    continue
+                if question["useCase"] not in requirement["useCases"]:
+                    self.report(question_path, f"/entries/{index}/requirements", "trace.inconsistent",
+                                f"Requirement {ident} does not trace to the question's use case.")
+                else:
+                    questioned_requirements.add(ident)
+
+        use_case_path, use_cases = registries["useCases"]
+        for index, use_case in enumerate(use_cases):
+            ident = use_case["id"]
+            if ident not in questioned_cases or not {"information", "functional"} <= kinds_by_case.get(ident, set()):
+                self.report(use_case_path, f"/entries/{index}", "trace.incomplete",
+                            "A use case needs a competency question, an information requirement and a functional requirement.")
+
+        conformance_ids = {row["requirement"] for row in registries["conformance"][1]}
+        for index, entry in enumerate(records):
+            ident = entry["id"]
+            if ident not in questioned_requirements or ident not in conformance_ids:
+                self.report(requirement_path, f"/entries/{index}", "trace.incomplete",
+                            "A requirement needs a competency question and a conformance trace.")
 
     def check_coverage(self, path, coverage, requirements):
         seen = set()

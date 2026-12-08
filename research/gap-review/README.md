@@ -59,15 +59,10 @@ requirement-to-standard tracing for the staging-area scenario.
 
 ## Reproduction and next evidence
 
-Use the query log, then expand screening with archived Scopus, Web of Science
-and engineering database exports, backward and forward citation searches,
-and targeted practitioner sources. Record query dates, screening decisions,
-editions and inaccessible material. Have a second reviewer independently
-rate overlaps and reconcile disagreements. The [staging comparison](../exchange-comparison.md)
-uses the same scenario and loss rules across IFC-native, native files with a
-crosswalk and ORBIT. It shows equivalent preservation of the eight selected
-facts. An independently operated platform or ontology baseline and broader
-production scenarios remain follow-up research.
+The [Phase 1 validation plan](validation-plan.md) defines the reproducible
+search, independent review, five-domain benchmark, adoption assessment and
+closure criteria. The [staging comparison](../exchange-comparison.md) supplies
+a measured control for eight selected facts across three paths.
 
 The first ORBIT [exchange profile](../../specification/profiles/staging-exchange/README.md)
 restricts the claim to asset, spatial and scheduling links. Its fixture tests

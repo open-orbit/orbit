@@ -3,7 +3,7 @@
     {
       "id": "ORBIT-REQ-0001",
       "title": "Integrate IFC and geospatial information",
-      "statement": "Carry source element identity and explicit spatial reference metadata.",
+      "statement": "Carry the source model revision and native element ID with the explicit CRS, coordinate order and unit for a positioned asset.",
       "status": "proposed",
       "useCases": [
         "ORBIT-UC-0001"
@@ -17,12 +17,22 @@
         "ORBIT-STD-ISO-19111",
         "ORBIT-STD-GEOJSON",
         "ORBIT-STD-GEOPACKAGE"
-      ]
+      ],
+      "kind": "information",
+      "acceptance": {
+        "positiveCase": "Given two revisions of one IFC object, an exchange preserves both scoped IDs and identifies the CRS, axes and units for the selected position.",
+        "negativeCase": "An omitted CRS produces an unresolved position and the source identity remains available."
+      },
+      "standardComparison": {
+        "standard": "ORBIT-STD-IFC-4-3",
+        "evidenceRequirement": "ORBIT-REQ-0001",
+        "finding": "IfcMapConversion supplies the local-to-map operation. Review the cross-source ID and source revision binding."
+      }
     },
     {
       "id": "ORBIT-REQ-0002",
       "title": "Link building elements to construction activities",
-      "statement": "Link entities and activities with typed, resolvable relationships.",
+      "statement": "Carry the source-scoped element and activity endpoints and the relationship type for each link.",
       "status": "proposed",
       "useCases": [
         "ORBIT-UC-0002"
@@ -35,12 +45,22 @@
         "ORBIT-STD-IFCTASK",
         "ORBIT-STD-IFC-4-3",
         "ORBIT-STD-DTC-ONTOLOGY"
-      ]
+      ],
+      "kind": "information",
+      "acceptance": {
+        "positiveCase": "A staging link names one model element, one activity in a specified schedule and an explicit relation type.",
+        "negativeCase": "With two candidate activity UIDs in different schedules, an unscoped link is ambiguous."
+      },
+      "standardComparison": {
+        "standard": "ORBIT-STD-IFC-4-3",
+        "evidenceRequirement": "ORBIT-REQ-0002",
+        "finding": "IfcRelAssignsToProcess can express product-to-process association. An external scheduler still needs explicit identity and type mapping."
+      }
     },
     {
       "id": "ORBIT-REQ-0003",
       "title": "Import construction schedules",
-      "statement": "Retain activity identity, dependencies and calendar assumptions during import.",
+      "statement": "Import activities and dependencies in their source baseline and preserve calendar assumptions or explicitly report a mapping loss.",
       "status": "proposed",
       "useCases": [
         "ORBIT-UC-0003"
@@ -52,12 +72,22 @@
         "ORBIT-STD-PRIMAVERA-XER",
         "ORBIT-STD-MICROSOFT-PROJECT-XML",
         "ORBIT-STD-IFCWORKSCHEDULE"
-      ]
+      ],
+      "kind": "functional",
+      "acceptance": {
+        "positiveCase": "A handover with finish-to-start and 60 minutes explicitly elapsed imports the same direction, time basis and value.",
+        "negativeCase": "A working-time lag with no usable calendar is reported as unmapped and never converted to elapsed minutes by assumption."
+      },
+      "standardComparison": {
+        "standard": "ORBIT-STD-MICROSOFT-PROJECT-XML",
+        "evidenceRequirement": "ORBIT-REQ-0003",
+        "finding": "MSPDI represents task UIDs, dependency types and lag fields. Validate time basis and project scope on import."
+      }
     },
     {
       "id": "ORBIT-REQ-0004",
       "title": "Represent workspaces and work packages",
-      "statement": "Associate work packages with spatial extents and time windows.",
+      "statement": "Associate each designated work package with a workspace extent and a time window, including the extent CRS and interval offsets.",
       "status": "proposed",
       "useCases": [
         "ORBIT-UC-0004"
@@ -69,12 +99,22 @@
       "standards": [
         "ORBIT-STD-ADVANCED-WORK-PACKAGING",
         "ORBIT-STD-BOT"
-      ]
+      ],
+      "kind": "information",
+      "acceptance": {
+        "positiveCase": "A package references a uniquely resolved workspace polygon and an interval whose start precedes its end.",
+        "negativeCase": "A package with an unresolved workspace cannot provide an overlap result."
+      },
+      "standardComparison": {
+        "standard": "ORBIT-STD-ADVANCED-WORK-PACKAGING",
+        "evidenceRequirement": "ORBIT-REQ-0004",
+        "finding": "AWP provides work-package concepts. A portable georeferenced extent and time window need representation and binding."
+      }
     },
     {
       "id": "ORBIT-REQ-0005",
       "title": "Represent execution constraints",
-      "statement": "Describe a typed constraint, its scope and its evidence.",
+      "statement": "Record a typed execution constraint with its affected work, validity interval and supporting evidence.",
       "status": "proposed",
       "useCases": [
         "ORBIT-UC-0005"
@@ -84,12 +124,22 @@
       ],
       "standards": [
         "ORBIT-STD-LAST-PLANNER-SYSTEM"
-      ]
+      ],
+      "kind": "information",
+      "acceptance": {
+        "positiveCase": "A site access restriction names the affected workspace, the start and end of its validity and a source record.",
+        "negativeCase": "A restriction missing its scope is surfaced as incomplete and does not clear any work."
+      },
+      "standardComparison": {
+        "standard": "ORBIT-STD-LAST-PLANNER-SYSTEM",
+        "evidenceRequirement": "ORBIT-REQ-0005",
+        "finding": "The make-ready process supplies constraint management concepts. A typed exchange with evidence and validity requires mapping."
+      }
     },
     {
       "id": "ORBIT-REQ-0006",
       "title": "Integrate labor, equipment and materials",
-      "statement": "Link resource assignments and availability to execution tasks.",
+      "statement": "Represent a resource identity, assignment and time-bounded availability with amount, unit and source.",
       "status": "proposed",
       "useCases": [
         "ORBIT-UC-0006"
@@ -102,12 +152,22 @@
         "ORBIT-STD-IFC-RESOURCES",
         "ORBIT-STD-GS1-EPCIS",
         "ORBIT-STD-ASSET-ADMINISTRATION-SHELL"
-      ]
+      ],
+      "kind": "information",
+      "acceptance": {
+        "positiveCase": "A task assigned one crane has a separate evidence-backed availability interval and matching quantity unit.",
+        "negativeCase": "Missing availability is distinguishable from a stated zero quantity."
+      },
+      "standardComparison": {
+        "standard": "ORBIT-STD-IFC-RESOURCES",
+        "evidenceRequirement": "ORBIT-REQ-0006",
+        "finding": "IFC provides resource entities and assignments. Round-trip availability, quantities and units still need verification."
+      }
     },
     {
       "id": "ORBIT-REQ-0007",
       "title": "Monitor actual construction progress",
-      "statement": "Record observation time, source, and target of progress evidence.",
+      "statement": "Record a progress observation with phenomenon time, time recorded, result, target, source and correction lineage when present.",
       "status": "proposed",
       "useCases": [
         "ORBIT-UC-0007"
@@ -119,12 +179,22 @@
       "standards": [
         "ORBIT-STD-OGC-SENSORTHINGS-API",
         "ORBIT-STD-MTCONNECT"
-      ]
+      ],
+      "kind": "information",
+      "acceptance": {
+        "positiveCase": "Two inspections keep both their phenomenon time and time recorded. A correction refers to the original and keeps the original history.",
+        "negativeCase": "An observation with an unknown target remains unresolved and cannot support activity progress."
+      },
+      "standardComparison": {
+        "standard": "ORBIT-STD-OGC-SENSORTHINGS-API",
+        "evidenceRequirement": "ORBIT-REQ-0007",
+        "finding": "SensorThings provides observations, times, sources and features of interest. Construction activity and correction mappings need review."
+      }
     },
     {
       "id": "ORBIT-REQ-0008",
       "title": "Compare planned and actual states",
-      "statement": "Differentiate intended states and evidential state assertions at a stated time.",
+      "statement": "Keep a plan and an evidential state assertion distinct and identify their source revisions, applicability and evidence.",
       "status": "proposed",
       "useCases": [
         "ORBIT-UC-0008"
@@ -136,12 +206,22 @@
       "standards": [
         "ORBIT-STD-PROV-O",
         "ORBIT-STD-DTC-ONTOLOGY"
-      ]
+      ],
+      "kind": "information",
+      "acceptance": {
+        "positiveCase": "At the cutoff, the baseline says planned complete and the site assertion says in progress with a specific source.",
+        "negativeCase": "An unobserved plan value is not treated as evidence of actual completion."
+      },
+      "standardComparison": {
+        "standard": "ORBIT-STD-DTC-ONTOLOGY",
+        "evidenceRequirement": "ORBIT-REQ-0008",
+        "finding": "DTC models construction intent and status. A portable exchange must preserve revisions and observation links."
+      }
     },
     {
       "id": "ORBIT-REQ-0009",
       "title": "Simulate alternative execution scenarios",
-      "statement": "Identify scenario inputs, assumptions and hypothetical results separately.",
+      "statement": "Identify each simulated scenario, baseline, model version, inputs and assumptions, and label the outputs as hypothetical.",
       "status": "proposed",
       "useCases": [
         "ORBIT-UC-0009"
@@ -153,12 +233,22 @@
       "standards": [
         "ORBIT-STD-FMI",
         "ORBIT-STD-SIMPY"
-      ]
+      ],
+      "kind": "information",
+      "acceptance": {
+        "positiveCase": "Two scenarios share a baseline while differing in a recorded resource assumption, and both outputs are marked simulated.",
+        "negativeCase": "A simulated result cannot be classified as a field observation."
+      },
+      "standardComparison": {
+        "standard": "ORBIT-STD-FMI",
+        "evidenceRequirement": "ORBIT-REQ-0009",
+        "finding": "FMI can package a simulation model interface. Application-level scenario assumptions and result classifications need a companion description."
+      }
     },
     {
       "id": "ORBIT-REQ-0010",
       "title": "Support agent-based constraint analysis",
-      "statement": "Represent constraints and provenance in a machine-readable form for review.",
+      "statement": "Return a machine-readable constraint finding with the rule revision, affected work, outcome and reviewable evidence.",
       "status": "proposed",
       "useCases": [
         "ORBIT-UC-0010"
@@ -169,12 +259,22 @@
       ],
       "standards": [
         "ORBIT-STD-SHACL"
-      ]
+      ],
+      "kind": "functional",
+      "acceptance": {
+        "positiveCase": "Two overlapping exclusive uses of one workspace produce a structured conflict with evidence for both uses.",
+        "negativeCase": "Missing input or rule evidence yields an unresolved result rather than a verified conflict or clearance."
+      },
+      "standardComparison": {
+        "standard": "ORBIT-STD-SHACL",
+        "evidenceRequirement": "ORBIT-REQ-0010",
+        "finding": "SHACL supports graph constraints and results. Domain rules, evidence selection and review disposition need a mapping."
+      }
     },
     {
       "id": "ORBIT-REQ-0011",
       "title": "Support agent-based execution planning",
-      "statement": "Distinguish agent proposals, human decisions and action authorization.",
+      "statement": "Support proposing and reviewing a schedule change while keeping the human decision and current authorization distinct.",
       "status": "proposed",
       "useCases": [
         "ORBIT-UC-0011"
@@ -185,12 +285,22 @@
       ],
       "standards": [
         "ORBIT-STD-BPMN"
-      ]
+      ],
+      "kind": "functional",
+      "acceptance": {
+        "positiveCase": "An agent proposes a change and a human decision can be traced to that exact proposal revision before authority is checked.",
+        "negativeCase": "The proposed change stays unexecuted when consent is absent, stale or explicitly rejected."
+      },
+      "standardComparison": {
+        "standard": "ORBIT-STD-BPMN",
+        "evidenceRequirement": "ORBIT-REQ-0011",
+        "finding": "BPMN can represent user tasks and decisions. Project authority and evidence must be specified separately."
+      }
     },
     {
       "id": "ORBIT-REQ-0012",
       "title": "Exchange twins between independent systems",
-      "statement": "Carry versioned metadata, typed entities, links and external representation references.",
+      "statement": "Carry versioned exchange metadata, typed records, links and external representation references.",
       "status": "proposed",
       "useCases": [
         "ORBIT-UC-0012"
@@ -201,7 +311,547 @@
       "standards": [
         "ORBIT-STD-JSON-SCHEMA-DRAFT-2020-12",
         "ORBIT-STD-JSON-LD-1-1"
-      ]
+      ],
+      "kind": "information",
+      "acceptance": {
+        "positiveCase": "A sample record names its exchange version, typed endpoints and representation URI without loading the document at that URI.",
+        "negativeCase": "An unsupported version or unresolved required link is identifiable by the reader."
+      },
+      "standardComparison": {
+        "standard": "ORBIT-STD-JSON-LD-1-1",
+        "evidenceRequirement": "ORBIT-REQ-0012",
+        "finding": "JSON-LD identifies typed nodes and links. Profile versions, revisions and validation semantics require an application contract."
+      }
+    },
+    {
+      "id": "ORBIT-REQ-0013",
+      "title": "Transform and verify project coordinates",
+      "status": "proposed",
+      "useCases": [
+        "ORBIT-UC-0001"
+      ],
+      "modules": [
+        "ORBIT-MOD-GEOMETRY",
+        "ORBIT-MOD-SPATIAL"
+      ],
+      "standards": [
+        "ORBIT-STD-ISO-19111"
+      ],
+      "kind": "functional",
+      "statement": "Apply a declared local-to-projected coordinate operation and report the residual against supplied site control.",
+      "acceptance": {
+        "positiveCase": "An independent consumer transforms the published synthetic point and reports a residual within the fixture limit.",
+        "negativeCase": "A missing transformation or residual above tolerance produces an explicit unverified result."
+      },
+      "standardComparison": {
+        "standard": "ORBIT-STD-ISO-19111",
+        "evidenceRequirement": "ORBIT-REQ-0001",
+        "finding": "ISO 19111 describes CRS and coordinate operations. An evaluator, control and tolerance are application responsibilities."
+      }
+    },
+    {
+      "id": "ORBIT-REQ-0014",
+      "title": "Resolve element-to-activity links in source scope",
+      "status": "proposed",
+      "useCases": [
+        "ORBIT-UC-0002"
+      ],
+      "modules": [
+        "ORBIT-MOD-CORE",
+        "ORBIT-MOD-SCHEDULING"
+      ],
+      "standards": [
+        "ORBIT-STD-DTC-ONTOLOGY"
+      ],
+      "kind": "functional",
+      "statement": "Resolve both typed link endpoints in their declared source revisions and report absent or ambiguous references.",
+      "acceptance": {
+        "positiveCase": "When two schedules reuse the same native activity ID, the declared schedule resolves exactly one link.",
+        "negativeCase": "Removing the schedule scope yields an unresolved or ambiguous result."
+      },
+      "standardComparison": {
+        "standard": "ORBIT-STD-DTC-ONTOLOGY",
+        "evidenceRequirement": "ORBIT-REQ-0002",
+        "finding": "DTC supplies process and element vocabulary. Independent source-scoped identity resolution still requires a mapping."
+      }
+    },
+    {
+      "id": "ORBIT-REQ-0015",
+      "title": "Identify schedule lineage and lag basis",
+      "status": "proposed",
+      "useCases": [
+        "ORBIT-UC-0003"
+      ],
+      "modules": [
+        "ORBIT-MOD-SCHEDULING"
+      ],
+      "standards": [
+        "ORBIT-STD-PRIMAVERA-XER"
+      ],
+      "kind": "information",
+      "statement": "Record schedule and baseline identifiers, native activity identity, predecessor direction, relation type, lag value, unit and time basis, and the calendar reference when used.",
+      "acceptance": {
+        "positiveCase": "A working-time lag carries its calendar reference and remains distinguishable from the same numeric elapsed lag.",
+        "negativeCase": "A schedule link lacking its time basis is reported as incomplete rather than defaulted."
+      },
+      "standardComparison": {
+        "standard": "ORBIT-STD-PRIMAVERA-XER",
+        "evidenceRequirement": "ORBIT-REQ-0003",
+        "finding": "XER carries vendor-specific scheduling fields. Test consistent identification and calendar interpretation across export versions."
+      }
+    },
+    {
+      "id": "ORBIT-REQ-0016",
+      "title": "Check workspace and time-window conflicts",
+      "status": "proposed",
+      "useCases": [
+        "ORBIT-UC-0004"
+      ],
+      "modules": [
+        "ORBIT-MOD-SPATIAL",
+        "ORBIT-MOD-EXECUTION"
+      ],
+      "standards": [
+        "ORBIT-STD-BOT"
+      ],
+      "kind": "functional",
+      "statement": "Identify packages with spatial and temporal intersection for a specified workspace and interval.",
+      "acceptance": {
+        "positiveCase": "Two packages with intersecting extents and overlapping half-open intervals are returned as a potential conflict.",
+        "negativeCase": "Adjacent intervals that only meet at the boundary produce no temporal overlap; a missing extent yields an unresolved check."
+      },
+      "standardComparison": {
+        "standard": "ORBIT-STD-BOT",
+        "evidenceRequirement": "ORBIT-REQ-0004",
+        "finding": "BOT supplies spatial topology. Temporal intersection and package extent handling need separate evaluation rules."
+      }
+    },
+    {
+      "id": "ORBIT-REQ-0017",
+      "title": "Evaluate whether a constraint applies",
+      "status": "proposed",
+      "useCases": [
+        "ORBIT-UC-0005"
+      ],
+      "modules": [
+        "ORBIT-MOD-EXECUTION"
+      ],
+      "standards": [
+        "ORBIT-STD-LAST-PLANNER-SYSTEM"
+      ],
+      "kind": "functional",
+      "statement": "Determine whether a constraint applies to the named work at the evaluation time and return an evidence-backed result.",
+      "acceptance": {
+        "positiveCase": "An active access restriction intersecting the package window is flagged with the controlling evidence.",
+        "negativeCase": "An expired restriction is inactive; absent validity evidence yields unresolved rather than clearance."
+      },
+      "standardComparison": {
+        "standard": "ORBIT-STD-LAST-PLANNER-SYSTEM",
+        "evidenceRequirement": "ORBIT-REQ-0005",
+        "finding": "The Last Planner process provides make-ready context. Define evaluation semantics and provenance in the application."
+      }
+    },
+    {
+      "id": "ORBIT-REQ-0018",
+      "title": "Check resource availability for an assignment",
+      "status": "proposed",
+      "useCases": [
+        "ORBIT-UC-0006"
+      ],
+      "modules": [
+        "ORBIT-MOD-RESOURCES",
+        "ORBIT-MOD-EXECUTION"
+      ],
+      "standards": [
+        "ORBIT-STD-ASSET-ADMINISTRATION-SHELL"
+      ],
+      "kind": "functional",
+      "statement": "Compare a task resource demand to evidenced availability over the specified interval and return sufficient, shortfall or unknown.",
+      "acceptance": {
+        "positiveCase": "A demand of two identical units with availability of one during part of the task is flagged as a shortfall.",
+        "negativeCase": "An absent record or incompatible unit yields unknown with a reason, not an inferred quantity."
+      },
+      "standardComparison": {
+        "standard": "ORBIT-STD-ASSET-ADMINISTRATION-SHELL",
+        "evidenceRequirement": "ORBIT-REQ-0006",
+        "finding": "AAS can identify equipment assets and submodels. Construction task and availability comparisons still need an explicit mapping."
+      }
+    },
+    {
+      "id": "ORBIT-REQ-0019",
+      "title": "Attach and retrieve field evidence by target and time",
+      "status": "proposed",
+      "useCases": [
+        "ORBIT-UC-0007"
+      ],
+      "modules": [
+        "ORBIT-MOD-OBSERVATIONS",
+        "ORBIT-MOD-STATE"
+      ],
+      "standards": [
+        "ORBIT-STD-OGC-SENSORTHINGS-API"
+      ],
+      "kind": "functional",
+      "statement": "Bind a progress observation to a resolvable activity and retrieve its original or corrected evidence for the stated cutoff.",
+      "acceptance": {
+        "positiveCase": "An earlier cutoff returns the original. A later cutoff returns the correction once it has been recorded, with both observation times and the correction lineage.",
+        "negativeCase": "A correction whose original cannot be found is flagged without replacing the earlier record."
+      },
+      "standardComparison": {
+        "standard": "ORBIT-STD-OGC-SENSORTHINGS-API",
+        "evidenceRequirement": "ORBIT-REQ-0007",
+        "finding": "Sensing 1.1 provides observation retrieval and time properties. Correction precedence at an ORBIT cutoff needs application rules."
+      }
+    },
+    {
+      "id": "ORBIT-REQ-0020",
+      "title": "Compare plan and actual at a reproducible cutoff",
+      "status": "proposed",
+      "useCases": [
+        "ORBIT-UC-0008"
+      ],
+      "modules": [
+        "ORBIT-MOD-STATE",
+        "ORBIT-MOD-SCHEDULING"
+      ],
+      "standards": [
+        "ORBIT-STD-PROV-O"
+      ],
+      "kind": "functional",
+      "statement": "Select the named plan and assertion whose observation and recorded times are eligible at the cutoff and report differences with evidence.",
+      "acceptance": {
+        "positiveCase": "A plan marked complete and an assertion marked in progress at the cutoff produce a visible mismatch with provenance.",
+        "negativeCase": "Evidence whose observation or recorded time is after the cutoff cannot alter an earlier report. Lack of eligible evidence yields unknown actual state."
+      },
+      "standardComparison": {
+        "standard": "ORBIT-STD-PROV-O",
+        "evidenceRequirement": "ORBIT-REQ-0008",
+        "finding": "PROV-O can trace the evidence derivation. State selection and mismatch calculation require construction semantics."
+      }
+    },
+    {
+      "id": "ORBIT-REQ-0021",
+      "title": "Compare two execution scenarios",
+      "status": "proposed",
+      "useCases": [
+        "ORBIT-UC-0009"
+      ],
+      "modules": [
+        "ORBIT-MOD-SIMULATION",
+        "ORBIT-MOD-STATE"
+      ],
+      "standards": [
+        "ORBIT-STD-FMI"
+      ],
+      "kind": "functional",
+      "statement": "Compare simulated outputs against the same baseline using a named metric and report the assumptions behind each result.",
+      "acceptance": {
+        "positiveCase": "Two alternatives with durations of five and six hours return a one-hour difference under the declared assumptions.",
+        "negativeCase": "A missing baseline or mismatched comparison metric is reported as incomparable."
+      },
+      "standardComparison": {
+        "standard": "ORBIT-STD-FMI",
+        "evidenceRequirement": "ORBIT-REQ-0009",
+        "finding": "FMI supports exchanging model interfaces. Scenario comparisons and comparability rules belong to the calling application."
+      }
+    },
+    {
+      "id": "ORBIT-REQ-0022",
+      "title": "Describe constraint findings for agent review",
+      "status": "proposed",
+      "useCases": [
+        "ORBIT-UC-0010"
+      ],
+      "modules": [
+        "ORBIT-MOD-EXECUTION",
+        "ORBIT-MOD-CORE"
+      ],
+      "standards": [
+        "ORBIT-STD-SHACL"
+      ],
+      "kind": "information",
+      "statement": "Record the rule identifier and revision, evaluated inputs, affected records, outcome, source evidence and review state for a finding.",
+      "acceptance": {
+        "positiveCase": "A finding identifies the two packages, rule revision and evidence used so an independent reviewer can reproduce it.",
+        "negativeCase": "A finding without a rule or source reference is marked incomplete for review."
+      },
+      "standardComparison": {
+        "standard": "ORBIT-STD-SHACL",
+        "evidenceRequirement": "ORBIT-REQ-0010",
+        "finding": "SHACL reports focus nodes and constraints. ORBIT needs domain input bindings, evidence provenance and review state."
+      }
+    },
+    {
+      "id": "ORBIT-REQ-0023",
+      "title": "Record proposals, decisions and authority separately",
+      "status": "proposed",
+      "useCases": [
+        "ORBIT-UC-0011"
+      ],
+      "modules": [
+        "ORBIT-MOD-EXECUTION",
+        "ORBIT-MOD-SCHEDULING"
+      ],
+      "standards": [
+        "ORBIT-STD-BPMN"
+      ],
+      "kind": "information",
+      "statement": "Keep distinct proposal, reviewer decision and authorization records with actor identities, exact revision references, timestamps and scopes.",
+      "acceptance": {
+        "positiveCase": "A decision for proposal revision one references its version and which actor made it. Authorization names the allowed action.",
+        "negativeCase": "An authorization for a different operation or proposal revision is distinguishable from a current approval."
+      },
+      "standardComparison": {
+        "standard": "ORBIT-STD-BPMN",
+        "evidenceRequirement": "ORBIT-REQ-0011",
+        "finding": "BPMN can describe workflows. The exchanged decision, revision and authorization evidence require their own schema or mapping."
+      }
+    },
+    {
+      "id": "ORBIT-REQ-0024",
+      "title": "Compare an exchange across independent readers",
+      "status": "proposed",
+      "useCases": [
+        "ORBIT-UC-0012"
+      ],
+      "modules": [
+        "ORBIT-MOD-CORE"
+      ],
+      "standards": [
+        "ORBIT-STD-JSON-SCHEMA-DRAFT-2020-12"
+      ],
+      "kind": "functional",
+      "statement": "Report preserved, lost, changed, ambiguous or unsupported mandatory facts when an independent reader consumes a versioned exchange.",
+      "acceptance": {
+        "positiveCase": "The sender and receiver can compare identities, references and coordinates to the published expected facts.",
+        "negativeCase": "A dropped reference or unsupported version is visible in the report and the record is not reported fully preserved."
+      },
+      "standardComparison": {
+        "standard": "ORBIT-STD-JSON-SCHEMA-DRAFT-2020-12",
+        "evidenceRequirement": "ORBIT-REQ-0012",
+        "finding": "JSON Schema validates structure. Preservation, link resolution and round-trip scoring need independent application checks."
+      }
+    },
+    {
+      "id": "ORBIT-REQ-0025",
+      "title": "Version compatibility",
+      "status": "proposed",
+      "useCases": [
+        "ORBIT-UC-0003",
+        "ORBIT-UC-0012"
+      ],
+      "modules": [
+        "ORBIT-MOD-CORE",
+        "ORBIT-MOD-SCHEDULING"
+      ],
+      "standards": [
+        "ORBIT-STD-JSON-SCHEMA-DRAFT-2020-12"
+      ],
+      "kind": "nonfunctional",
+      "statement": "Accept only declared supported profiles and versions, and return an explicit diagnostic before interpreting a version outside that set.",
+      "acceptance": {
+        "positiveCase": "The consumer validates the declared supported version in the benchmark and identifies its version in the result.",
+        "negativeCase": "Changing only the marker to an unsupported version produces an unsupported-version result."
+      },
+      "standardComparison": {
+        "standard": "ORBIT-STD-JSON-SCHEMA-DRAFT-2020-12",
+        "evidenceRequirement": "ORBIT-REQ-0012",
+        "finding": "A schema can constrain a version marker. Supported-version negotiation and rejection remain consumer behavior."
+      }
+    },
+    {
+      "id": "ORBIT-REQ-0026",
+      "title": "Outcome reproducibility",
+      "status": "proposed",
+      "useCases": [
+        "ORBIT-UC-0008",
+        "ORBIT-UC-0009",
+        "ORBIT-UC-0010",
+        "ORBIT-UC-0012"
+      ],
+      "modules": [
+        "ORBIT-MOD-CORE",
+        "ORBIT-MOD-STATE",
+        "ORBIT-MOD-SIMULATION"
+      ],
+      "standards": [
+        "ORBIT-STD-PROV-O"
+      ],
+      "kind": "nonfunctional",
+      "statement": "Given identical immutable data, rule versions and run settings, reproduce the same canonical facts and semantic diagnostics.",
+      "acceptance": {
+        "positiveCase": "Two runs produce equal normalized facts and diagnostic codes with source pointers.",
+        "negativeCase": "Changing a relevant input revision changes the reported provenance even when the computed value is unchanged."
+      },
+      "standardComparison": {
+        "standard": "ORBIT-STD-PROV-O",
+        "evidenceRequirement": "ORBIT-REQ-0008",
+        "finding": "PROV-O can identify the derivation and run inputs. Deterministic output equivalence still needs repeated execution."
+      }
+    },
+    {
+      "id": "ORBIT-REQ-0027",
+      "title": "Offline structural validation",
+      "status": "proposed",
+      "useCases": [
+        "ORBIT-UC-0010",
+        "ORBIT-UC-0012"
+      ],
+      "modules": [
+        "ORBIT-MOD-CORE"
+      ],
+      "standards": [
+        "ORBIT-STD-JSON-SCHEMA-DRAFT-2020-12"
+      ],
+      "kind": "nonfunctional",
+      "statement": "Complete local structural validation without fetching external identifiers or representation URLs.",
+      "acceptance": {
+        "positiveCase": "With outbound connectivity blocked, a bundled schema validates a conforming record that references an external model.",
+        "negativeCase": "An unavailable external URI does not become a successful resolution claim. A missing local required reference still produces an error."
+      },
+      "standardComparison": {
+        "standard": "ORBIT-STD-JSON-SCHEMA-DRAFT-2020-12",
+        "evidenceRequirement": "ORBIT-REQ-0012",
+        "finding": "JSON Schema can be evaluated with local resources. Offline behavior and URI dereferencing policy are deployment checks."
+      }
+    },
+    {
+      "id": "ORBIT-REQ-0028",
+      "title": "Positional accuracy and tolerance",
+      "status": "proposed",
+      "useCases": [
+        "ORBIT-UC-0001",
+        "ORBIT-UC-0004"
+      ],
+      "modules": [
+        "ORBIT-MOD-SPATIAL"
+      ],
+      "standards": [
+        "ORBIT-STD-ISO-19111"
+      ],
+      "kind": "nonfunctional",
+      "statement": "Report the declared control, tolerance in metres and measured residual before claiming positional verification.",
+      "acceptance": {
+        "positiveCase": "For the existing synthetic staging case, an independent result at or below the fixture tolerance of 0.001 m passes with the control and residual recorded.",
+        "negativeCase": "An absent control or a residual greater than the fixture tolerance prevents a positional pass."
+      },
+      "standardComparison": {
+        "standard": "ORBIT-STD-ISO-19111",
+        "evidenceRequirement": "ORBIT-REQ-0001",
+        "finding": "ISO 19111 supports expressing coordinate reference systems and operations. The numerical tolerance is selected per test case."
+      }
+    },
+    {
+      "id": "ORBIT-REQ-0029",
+      "title": "Diagnosable and recoverable exchange errors",
+      "status": "proposed",
+      "useCases": [
+        "ORBIT-UC-0002",
+        "ORBIT-UC-0003",
+        "ORBIT-UC-0006",
+        "ORBIT-UC-0012"
+      ],
+      "modules": [
+        "ORBIT-MOD-CORE",
+        "ORBIT-MOD-SCHEDULING"
+      ],
+      "standards": [
+        "ORBIT-STD-JSON-SCHEMA-DRAFT-2020-12"
+      ],
+      "kind": "nonfunctional",
+      "statement": "Identify each tested blocking input error by a stable error code and source location without publishing a successful partial result.",
+      "acceptance": {
+        "positiveCase": "A link to a missing activity includes the unresolved-reference code and a location for the offending link.",
+        "negativeCase": "After correcting the input and retrying, the invalid version has not overwritten the previously valid exchange."
+      },
+      "standardComparison": {
+        "standard": "ORBIT-STD-JSON-SCHEMA-DRAFT-2020-12",
+        "evidenceRequirement": "ORBIT-REQ-0012",
+        "finding": "Schema validation can locate structural failures. Semantic errors and atomic publication and retry behavior need application verification."
+      }
+    },
+    {
+      "id": "ORBIT-REQ-0030",
+      "title": "Approval integrity and least privilege",
+      "status": "proposed",
+      "useCases": [
+        "ORBIT-UC-0010",
+        "ORBIT-UC-0011"
+      ],
+      "modules": [
+        "ORBIT-MOD-CORE",
+        "ORBIT-MOD-EXECUTION"
+      ],
+      "standards": [
+        "ORBIT-STD-BPMN"
+      ],
+      "kind": "nonfunctional",
+      "statement": "Require explicit, current, in-scope authority for a state-changing operation and maintain review and authorization evidence.",
+      "acceptance": {
+        "positiveCase": "A scoped operation with a current approval for the exact proposal version creates one action and its audit record.",
+        "negativeCase": "An agent with read-only access, a stale revision or an out-of-scope approval causes no state change and records a denied result."
+      },
+      "standardComparison": {
+        "standard": "ORBIT-STD-BPMN",
+        "evidenceRequirement": "ORBIT-REQ-0011",
+        "finding": "BPMN can model human review. Access control, current authorization and audit integrity are separate controls."
+      }
+    },
+    {
+      "id": "ORBIT-REQ-0031",
+      "title": "Data minimization in shared evidence",
+      "status": "proposed",
+      "useCases": [
+        "ORBIT-UC-0006",
+        "ORBIT-UC-0007",
+        "ORBIT-UC-0010",
+        "ORBIT-UC-0011"
+      ],
+      "modules": [
+        "ORBIT-MOD-CORE",
+        "ORBIT-MOD-OBSERVATIONS"
+      ],
+      "standards": [
+        "ORBIT-STD-PROV-O"
+      ],
+      "kind": "nonfunctional",
+      "statement": "Publish an exchange with only the necessary participant identifiers and permitted evidence references for the intended audience.",
+      "acceptance": {
+        "positiveCase": "A synthetic progress exchange remains resolvable after removing contact details and using audience-appropriate actor references.",
+        "negativeCase": "A publication check flags disallowed personal information or restricted evidence paths before transmission."
+      },
+      "standardComparison": {
+        "standard": "ORBIT-STD-PROV-O",
+        "evidenceRequirement": "ORBIT-REQ-0008",
+        "finding": "PROV-O represents actors and attribution. Disclosure rules, permitted identifiers and minimization must be selected by the adopter."
+      }
+    },
+    {
+      "id": "ORBIT-REQ-0032",
+      "title": "Portable inspection format",
+      "status": "proposed",
+      "useCases": [
+        "ORBIT-UC-0002",
+        "ORBIT-UC-0010",
+        "ORBIT-UC-0012"
+      ],
+      "modules": [
+        "ORBIT-MOD-CORE"
+      ],
+      "standards": [
+        "ORBIT-STD-JSON-LD-1-1"
+      ],
+      "kind": "nonfunctional",
+      "statement": "Make the version, source references, diagnostic codes and positions machine-readable in the reference inspection output.",
+      "acceptance": {
+        "positiveCase": "A second client parses the inspection result and finds the documented version, ordered coordinates and traceable source IDs without parsing prose.",
+        "negativeCase": "An invalid document produces parseable failure diagnostics so an agent cannot mistake an error for an empty success."
+      },
+      "standardComparison": {
+        "standard": "ORBIT-STD-JSON-LD-1-1",
+        "evidenceRequirement": "ORBIT-REQ-0012",
+        "finding": "JSON-LD provides structured identifiers and types. The inspection fields and error contract require task-specific documentation."
+      }
     }
   ]
 }

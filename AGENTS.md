@@ -12,7 +12,8 @@ The initial research focus is construction execution planning and production con
   checks. Surface contradictions in review.
 - Read the [requirements](requirements/registry.json), [use cases](use-cases/registry.json)
   and applicable [decision records](decisions/README.md). Registry JSON owns its
-  entries, including status and links.
+  entries, including status and links. Use the [Phase 2 baseline](requirements/README.md)
+  to trace an actor or competency question to acceptance cases and standards evidence.
 
 ## Make and verify a change
 

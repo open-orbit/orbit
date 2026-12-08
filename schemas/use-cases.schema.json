@@ -23,13 +23,58 @@
             "enum": [
               "proposed"
             ]
+          },
+          "actors": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^ORBIT-SH-[0-9]{4}$"
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "trigger": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "preconditions": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "flow": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "outcome": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "exception": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
           }
         },
         "required": [
           "id",
           "title",
           "scenario",
-          "status"
+          "status",
+          "actors",
+          "trigger",
+          "preconditions",
+          "flow",
+          "outcome",
+          "exception"
         ],
         "additionalProperties": false
       },

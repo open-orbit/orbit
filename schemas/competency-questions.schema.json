@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^ORBIT-CQ-[0-9]{4}$"
+          },
+          "useCase": {
+            "type": "string",
+            "pattern": "^ORBIT-UC-[0-9]{4}$"
+          },
+          "requirements": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^ORBIT-REQ-[0-9]{4}$"
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "question": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "parameters": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "expectedAnswer": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "insufficientEvidence": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          }
+        },
+        "required": [
+          "id",
+          "useCase",
+          "requirements",
+          "question",
+          "parameters",
+          "expectedAnswer",
+          "insufficientEvidence"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1
+    }
+  },
+  "required": [
+    "entries"
+  ],
+  "additionalProperties": false
+}

@@ -62,6 +62,21 @@ class RepositoryTests(unittest.TestCase):
         self.mutate("requirements/registry.json", lambda data: data["entries"][0]["modules"].append("ORBIT-MOD-MISSING"))
         self.assertIn("reference.unresolved", self.codes())
 
+    def test_unknown_actor_is_rejected(self):
+        self.mutate("use-cases/registry.json",
+                    lambda data: data["entries"][0]["actors"].append("ORBIT-SH-9999"))
+        self.assertIn("reference.unresolved", self.codes())
+
+    def test_standards_comparison_requires_an_assessed_pair(self):
+        self.mutate("requirements/registry.json", lambda data: data["entries"][0]["standardComparison"].update(
+            evidenceRequirement="ORBIT-REQ-0012"))
+        self.assertIn("reference.unresolved", self.codes())
+
+    def test_competency_question_detects_missing_and_unrelated_requirements(self):
+        self.mutate("requirements/competency-questions.json",
+                    lambda data: data["entries"][0]["requirements"].__setitem__(0, "ORBIT-REQ-0007"))
+        self.assertTrue({"trace.inconsistent", "trace.incomplete"} <= self.codes())
+
     def test_circular_dependency(self):
         self.mutate("registry/modules.json", lambda data: data["entries"][0]["moduleDependencies"].append("ORBIT-MOD-GEOMETRY"))
         self.assertIn("dependency.cycle", self.codes())

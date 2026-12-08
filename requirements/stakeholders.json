@@ -1,0 +1,74 @@
+{
+  "entries": [
+    {
+      "id": "ORBIT-SH-0001",
+      "name": "Construction scheduler",
+      "audience": "practitioner",
+      "need": "Reconcile activity IDs, baselines, calendars and dependency direction across planning systems.",
+      "participation": "Own activity mappings and confirm any time-basis conversion."
+    },
+    {
+      "id": "ORBIT-SH-0002",
+      "name": "Superintendent and workface planner",
+      "audience": "practitioner",
+      "need": "Know which work can proceed in a workspace and what evidence blocks its release.",
+      "participation": "Review sequencing and personally authorize work release under project rules."
+    },
+    {
+      "id": "ORBIT-SH-0003",
+      "name": "BIM or VDC coordinator",
+      "audience": "practitioner",
+      "need": "Match source model elements and revisions to site and planning objects.",
+      "participation": "Provide model revisions and review element-to-activity mappings."
+    },
+    {
+      "id": "ORBIT-SH-0004",
+      "name": "Survey or GIS specialist",
+      "audience": "practitioner",
+      "need": "Verify the declared CRS, axis order, units, transformations and control residuals.",
+      "participation": "Provide source control values and approve the positional tolerance for a scenario."
+    },
+    {
+      "id": "ORBIT-SH-0005",
+      "name": "Site engineer or quality inspector",
+      "audience": "practitioner",
+      "need": "Trace progress assertions to timestamped field evidence and corrections.",
+      "participation": "Confirm observation targets and distinguish observed from asserted status."
+    },
+    {
+      "id": "ORBIT-SH-0006",
+      "name": "Resource and logistics coordinator",
+      "audience": "practitioner",
+      "need": "Check whether labor, equipment and materials are available in a required period.",
+      "participation": "Provide assignment, quantity and availability evidence."
+    },
+    {
+      "id": "ORBIT-SH-0007",
+      "name": "Software implementer or data integrator",
+      "audience": "technical",
+      "need": "Produce and consume portable, versioned records with actionable diagnostics.",
+      "participation": "Implement independent mappings and report lost or unsupported information."
+    },
+    {
+      "id": "ORBIT-SH-0008",
+      "name": "Project owner or exchange reviewer",
+      "audience": "assurance",
+      "need": "Verify auditability, conformance scope and the people responsible for approvals.",
+      "participation": "Review acceptance evidence and publish exchange claims at the tested scope."
+    },
+    {
+      "id": "ORBIT-SH-0009",
+      "name": "Planning or validation agent",
+      "audience": "machine",
+      "need": "Discover well-scoped data and cite evidence when answering questions or proposing changes.",
+      "participation": "Read and propose within declared tool permissions and return unresolved facts for review."
+    },
+    {
+      "id": "ORBIT-SH-0010",
+      "name": "Interoperability researcher",
+      "audience": "technical",
+      "need": "Compare implementations with reproducible inputs, expected facts and evaluators.",
+      "participation": "Record the population, method, preservation and limitations of each experiment."
+    }
+  ]
+}

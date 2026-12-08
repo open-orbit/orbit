@@ -18,7 +18,8 @@
   },
   "schemaReferences": [],
   "requirementReferences": [
-    "ORBIT-REQ-0006"
+    "ORBIT-REQ-0006",
+    "ORBIT-REQ-0018"
   ],
   "relatedStandards": [
     "ORBIT-STD-GS1-EPCIS",

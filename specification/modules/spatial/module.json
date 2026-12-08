@@ -22,7 +22,10 @@
   ],
   "requirementReferences": [
     "ORBIT-REQ-0001",
-    "ORBIT-REQ-0004"
+    "ORBIT-REQ-0004",
+    "ORBIT-REQ-0013",
+    "ORBIT-REQ-0016",
+    "ORBIT-REQ-0028"
   ],
   "relatedStandards": [
     "ORBIT-STD-ADVANCED-WORK-PACKAGING",

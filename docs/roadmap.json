@@ -14,7 +14,7 @@
       "phase": 1,
       "name": "Standards Landscape and Registry",
       "maturity": "in-progress",
-      "deliverable": "Verified source records and requirement coverage matrix.",
+      "deliverable": "Source-checked registry and coverage matrix, with a published validation plan for the open research question.",
       "dependencies": [
         "ORBIT-PHASE-0000"
       ],
@@ -24,12 +24,12 @@
       "id": "ORBIT-PHASE-0002",
       "phase": 2,
       "name": "Requirements Engineering",
-      "maturity": "in-progress",
-      "deliverable": "Reviewed requirements, scenarios and acceptance criteria.",
+      "maturity": "under-review",
+      "deliverable": "Stakeholder, use-case and requirement registries with standards comparisons, competency questions and acceptance criteria.",
       "dependencies": [
         "ORBIT-PHASE-0001"
       ],
-      "openQuestion": "Which scenario scope and metrics should anchor validation?"
+      "openQuestion": "Can practitioners validate the scenario priorities and proposed acceptance thresholds before normative promotion?"
     },
     {
       "id": "ORBIT-PHASE-0003",

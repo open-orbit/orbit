@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^ORBIT-SH-[0-9]{4}$"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "audience": {
+            "enum": [
+              "practitioner",
+              "technical",
+              "assurance",
+              "machine"
+            ]
+          },
+          "need": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "participation": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          }
+        },
+        "required": [
+          "id",
+          "name",
+          "audience",
+          "need",
+          "participation"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1
+    }
+  },
+  "required": [
+    "entries"
+  ],
+  "additionalProperties": false
+}

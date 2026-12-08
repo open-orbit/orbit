@@ -1,0 +1,218 @@
+{
+  "entries": [
+    {
+      "id": "ORBIT-CQ-0001",
+      "useCase": "ORBIT-UC-0001",
+      "requirements": [
+        "ORBIT-REQ-0001",
+        "ORBIT-REQ-0013",
+        "ORBIT-REQ-0028"
+      ],
+      "question": "Where is model element E1 from revision R1 in the site reference frame?",
+      "parameters": [
+        "element",
+        "modelRevision",
+        "siteCRS"
+      ],
+      "expectedAnswer": "Return source identity, ordered easting and northing, CRS, units, cited control and the residual against the declared tolerance.",
+      "insufficientEvidence": "Return unresolved position if the CRS or transform is missing, or unverified position if control is absent."
+    },
+    {
+      "id": "ORBIT-CQ-0002",
+      "useCase": "ORBIT-UC-0002",
+      "requirements": [
+        "ORBIT-REQ-0002",
+        "ORBIT-REQ-0014",
+        "ORBIT-REQ-0029",
+        "ORBIT-REQ-0032"
+      ],
+      "question": "Which delivery activity uses model element E1 as its staging location?",
+      "parameters": [
+        "element",
+        "scheduleSource",
+        "scheduleRevision"
+      ],
+      "expectedAnswer": "Return one scoped activity, its source revision and the typed staging relation.",
+      "insufficientEvidence": "Return unresolved or ambiguous and identify the missing or conflicting endpoint."
+    },
+    {
+      "id": "ORBIT-CQ-0003",
+      "useCase": "ORBIT-UC-0003",
+      "requirements": [
+        "ORBIT-REQ-0003",
+        "ORBIT-REQ-0015",
+        "ORBIT-REQ-0025",
+        "ORBIT-REQ-0029"
+      ],
+      "question": "What must finish before activity A2 can start, and which time basis governs the lag?",
+      "parameters": [
+        "activity",
+        "scheduleRevision"
+      ],
+      "expectedAnswer": "Return A1 as predecessor, finish-to-start as the relation and the stated lag value, unit, time basis and calendar reference when applicable.",
+      "insufficientEvidence": "Return unknown time basis and flag an unsupported conversion when the calendar or basis is absent."
+    },
+    {
+      "id": "ORBIT-CQ-0004",
+      "useCase": "ORBIT-UC-0004",
+      "requirements": [
+        "ORBIT-REQ-0004",
+        "ORBIT-REQ-0016",
+        "ORBIT-REQ-0028"
+      ],
+      "question": "Which work packages require the same workspace during the requested shift?",
+      "parameters": [
+        "workspace",
+        "interval"
+      ],
+      "expectedAnswer": "Return each overlapping package, the intersection in time and the affected location. Adjacent time windows alone do not overlap.",
+      "insufficientEvidence": "Identify the package whose extent or time window could not be verified."
+    },
+    {
+      "id": "ORBIT-CQ-0005",
+      "useCase": "ORBIT-UC-0005",
+      "requirements": [
+        "ORBIT-REQ-0005",
+        "ORBIT-REQ-0017"
+      ],
+      "question": "What prevents release of work package P1 at 09:00?",
+      "parameters": [
+        "workPackage",
+        "evaluationTime"
+      ],
+      "expectedAnswer": "Return the active constraint, affected scope, relevant time window and evidence that supports the finding.",
+      "insufficientEvidence": "Return unresolved with the missing evidence instead of clearing release."
+    },
+    {
+      "id": "ORBIT-CQ-0006",
+      "useCase": "ORBIT-UC-0006",
+      "requirements": [
+        "ORBIT-REQ-0006",
+        "ORBIT-REQ-0018",
+        "ORBIT-REQ-0029",
+        "ORBIT-REQ-0031"
+      ],
+      "question": "Is one crane available for all of the installation window?",
+      "parameters": [
+        "activity",
+        "resource",
+        "quantity",
+        "interval"
+      ],
+      "expectedAnswer": "Return sufficient, shortfall or unknown with the required amount, compatible unit, availability interval and source.",
+      "insufficientEvidence": "Return unknown when coverage or units cannot be established. Do not equate an absent value with zero."
+    },
+    {
+      "id": "ORBIT-CQ-0007",
+      "useCase": "ORBIT-UC-0007",
+      "requirements": [
+        "ORBIT-REQ-0007",
+        "ORBIT-REQ-0019",
+        "ORBIT-REQ-0031"
+      ],
+      "question": "Which progress observation supports the activity result at the chosen cutoff?",
+      "parameters": [
+        "activity",
+        "cutoff"
+      ],
+      "expectedAnswer": "Return the target, phenomenon time, time recorded, value, evidence and any correction lineage eligible at the cutoff.",
+      "insufficientEvidence": "Return no eligible evidence with a reason when the target or date is unresolved."
+    },
+    {
+      "id": "ORBIT-CQ-0008",
+      "useCase": "ORBIT-UC-0008",
+      "requirements": [
+        "ORBIT-REQ-0008",
+        "ORBIT-REQ-0020",
+        "ORBIT-REQ-0026"
+      ],
+      "question": "How did actual progress differ from the named baseline at the cutoff?",
+      "parameters": [
+        "baselineRevision",
+        "activity",
+        "cutoff"
+      ],
+      "expectedAnswer": "Return planned state, asserted state, difference and the evidence eligible at the cutoff.",
+      "insufficientEvidence": "Return unknown actual state without eligible evidence. An observation recorded after the cutoff cannot alter the earlier answer."
+    },
+    {
+      "id": "ORBIT-CQ-0009",
+      "useCase": "ORBIT-UC-0009",
+      "requirements": [
+        "ORBIT-REQ-0009",
+        "ORBIT-REQ-0021",
+        "ORBIT-REQ-0026"
+      ],
+      "question": "Which of the two scenario sequences finishes sooner under the stated crew assumption?",
+      "parameters": [
+        "baselineRevision",
+        "scenarioA",
+        "scenarioB",
+        "metric"
+      ],
+      "expectedAnswer": "Return both hypothetical durations and their difference with the assumption and model provenance.",
+      "insufficientEvidence": "Return incomparable when either assumption, metric or baseline is missing or differs unexpectedly."
+    },
+    {
+      "id": "ORBIT-CQ-0010",
+      "useCase": "ORBIT-UC-0010",
+      "requirements": [
+        "ORBIT-REQ-0010",
+        "ORBIT-REQ-0022",
+        "ORBIT-REQ-0026",
+        "ORBIT-REQ-0027",
+        "ORBIT-REQ-0030",
+        "ORBIT-REQ-0031",
+        "ORBIT-REQ-0032"
+      ],
+      "question": "Why did an agent flag a conflict between P1 and P2?",
+      "parameters": [
+        "finding",
+        "workPackages",
+        "ruleRevision"
+      ],
+      "expectedAnswer": "Return the rule revision, affected packages, relevant spatial and temporal overlap and source evidence.",
+      "insufficientEvidence": "Identify missing inputs and present the finding as unresolved for human review."
+    },
+    {
+      "id": "ORBIT-CQ-0011",
+      "useCase": "ORBIT-UC-0011",
+      "requirements": [
+        "ORBIT-REQ-0011",
+        "ORBIT-REQ-0023",
+        "ORBIT-REQ-0030",
+        "ORBIT-REQ-0031"
+      ],
+      "question": "May the system apply this proposed reschedule now?",
+      "parameters": [
+        "proposalRevision",
+        "humanDecision",
+        "authorization",
+        "evaluationTime"
+      ],
+      "expectedAnswer": "Return the decision, current approval and authority for the exact operation with their source records.",
+      "insufficientEvidence": "Return denied or pending for stale, absent or out-of-scope authority, even when a proposal exists."
+    },
+    {
+      "id": "ORBIT-CQ-0012",
+      "useCase": "ORBIT-UC-0012",
+      "requirements": [
+        "ORBIT-REQ-0012",
+        "ORBIT-REQ-0024",
+        "ORBIT-REQ-0025",
+        "ORBIT-REQ-0026",
+        "ORBIT-REQ-0027",
+        "ORBIT-REQ-0029",
+        "ORBIT-REQ-0032"
+      ],
+      "question": "What did a second implementation preserve from a submitted exchange?",
+      "parameters": [
+        "exchangeVersion",
+        "sourceManifest",
+        "expectedFacts"
+      ],
+      "expectedAnswer": "Return supported version, canonical retained facts and a per-fact loss or ambiguity report.",
+      "insufficientEvidence": "Reject an unsupported marker or return diagnostics for lost facts without claiming full preservation."
+    }
+  ]
+}
