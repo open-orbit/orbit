@@ -21,7 +21,8 @@
     "schemas/staging-exchange.schema.json"
   ],
   "requirementReferences": [
-    "ORBIT-REQ-0001"
+    "ORBIT-REQ-0001",
+    "ORBIT-REQ-0013"
   ],
   "relatedStandards": [
     "ORBIT-STD-IFC-4-3",

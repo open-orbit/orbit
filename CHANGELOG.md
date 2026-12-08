@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Define the closing validation protocol for the Phase 1 research question.
+- Publish the Phase 2 baseline for review with 12 use cases, 32 requirements,
+  competency questions, acceptance criteria and verified evidence references.
+
 - Record the approved license policy, a rapid systematic gap assessment, and the first Staging Exchange normative draft.
 
 

@@ -4,73 +4,238 @@
       "id": "ORBIT-UC-0001",
       "title": "Integrate IFC and geospatial information",
       "scenario": "A planner locates model elements in a site reference frame.",
-      "status": "proposed"
+      "status": "proposed",
+      "actors": [
+        "ORBIT-SH-0003",
+        "ORBIT-SH-0004",
+        "ORBIT-SH-0007"
+      ],
+      "trigger": "A revised IFC model must be located against site survey control.",
+      "preconditions": "A source element, model revision, local placement, declared spatial references and a control point are available.",
+      "flow": [
+        "Identify the element in the source revision.",
+        "Apply the documented local-to-map operation.",
+        "Compare the projected position to the control."
+      ],
+      "outcome": "Element identity, projected point, CRS, axes, units and control residual.",
+      "exception": "Missing CRS or a failed tolerance check leaves the position unverified."
     },
     {
       "id": "ORBIT-UC-0002",
       "title": "Link building elements to construction activities",
       "scenario": "A scheduler finds the activity responsible for installing an element.",
-      "status": "proposed"
+      "status": "proposed",
+      "actors": [
+        "ORBIT-SH-0001",
+        "ORBIT-SH-0003",
+        "ORBIT-SH-0007"
+      ],
+      "trigger": "An installation planner needs the scheduled activity for a model element.",
+      "preconditions": "Current source-scoped element and activity lists and a typed crosswalk are available.",
+      "flow": [
+        "Resolve each endpoint in its stated source revision.",
+        "Check the crosswalk for conflicting records.",
+        "Return the linked activity and relation."
+      ],
+      "outcome": "A resolvable typed link with both source revisions.",
+      "exception": "Report an unresolved or ambiguous link when the reference cannot be uniquely resolved."
     },
     {
       "id": "ORBIT-UC-0003",
       "title": "Import construction schedules",
       "scenario": "A scheduler imports a baseline with calendars and precedence links.",
-      "status": "proposed"
+      "status": "proposed",
+      "actors": [
+        "ORBIT-SH-0001",
+        "ORBIT-SH-0007"
+      ],
+      "trigger": "A contractor hands over a schedule baseline for coordination.",
+      "preconditions": "The import identifies the source project and revision and retains access to its calendar definitions.",
+      "flow": [
+        "Read activity identifiers and predecessor links.",
+        "Identify relation direction and lag basis.",
+        "Preserve representable values and record conversion losses."
+      ],
+      "outcome": "Versioned activities, dependencies and a loss report.",
+      "exception": "Flag a working-time lag with an unavailable calendar or an unsupported conversion."
     },
     {
       "id": "ORBIT-UC-0004",
       "title": "Represent workspaces and work packages",
       "scenario": "A superintendent identifies where and when a package can be executed.",
-      "status": "proposed"
+      "status": "proposed",
+      "actors": [
+        "ORBIT-SH-0002",
+        "ORBIT-SH-0003",
+        "ORBIT-SH-0004"
+      ],
+      "trigger": "A superintendent prepares a work package for a target shift.",
+      "preconditions": "A package, its assigned area in a stated CRS and its time window with offsets are known.",
+      "flow": [
+        "Locate the package and workspace.",
+        "Evaluate an overlap at the requested shift.",
+        "Return the area and controlling window."
+      ],
+      "outcome": "Package, spatial extent, applicable interval and overlapping assignments.",
+      "exception": "Treat a missing workspace binding as unresolved rather than an empty area."
     },
     {
       "id": "ORBIT-UC-0005",
       "title": "Represent execution constraints",
       "scenario": "A planner records a workspace access restriction.",
-      "status": "proposed"
+      "status": "proposed",
+      "actors": [
+        "ORBIT-SH-0002",
+        "ORBIT-SH-0005"
+      ],
+      "trigger": "A temporary access restriction could block a package release.",
+      "preconditions": "The restriction, affected package or workspace, validity period and evidence reference have been recorded.",
+      "flow": [
+        "Associate the restriction with the affected work.",
+        "Evaluate the check at the requested time.",
+        "Report the disposition and evidence."
+      ],
+      "outcome": "Typed constraint, scope, source, validity and evaluation result.",
+      "exception": "Insufficient evidence yields an unresolved restriction rather than a clearance."
     },
     {
       "id": "ORBIT-UC-0006",
       "title": "Integrate labor, equipment and materials",
       "scenario": "A production planner compares resource needs and availability.",
-      "status": "proposed"
+      "status": "proposed",
+      "actors": [
+        "ORBIT-SH-0002",
+        "ORBIT-SH-0006"
+      ],
+      "trigger": "A package requires a crane, crew or material delivery within a shift.",
+      "preconditions": "The task, requested amount and unit, and time-bounded availability evidence are available.",
+      "flow": [
+        "Resolve the resource and assignment.",
+        "Compare demand and availability in compatible units over the required time.",
+        "Report the shortfall or unknown availability."
+      ],
+      "outcome": "Assignment and availability result with quantity, unit, time interval and provenance.",
+      "exception": "An unknown availability record remains unknown rather than zero or available."
     },
     {
       "id": "ORBIT-UC-0007",
       "title": "Monitor actual construction progress",
       "scenario": "A site engineer attaches progress observations to planned work.",
-      "status": "proposed"
+      "status": "proposed",
+      "actors": [
+        "ORBIT-SH-0005",
+        "ORBIT-SH-0002",
+        "ORBIT-SH-0007"
+      ],
+      "trigger": "A site engineer receives a progress measurement or its correction.",
+      "preconditions": "The source, target, phenomenon time, time recorded and result are known.",
+      "flow": [
+        "Resolve the target.",
+        "Record the result and evidence.",
+        "Link a correction to the original observation when applicable."
+      ],
+      "outcome": "Timestamped evidence with both times, original identity and correction lineage.",
+      "exception": "Quarantine or flag evidence whose target cannot be resolved."
     },
     {
       "id": "ORBIT-UC-0008",
       "title": "Compare planned and actual states",
       "scenario": "A project engineer compares a baseline and observed progress at a cutoff.",
-      "status": "proposed"
+      "status": "proposed",
+      "actors": [
+        "ORBIT-SH-0001",
+        "ORBIT-SH-0005",
+        "ORBIT-SH-0008"
+      ],
+      "trigger": "A project engineer needs a progress report at a named cutoff.",
+      "preconditions": "The baseline revision, cutoff and timestamped evidence or assertions are available.",
+      "flow": [
+        "Select the baseline and evidence observed and recorded by the cutoff.",
+        "Keep the planned and asserted states distinct.",
+        "Report the difference and evidence used."
+      ],
+      "outcome": "Baseline state, selected assertion, delta, cutoff and evidence trail.",
+      "exception": "When no eligible observation supports a claim, return unknown actual state."
     },
     {
       "id": "ORBIT-UC-0009",
       "title": "Simulate alternative execution scenarios",
       "scenario": "A planner compares two sequences under the same resource constraints.",
-      "status": "proposed"
+      "status": "proposed",
+      "actors": [
+        "ORBIT-SH-0001",
+        "ORBIT-SH-0002",
+        "ORBIT-SH-0006"
+      ],
+      "trigger": "A planner compares two alternative sequences for the same package.",
+      "preconditions": "The baseline, resource assumptions and declared scenario inputs are available.",
+      "flow": [
+        "Bind the same baseline to the two alternatives.",
+        "Evaluate each selected sequence under its recorded assumptions.",
+        "Label and compare outputs as simulated."
+      ],
+      "outcome": "Two labeled scenario outputs traceable to inputs and assumptions.",
+      "exception": "Report an unbound scenario assumption before returning a comparable result."
     },
     {
       "id": "ORBIT-UC-0010",
       "title": "Support agent-based constraint analysis",
       "scenario": "An agent identifies an overlap and returns evidence for review.",
-      "status": "proposed"
+      "status": "proposed",
+      "actors": [
+        "ORBIT-SH-0002",
+        "ORBIT-SH-0008",
+        "ORBIT-SH-0009"
+      ],
+      "trigger": "An agent flags a suspected workspace conflict for review.",
+      "preconditions": "The agent has read access to the applicable constraints, locations and time windows.",
+      "flow": [
+        "Evaluate the named rule against the candidate work.",
+        "Resolve the rule revision and source evidence.",
+        "Return a structured finding for a human reviewer."
+      ],
+      "outcome": "Reviewable finding naming affected work, rule revision, and evidence.",
+      "exception": "Flag the finding as unresolved when a required reference or source is missing."
     },
     {
       "id": "ORBIT-UC-0011",
       "title": "Support agent-based execution planning",
       "scenario": "An agent proposes a sequence that a planner reviews.",
-      "status": "proposed"
+      "status": "proposed",
+      "actors": [
+        "ORBIT-SH-0002",
+        "ORBIT-SH-0008",
+        "ORBIT-SH-0009"
+      ],
+      "trigger": "An agent proposes moving a delivery to another slot.",
+      "preconditions": "The agent has proposal access, and a human reviewer and execution authority are identified.",
+      "flow": [
+        "Record the proposal and its baseline revision.",
+        "Record an independent human decision tied to that exact revision.",
+        "Check current authorization before requesting an action."
+      ],
+      "outcome": "Linked proposal, review event and separate authorization outcome with an audit trail.",
+      "exception": "Keep a rejected or stale proposal unexecuted and record the reason."
     },
     {
       "id": "ORBIT-UC-0012",
       "title": "Exchange twins between independent systems",
       "scenario": "Two teams exchange a linked record using independently implemented readers.",
-      "status": "proposed"
+      "status": "proposed",
+      "actors": [
+        "ORBIT-SH-0007",
+        "ORBIT-SH-0008",
+        "ORBIT-SH-0010"
+      ],
+      "trigger": "Two teams exchange a linked record across separate implementations.",
+      "preconditions": "Both teams declare supported versions and share expected facts for the example.",
+      "flow": [
+        "Inspect version and supported scope.",
+        "Read the exchange using the independent consumer.",
+        "Compare retained data and report any losses."
+      ],
+      "outcome": "Version-aware exchange result and a reproducible preservation report.",
+      "exception": "Reject an unsupported version and report broken references without silent coercion."
     }
   ]
 }

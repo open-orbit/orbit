@@ -48,7 +48,8 @@ sources of truth for their domain data.
 | If you are… | Start here |
 | --- | --- |
 | Implementing an exchange | [Staging Exchange 0.1.0](specification/profiles/staging-exchange/README.md), [fixtures](examples/staging-exchange/0.1.0/staging-area.json) and the [installable validator](https://github.com/open-orbit/orbit-validator/releases/tag/v0.1.0) |
-| Evaluating interoperability | [Pilot measurements](research/staging-area-results.md), [gap assessment](research/gap-review/README.md) and [registry](https://github.com/open-orbit/orbit-registry) |
+| Evaluating interoperability | [Pilot measurements](research/staging-area-results.md), [gap assessment](research/gap-review/README.md), [Phase 1 validation plan](research/gap-review/validation-plan.md) and [registry](https://github.com/open-orbit/orbit-registry) |
+| Reviewing project requirements | [Phase 2 baseline](requirements/README.md) and [competency questions](requirements/competency-questions.json) |
 | Working with a coding or research agent | [AGENTS.md](AGENTS.md), [orbit.json](orbit.json), [ecosystem.json](ecosystem.json) and [llms.txt](llms.txt) |
 
 ## Validate locally

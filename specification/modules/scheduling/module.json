@@ -24,7 +24,13 @@
     "ORBIT-REQ-0002",
     "ORBIT-REQ-0003",
     "ORBIT-REQ-0008",
-    "ORBIT-REQ-0011"
+    "ORBIT-REQ-0011",
+    "ORBIT-REQ-0014",
+    "ORBIT-REQ-0015",
+    "ORBIT-REQ-0020",
+    "ORBIT-REQ-0023",
+    "ORBIT-REQ-0025",
+    "ORBIT-REQ-0029"
   ],
   "relatedStandards": [
     "ORBIT-STD-BPMN",

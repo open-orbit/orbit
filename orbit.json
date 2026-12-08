@@ -66,7 +66,8 @@
     "stagingConformance": "conformance/staging-exchange-0.1.0.md",
     "stagingConformanceObservations": "conformance/staging-exchange-0.1.0-observations.json",
     "release": "releases/0.1.0/README.md",
-    "phaseOneEvidence": "research/phase-one.md"
+    "phaseOneEvidence": "research/phase-one.md",
+    "phaseOneValidation": "research/gap-review/validation-plan.md"
   },
   "registries": {
     "modules": {
@@ -117,6 +118,16 @@
     "gapEvidence": {
       "path": "research/gap-review/evidence.json",
       "schema": "schemas/gap-evidence.schema.json",
+      "entrySchema": null
+    },
+    "stakeholders": {
+      "path": "requirements/stakeholders.json",
+      "schema": "schemas/stakeholders.schema.json",
+      "entrySchema": null
+    },
+    "competencyQuestions": {
+      "path": "requirements/competency-questions.json",
+      "schema": "schemas/competency-questions.schema.json",
       "entrySchema": null
     }
   },
@@ -278,6 +289,7 @@
   ],
   "schemaFiles": [
     "schemas/bibliography.schema.json",
+    "schemas/competency-questions.schema.json",
     "schemas/conformance.schema.json",
     "schemas/coverage.schema.json",
     "schemas/ecosystem.schema.json",
@@ -291,6 +303,7 @@
     "schemas/roadmap.schema.json",
     "schemas/staging-exchange-0.1.0.schema.json",
     "schemas/staging-exchange.schema.json",
+    "schemas/stakeholders.schema.json",
     "schemas/standard-entry.schema.json",
     "schemas/standards-registry.schema.json",
     "schemas/twin-record.schema.json",

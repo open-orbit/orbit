@@ -7,7 +7,7 @@ maturity and open questions. Phases can overlap as evidence becomes available.
 | --- | --- | --- |
 | 0. Project Foundation | Scaffold, registries, experimental exchange and automated repository checks. | under review |
 | 1. Standards Landscape and Registry | Verified source records and requirement coverage matrix. | in progress |
-| 2. Requirements Engineering | Reviewed requirements, scenarios and acceptance criteria. | in progress |
+| 2. Requirements Engineering | Stakeholders, scenarios and a traceable requirements baseline. | under review |
 | 3. Conceptual Architecture | Reviewed concept model, boundaries, profiles and dependencies. | planned |
 | 4. Technical Specification | Versioned normative language, schemas and conformance suites. | in progress |
 | 5. Reference Implementation | Validator, interop demonstrators and candidate adapters. | in progress |
@@ -48,18 +48,21 @@ records the scope of completed work.
 - [x] Catalog and assess US standards
 - [x] Catalog scientific publications. See the [source-checked bibliography](research/bibliography.json).
 - [x] Develop the interoperability coverage matrix for all 12 initial requirements. See the [coverage matrix](research/coverage.json).
-- [ ] Systematically validate the research gap. The [rapid assessment](research/gap-review/README.md) identifies the open independent exchange and adoption questions.
+- [ ] Systematically validate the research gap. Follow the [validation plan](research/gap-review/validation-plan.md) for independent review, exchange testing, adoption evidence and the closure decision.
 
 ### Phase 2 — Requirements Engineering
 
-- [ ] Define stakeholders and audiences
-- [ ] Define construction digital twin use cases. See the [draft registry](use-cases/registry.json).
-- [ ] Derive information requirements
-- [ ] Define functional requirements
-- [ ] Define nonfunctional requirements
-- [ ] Develop competency questions
-- [ ] Compare requirements with existing standards
-- [x] Assign stable IDs to the [initial requirements](requirements/registry.json)
+The [Phase 2 baseline](requirements/README.md) is complete for review.
+Requirement approval and normative changes use the established review process.
+
+- [x] Define [stakeholders and audiences](requirements/stakeholders.json)
+- [x] Define [construction digital twin use cases](use-cases/registry.json)
+- [x] Derive information requirements
+- [x] Define functional requirements
+- [x] Define nonfunctional requirements
+- [x] Develop [competency questions](requirements/competency-questions.json)
+- [x] Compare requirements with existing standards through the [pinned evidence](research/coverage.json)
+- [x] Assign stable IDs to all [32 proposed requirements](requirements/registry.json)
 
 ### Phase 3 — Conceptual Architecture
 

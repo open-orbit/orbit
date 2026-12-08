@@ -2,7 +2,9 @@
 
 Repository contributors maintain [the trace registry](traceability.json) from
 requirements to current or planned conformance checks. Available checks
-identify the supported profile and exact version.
+identify the supported profile and exact version. The Phase 2 planned rows
+link proposed requirements to their [positive and negative acceptance cases](../requirements/registry.json).
+A planned row is a test specification with no passing fixture claim.
 
 Run checks using [VALIDATION.md](../VALIDATION.md).
 

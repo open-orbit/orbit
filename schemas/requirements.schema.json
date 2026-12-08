@@ -50,6 +50,57 @@
             },
             "minItems": 0,
             "uniqueItems": true
+          },
+          "kind": {
+            "enum": [
+              "information",
+              "functional",
+              "nonfunctional"
+            ]
+          },
+          "acceptance": {
+            "type": "object",
+            "properties": {
+              "positiveCase": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              "negativeCase": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              }
+            },
+            "required": [
+              "positiveCase",
+              "negativeCase"
+            ],
+            "additionalProperties": false
+          },
+          "standardComparison": {
+            "type": "object",
+            "properties": {
+              "standard": {
+                "type": "string",
+                "pattern": "^ORBIT-STD-[A-Z0-9]+(-[A-Z0-9]+)*$"
+              },
+              "evidenceRequirement": {
+                "type": "string",
+                "pattern": "^ORBIT-REQ-[0-9]{4}$"
+              },
+              "finding": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              }
+            },
+            "required": [
+              "standard",
+              "evidenceRequirement",
+              "finding"
+            ],
+            "additionalProperties": false
           }
         },
         "required": [
@@ -59,7 +110,10 @@
           "status",
           "useCases",
           "modules",
-          "standards"
+          "standards",
+          "kind",
+          "acceptance",
+          "standardComparison"
         ],
         "additionalProperties": false
       },
