@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Propose the composed-twin Core and eight module contracts in draft 0.2.0-draft.1.
+- Add schema and semantic checks, a JSON-LD projection, portable directory,
+  immutable revision API and revision notification contracts for review.
+
 - Define the closing validation protocol for the Phase 1 research question.
 - Publish the Phase 2 baseline for review with 12 use cases, 32 requirements,
   competency questions, acceptance criteria and verified evidence references.

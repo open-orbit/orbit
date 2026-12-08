@@ -1,0 +1,22 @@
+{
+  "format": "ORBIT-PORTABLE-PACKAGE",
+  "specificationVersion": "0.2.0-draft.1",
+  "twinId": "urn:example:site",
+  "revision": "r2",
+  "twinPath": "payload/twin.json",
+  "files": [
+    {
+      "path": "payload/twin.json",
+      "mediaType": "application/json",
+      "bytes": 1139,
+      "sha256": "6cebe01699d31346a4baa7a365f18af09a1c6be36e86e4f05ff5bf90dadb2bcb"
+    },
+    {
+      "path": "payload/control.gltf",
+      "mediaType": "model/gltf+json",
+      "bytes": 52,
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "resourceUri": "urn:example:representation:control"
+    }
+  ]
+}

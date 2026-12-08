@@ -35,23 +35,23 @@
       "id": "ORBIT-PHASE-0003",
       "phase": 3,
       "name": "Conceptual Architecture",
-      "maturity": "planned",
-      "deliverable": "Reviewed concept model, boundaries, profiles and dependencies.",
+      "maturity": "under-review",
+      "deliverable": "Proposed Universal Core, time and state, provenance, module composition and extension contracts.",
       "dependencies": [
         "ORBIT-PHASE-0002"
       ],
-      "openQuestion": "How should identity, change and provenance be modeled?"
+      "openQuestion": "Which identity, time and extension rules should be ratified after practitioner and interoperability review?"
     },
     {
       "id": "ORBIT-PHASE-0004",
       "phase": 4,
       "name": "Technical Specification",
-      "maturity": "in-progress",
-      "deliverable": "Versioned normative language, schemas and conformance suites.",
+      "maturity": "under-review",
+      "deliverable": "Versioned 0.2.0-draft.1 schema suite, module contracts, semantic projection, package experiment, API and events, and conformance checks.",
       "dependencies": [
         "ORBIT-PHASE-0003"
       ],
-      "openQuestion": "Which semantics should be mandatory for exchange?"
+      "openQuestion": "Which draft behaviors pass an independently operated exchange before normative promotion?"
     },
     {
       "id": "ORBIT-PHASE-0005",

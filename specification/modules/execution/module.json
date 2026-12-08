@@ -8,7 +8,9 @@
   "maturity": "proposed",
   "priority": "P0",
   "normative": false,
-  "supportedSpecificationVersions": [],
+  "supportedSpecificationVersions": [
+    "0.2.0-draft.1"
+  ],
   "dependencies": [
     "ORBIT-MOD-SCHEDULING",
     "ORBIT-MOD-SPATIAL"
@@ -20,6 +22,7 @@
     "specification": "specification/modules/execution/specification.md"
   },
   "schemaReferences": [
+    "schemas/0.2.0-draft.1/execution.schema.json",
     "schemas/staging-exchange.schema.json"
   ],
   "requirementReferences": [
@@ -44,16 +47,18 @@
     "ORBIT-STD-SHACL"
   ],
   "examples": [
+    "examples/composed-twin/staging-site.json",
     "examples/staging-exchange/staging-area.json"
   ],
   "validationCommands": [
     "python tools/check.py"
   ],
   "conformanceReferences": [
+    "conformance/composed-twin-0.2.0-draft.1.md",
     "conformance/README.md"
   ],
   "knownLimitations": [
-    "This module has proposed scope and dependencies. Individual module conformance remains undefined."
+    "Draft composition and record rules have synthetic fixtures. Module conformance awaits review and independent implementation."
   ],
   "openQuestions": [
     "Which module-level semantics and compatibility constraints should enter the first coordinated release?"

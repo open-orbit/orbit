@@ -1,0 +1,76 @@
+{
+  "specificationVersion": "0.2.0-draft.1",
+  "status": "proposed",
+  "entries": [
+    {
+      "standardId": "ORBIT-STD-IFC-4-3",
+      "sourceUrl": "https://standards.buildingsmart.org/IFC/RELEASE/IFC4_3/",
+      "sourceConcept": "IfcRoot.GlobalId within the identified source model revision",
+      "orbitTarget": "asset.provenance.nativeId",
+      "limitations": "Keep the source model and revision in the source record. An internal ORBIT ID has separate authority."
+    },
+    {
+      "standardId": "ORBIT-STD-GLTF",
+      "sourceUrl": "https://registry.khronos.org/glTF/",
+      "sourceConcept": "External glTF asset and optional binary payload",
+      "orbitTarget": "representation.href plus mediaType and optional sha256",
+      "limitations": "Record an explicit element binding. Scene-node indices are scoped to the source file, and the link supplies no CRS."
+    },
+    {
+      "standardId": "ORBIT-STD-ISO-19111",
+      "sourceUrl": "https://www.iso.org/standard/74039.html",
+      "sourceConcept": "Declared reference system for the transformed position",
+      "orbitTarget": "frame.crs plus position.eastNorthMetres",
+      "limitations": "Apply the coordinate operation upstream. Preserve operation evidence in the source materials for verification. Vertical data requires a future mapping."
+    },
+    {
+      "standardId": "ORBIT-STD-MICROSOFT-PROJECT-XML",
+      "sourceUrl": "https://learn.microsoft.com/en-us/office-project/xml-data-interchange/predecessorlink-element?view=project-client-2016",
+      "sourceConcept": "Task and predecessor link, scope, lag and format",
+      "orbitTarget": "activity.provenance and precedence with lagBasis and optional calendar",
+      "limitations": "Verify time basis and source unit. Cross-project links and unconfirmed unit conversions have no equivalent in this draft."
+    },
+    {
+      "standardId": "ORBIT-STD-ADVANCED-WORK-PACKAGING",
+      "sourceUrl": "https://www.construction-institute.org/awp-overview",
+      "sourceConcept": "Installation work package",
+      "orbitTarget": "work-package with workspace, activity references and time window",
+      "limitations": "Map the package level and source identity. A draft rectangle and time window do not encode the complete AWP workflow."
+    },
+    {
+      "standardId": "ORBIT-STD-IFC-RESOURCES",
+      "sourceUrl": "https://standards.buildingsmart.org/IFC/RELEASE/IFC4_3/HTML/lexical/IfcConstructionResource.htm",
+      "sourceConcept": "Construction resource and assignment information",
+      "orbitTarget": "resource, resource-assignment and availability",
+      "limitations": "Check quantity units and time basis before translating. Unknown availability is distinct from a known zero quantity."
+    },
+    {
+      "standardId": "ORBIT-STD-OGC-SENSORTHINGS-API",
+      "sourceUrl": "https://docs.ogc.org/is/18-088/18-088.html",
+      "sourceConcept": "Observation result and phenomenon time with its feature of interest",
+      "orbitTarget": "observation.result, phenomenonTime and target",
+      "limitations": "Supply a construction record mapping for the target. Record time of ingestion separately. Do not infer correction lineage from a later reading."
+    },
+    {
+      "standardId": "ORBIT-STD-DTC-ONTOLOGY",
+      "sourceUrl": "https://dtc-ontology.cms.ed.tum.de/ontology/v2/",
+      "sourceConcept": "Project intent and status",
+      "orbitTarget": "state-assertion with assertionKind planned or actual",
+      "limitations": "Bind the specific property, scope, evidence and effective versus recorded times before claiming equivalence."
+    },
+    {
+      "standardId": "ORBIT-STD-FMI",
+      "sourceUrl": "https://fmi-standard.org/",
+      "sourceConcept": "FMU model interface and run outputs",
+      "orbitTarget": "scenario.model and simulation-result",
+      "limitations": "The simulation driver supplies scenario inputs, assumptions, run provenance and interpretation. It must keep simulation distinct from field observations."
+    },
+    {
+      "standardId": "ORBIT-STD-PROV-O",
+      "sourceUrl": "https://www.w3.org/TR/prov-o/",
+      "sourceConcept": "Entity derivation",
+      "orbitTarget": "prov:wasDerivedFrom in the JSON-LD projection",
+      "limitations": "This mapping emits explicit source and derivation references. It claims no agent attribution or PROV-O inference."
+    }
+  ]
+}

@@ -16,6 +16,11 @@ from jsonschema.exceptions import SchemaError
 from referencing import Registry, Resource
 from referencing.exceptions import Unresolvable
 
+if __package__:
+    from .composed_twin import TWIN_SCHEMA, check_composed_twin, check_package
+else:
+    from composed_twin import TWIN_SCHEMA, check_composed_twin, check_package
+
 ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = "orbit.json"
 MANIFEST_SCHEMA = "schemas/manifest.schema.json"
@@ -102,6 +107,7 @@ class Repository:
 
     def load_schemas(self):
         resources = []
+        identified = {}
         for path, document in self.data.items():
             if not path.startswith("schemas/") or not path.endswith(".schema.json"):
                 continue
@@ -109,10 +115,16 @@ class Repository:
                 if not isinstance(document, dict) or document.get("$schema") != Draft202012Validator.META_SCHEMA["$id"]:
                     raise ValueError("Expected JSON Schema Draft 2020-12.")
                 Draft202012Validator.check_schema(document, format_checker=FORMAT_CHECKER)
-                resources.append((SCHEMA_BASE + path.removeprefix("schemas/"), Resource.from_contents(document)))
+                resource = Resource.from_contents(document)
+                ident = resource.id()
+                if ident is not None:
+                    if ident in identified:
+                        raise ValueError(f"Duplicate schema identifier: {ident}")
+                    identified[ident] = resource
+                resources.append((SCHEMA_BASE + path.removeprefix("schemas/"), resource))
             except (SchemaError, ValueError) as error:
                 self.report(path, "", "schema.invalid", getattr(error, "message", str(error)))
-        registry = Registry().with_resources(resources)
+        registry = Registry().with_resources(resources).with_resources(identified.items())
         for uri, resource in resources:
             self.schemas["schemas/" + uri.removeprefix(SCHEMA_BASE)] = Draft202012Validator(
                 resource.contents, registry=registry, format_checker=FORMAT_CHECKER
@@ -312,6 +324,35 @@ class Repository:
             return exchange_errors(path, self.data[path])
         if diagnostics == [] and spec["check"] == "staging-exchange":
             return staging_errors(path, self.data[path])
+        if diagnostics == [] and spec["check"] in {"composed-twin", "portable-package"}:
+            document = self.data[path]
+
+            def report(location, code, message):
+                diagnostics.append(Diagnostic(path, location, code, message))
+
+            if spec["check"] == "composed-twin":
+                check_composed_twin(document, report)
+            else:
+                check_package((self.root / path).parent, document, report)
+                if not diagnostics:
+                    twin = (Path(path).parent / document["twinPath"]).as_posix()
+                    payload_errors = self.schema_errors(twin, TWIN_SCHEMA)
+                    if payload_errors == []:
+                        payload = self.data[twin]
+                        if any(document[key] != payload[key] for key in ("twinId", "revision", "specificationVersion")):
+                            report("/twinPath", "package.identity", "Package and snapshot identities must agree.")
+                        files_by_uri = {entry["resourceUri"]: entry for entry in document["files"] if "resourceUri" in entry}
+                        for record in payload["entities"]:
+                            if record["kind"] != "representation" or record["href"] not in files_by_uri:
+                                continue
+                            entry = files_by_uri[record["href"]]
+                            if any(record[key] != entry[key] for key in ("mediaType", "sha256") if key in record):
+                                report("/files", "package.representation", "Mapped representation media type or digest differs from the manifest.")
+                        check_composed_twin(payload, report)
+                    elif payload_errors is None:
+                        report("/twinPath", "package.entrypoint", "Payload must be readable JSON.")
+                    else:
+                        diagnostics.extend(payload_errors)
         return diagnostics
 
     def check_fixtures(self, manifest):
@@ -484,15 +525,43 @@ def validate_staging_file(path):
     return diagnostics or staging_errors(name, document)
 
 
+def load_composed_snapshot(path):
+    name = str(path)
+    try:
+        document = read_json_file(path)
+    except (OSError, ValueError) as error:
+        return None, [Diagnostic(name, "", "json.invalid", str(error))]
+    repository = Repository(ROOT)
+    repository.load()
+    repository.load_schemas()
+    if repository.errors:
+        return document, repository.errors
+    diagnostics = [
+        Diagnostic(name, pointer(error.absolute_path), f"schema.{error.validator}", error.message)
+        for error in repository.schemas[TWIN_SCHEMA].iter_errors(document)
+    ]
+    if not diagnostics:
+        def report(location, code, message):
+            diagnostics.append(Diagnostic(name, location, code, message))
+
+        check_composed_twin(document, report)
+    return document, diagnostics
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--format", choices=("text", "json"), default="text")
     selection = parser.add_mutually_exclusive_group()
     selection.add_argument("--example", help="Validate an indexed example without applying its expected outcome.")
     selection.add_argument("--staging-exchange", type=Path, metavar="FILE", help="Validate a versioned Staging Exchange document.")
+    selection.add_argument("--composed-twin", type=Path, metavar="FILE", help="Validate an ORBIT 0.2.0-draft.1 snapshot.")
     args = parser.parse_args()
-    diagnostics = (validate_staging_file(args.staging_exchange)
-                   if args.staging_exchange is not None else Repository(ROOT).run(args.example))
+    if args.staging_exchange is not None:
+        diagnostics = validate_staging_file(args.staging_exchange)
+    elif args.composed_twin is not None:
+        _, diagnostics = load_composed_snapshot(args.composed_twin)
+    else:
+        diagnostics = Repository(ROOT).run(args.example)
     if args.format == "json":
         print(json.dumps({"ok": not diagnostics, "errors": [asdict(error) for error in diagnostics]}, indent=2))
     elif diagnostics:
@@ -500,6 +569,8 @@ def main():
             print(f"{error.file}{error.pointer} [{error.code}] {error.message}")
     elif args.staging_exchange is not None:
         print("Staging Exchange document passed.")
+    elif args.composed_twin is not None:
+        print("Composed-twin draft document passed.")
     else:
         print("Repository validation passed.")
     return int(bool(diagnostics))

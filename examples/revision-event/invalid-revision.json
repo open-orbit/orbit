@@ -1,0 +1,14 @@
+{
+  "specversion": "1.0",
+  "id": "r2-published",
+  "source": "https://service.example/publishers/site",
+  "type": "io.github.open-orbit.twin.revision.published",
+  "subject": "urn:example:site",
+  "time": "2026-01-19T12:05:00Z",
+  "datacontenttype": "application/json",
+  "data": {
+    "specificationVersion": "0.2.0-draft.1",
+    "revision": "",
+    "href": "https://service.example/twins/site/revisions/r2"
+  }
+}

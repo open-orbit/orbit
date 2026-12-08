@@ -407,7 +407,9 @@
             "enum": [
               "schema",
               "twin-exchange",
-              "staging-exchange"
+              "staging-exchange",
+              "composed-twin",
+              "portable-package"
             ]
           },
           "fixtures": {

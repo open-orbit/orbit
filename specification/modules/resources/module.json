@@ -8,15 +8,20 @@
   "maturity": "proposed",
   "priority": "P1",
   "normative": false,
-  "supportedSpecificationVersions": [],
+  "supportedSpecificationVersions": [
+    "0.2.0-draft.1"
+  ],
   "dependencies": [
     "ORBIT-MOD-CORE"
   ],
   "entryPoints": {
     "documentation": "specification/modules/resources/README.md",
-    "architecture": "docs/architecture.md"
+    "architecture": "docs/architecture.md",
+    "specification": "specification/modules/resources/specification.md"
   },
-  "schemaReferences": [],
+  "schemaReferences": [
+    "schemas/0.2.0-draft.1/resources.schema.json"
+  ],
   "requirementReferences": [
     "ORBIT-REQ-0006",
     "ORBIT-REQ-0018"
@@ -25,13 +30,17 @@
     "ORBIT-STD-GS1-EPCIS",
     "ORBIT-STD-IFC-RESOURCES"
   ],
-  "examples": [],
+  "examples": [
+    "examples/composed-twin/staging-site.json"
+  ],
   "validationCommands": [
     "python tools/check.py"
   ],
-  "conformanceReferences": [],
+  "conformanceReferences": [
+    "conformance/composed-twin-0.2.0-draft.1.md"
+  ],
   "knownLimitations": [
-    "This module has proposed scope and dependencies. Individual module conformance remains undefined."
+    "Draft composition and record rules have synthetic fixtures. Module conformance awaits review and independent implementation."
   ],
   "openQuestions": [
     "Which module-level semantics and compatibility constraints should enter the first coordinated release?"

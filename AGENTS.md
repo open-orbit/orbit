@@ -8,7 +8,9 @@ The initial research focus is construction execution planning and production con
 - Open [orbit.json](orbit.json) for indexed paths and maturity. Follow only the entries
   relevant to your task. [llms.txt](llms.txt) serves as a short reading list.
 - Read [specification/](specification/README.md) and the owning schema before
-  modifying an exchange shape. Prose defines semantics. Schemas define machine
+  modifying an exchange shape. For the composed-twin draft, start with
+  [RFC 0002](rfcs/0002-composed-twin.md) and [draft conformance](conformance/composed-twin-0.2.0-draft.1.md).
+  Prose defines semantics. Schemas define machine
   checks. Surface contradictions in review.
 - Read the [requirements](requirements/registry.json), [use cases](use-cases/registry.json)
   and applicable [decision records](decisions/README.md). Registry JSON owns its
