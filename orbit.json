@@ -22,6 +22,8 @@
     "validation": "VALIDATION.md",
     "architecture": "docs/architecture.md",
     "architectureFigures": "docs/figures/README.md",
+    "brand": "docs/brand/README.md",
+    "officialLogo": "docs/brand/orbit-logo.png",
     "moduleDiagram": "docs/figures/orbit-module-architecture.svg",
     "specification": "specification/README.md",
     "modules": "specification/modules/README.md",
@@ -62,7 +64,9 @@
     "organizationArchitecture": "docs/organization.md",
     "registrySnapshot": "registry/snapshot.json",
     "stagingConformance": "conformance/staging-exchange-0.1.0.md",
-    "stagingConformanceObservations": "conformance/staging-exchange-0.1.0-observations.json"
+    "stagingConformanceObservations": "conformance/staging-exchange-0.1.0-observations.json",
+    "release": "releases/0.1.0/README.md",
+    "phaseOneEvidence": "research/phase-one.md"
   },
   "registries": {
     "modules": {

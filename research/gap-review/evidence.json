@@ -405,6 +405,38 @@
       },
       "exchangeEvidence": "The report provides a reusable conceptual baseline. It does not establish independently tested interoperability for this exact construction profile.",
       "adoptionEvidence": "Independent adoption across the scoped five-domain exchange was not measured."
+    },
+    {
+      "standard": "ORBIT-STD-DTC-ONTOLOGY",
+      "primarySources": [
+        "https://dtc-ontology.cms.ed.tum.de/ontology/v2/",
+        "https://doi.org/10.1016/j.autcon.2025.106111",
+        "https://github.com/jschlenger/DBTP"
+      ],
+      "domains": {
+        "assets": {
+          "rating": "documented",
+          "finding": "The published case study uses IFC geometry and building topology."
+        },
+        "spatial": {
+          "rating": "partial",
+          "finding": "GeoSPARQL is imported and geometry is exchanged in the demonstration. Explicit preservation of projected survey reference and source provenance across tools was unassessed."
+        },
+        "schedule": {
+          "rating": "documented",
+          "finding": "Construction processes, sequences and preconditions are represented."
+        },
+        "resources": {
+          "rating": "documented",
+          "finding": "Planned and actual resources are covered by the ontology; the case study does not establish a portable resource exchange test."
+        },
+        "observations": {
+          "rating": "documented",
+          "finding": "The demonstrator uses raw monitoring data and derives project status."
+        }
+      },
+      "exchangeEvidence": "The ConSLAM case study and published graphs establish a substantial implementation baseline. Independent consumers running the same preservation test across all five domains were not established by this review.",
+      "adoptionEvidence": "An implemented research platform and a published case study are documented. Operational uptake or separate production implementations were not measured."
     }
   ]
 }

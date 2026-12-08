@@ -10,7 +10,7 @@ maturity and open questions. Phases can overlap as evidence becomes available.
 | 2. Requirements Engineering | Reviewed requirements, scenarios and acceptance criteria. | in progress |
 | 3. Conceptual Architecture | Reviewed concept model, boundaries, profiles and dependencies. | planned |
 | 4. Technical Specification | Versioned normative language, schemas and conformance suites. | in progress |
-| 5. Reference Implementation | Validator, interop demonstrators and candidate adapters. | planned |
+| 5. Reference Implementation | Validator, interop demonstrators and candidate adapters. | in progress |
 | 6. Agentic AI Integration | Agent discovery, planning scenarios and reviewed decision support. | planned |
 | 7. Scientific Validation and Publication | Reproducible evaluation, review and publication materials. | planned |
 
@@ -35,17 +35,20 @@ in the structured roadmap linked above.
 
 ### Phase 1 — Standards Landscape & Registry
 
+The [Phase 1 baseline](research/phase-one.md) links the assessed sources and
+records the scope of completed work.
+
 - [x] Develop the [initial standards registry](registry/standards.json)
-- [ ] Catalog and assess BIM and geometry standards
-- [ ] Catalog and assess geospatial standards
-- [ ] Catalog and assess construction ontologies
-- [ ] Catalog and assess scheduling and execution planning standards
-- [ ] Catalog and assess manufacturing digital twin standards
-- [ ] Catalog and assess digital twin platforms and open-source projects
-- [ ] Catalog and assess US standards
-- [ ] Catalog scientific publications. See the [starter bibliography](research/bibliography.json).
-- [ ] Develop the interoperability coverage matrix. See the [pilot matrix](research/coverage.json).
-- [ ] Systematically validate the research gap. See the [rapid assessment](research/gap-review/README.md).
+- [x] Catalog and assess BIM and geometry standards
+- [x] Catalog and assess geospatial standards
+- [x] Catalog and assess construction ontologies
+- [x] Catalog and assess scheduling and execution planning standards
+- [x] Catalog and assess manufacturing digital twin standards
+- [x] Catalog and assess digital twin platforms and open-source projects
+- [x] Catalog and assess US standards
+- [x] Catalog scientific publications. See the [source-checked bibliography](research/bibliography.json).
+- [x] Develop the interoperability coverage matrix for all 12 initial requirements. See the [coverage matrix](research/coverage.json).
+- [ ] Systematically validate the research gap. The [rapid assessment](research/gap-review/README.md) identifies the open independent exchange and adoption questions.
 
 ### Phase 2 — Requirements Engineering
 
@@ -90,13 +93,13 @@ in the structured roadmap linked above.
 
 - [ ] Develop the Python SDK
 - [ ] Develop the TypeScript SDK
-- [ ] Develop the ORBIT conformance validator
+- [x] Release the [ORBIT conformance validator](https://github.com/open-orbit/orbit-validator/releases/tag/v0.1.0) for Staging Exchange 0.1.0
 - [ ] Develop the IFC adapter
 - [ ] Develop the Primavera P6 adapter
 - [ ] Develop the GIS adapter
 - [ ] Develop the Cesium integration
 - [ ] Create example projects and test datasets
-- [ ] Test independent implementations
+- [x] Test independent implementations for [Staging Exchange 0.1.0](releases/0.1.0/README.md)
 
 ### Phase 6 — Agentic AI Integration
 

@@ -140,20 +140,22 @@
       "informationDomains": [
         "scheduling-execution"
       ],
-      "responsibleOrganization": null,
-      "officialUrl": null,
+      "responsibleOrganization": "Construction Industry Institute",
+      "officialUrl": "https://www.construction-institute.org/awp-overview",
       "specificationUrl": null,
       "repositoryUrl": null,
       "version": null,
       "publicationDate": null,
       "license": null,
       "standardizationStatus": null,
-      "sourceReferences": [],
-      "verificationStatus": "unverified",
-      "verificationDate": null,
-      "relevance": "Evaluate planning data, production methods or execution constraints.",
+      "sourceReferences": [
+        "https://www.construction-institute.org/awp-overview"
+      ],
+      "verificationStatus": "source-checked",
+      "verificationDate": "2026-12-07",
+      "relevance": "AWP organizes construction, engineering and installation work packages.",
       "potentialIntegrationPoints": [],
-      "knownLimitations": null,
+      "knownLimitations": "The reviewed guidance leaves a portable workspace geometry, time-window and identity representation to the implementation.",
       "relatedModules": [
         "ORBIT-MOD-EXECUTION"
       ]
@@ -325,20 +327,22 @@
         "resources-logistics",
         "manufacturing-twins"
       ],
-      "responsibleOrganization": null,
-      "officialUrl": null,
+      "responsibleOrganization": "Industrial Digital Twin Association",
+      "officialUrl": "https://industrialdigitaltwin.org/en/content-hub/aasspecifications/specification-of-the-asset-administration-shell-part-1-metamodel-idta-number-01001",
       "specificationUrl": null,
       "repositoryUrl": null,
       "version": null,
       "publicationDate": null,
       "license": null,
       "standardizationStatus": null,
-      "sourceReferences": [],
-      "verificationStatus": "unverified",
-      "verificationDate": null,
-      "relevance": "Evaluate resource identity, classification or movement.",
+      "sourceReferences": [
+        "https://industrialdigitaltwin.org/en/content-hub/aasspecifications/specification-of-the-asset-administration-shell-part-1-metamodel-idta-number-01001"
+      ],
+      "verificationStatus": "source-checked",
+      "verificationDate": "2026-12-07",
+      "relevance": "IDTA 01001 describes an asset administration shell and its submodel structure.",
       "potentialIntegrationPoints": [],
-      "knownLimitations": null,
+      "knownLimitations": "Construction task links, workspaces and resource availability require a domain mapping or submodel.",
       "relatedModules": [
         "ORBIT-MOD-RESOURCES",
         "ORBIT-MOD-CORE"
@@ -744,20 +748,22 @@
       "informationDomains": [
         "semantics"
       ],
-      "responsibleOrganization": null,
-      "officialUrl": null,
+      "responsibleOrganization": "W3C Linked Building Data Community Group",
+      "officialUrl": "https://w3c-lbd-cg.github.io/bot/",
       "specificationUrl": null,
       "repositoryUrl": null,
       "version": null,
       "publicationDate": null,
       "license": null,
       "standardizationStatus": null,
-      "sourceReferences": [],
-      "verificationStatus": "unverified",
-      "verificationDate": null,
-      "relevance": "Evaluate shared terminology, constraint or provenance representation.",
+      "sourceReferences": [
+        "https://w3c-lbd-cg.github.io/bot/"
+      ],
+      "verificationStatus": "source-checked",
+      "verificationDate": "2026-12-07",
+      "relevance": "The ontology describes buildings, spatial zones, elements and their topological relationships.",
       "potentialIntegrationPoints": [],
-      "knownLimitations": null,
+      "knownLimitations": "The reviewed ontology supplies topology; process bindings and activity precedence require additional terms.",
       "relatedModules": [
         "ORBIT-MOD-CORE"
       ]
@@ -770,20 +776,22 @@
       "informationDomains": [
         "scheduling-execution"
       ],
-      "responsibleOrganization": null,
-      "officialUrl": null,
+      "responsibleOrganization": "Object Management Group",
+      "officialUrl": "https://www.omg.org/spec/BPMN/2.0.2/About-BPMN/",
       "specificationUrl": null,
       "repositoryUrl": null,
-      "version": null,
+      "version": "2.0.2",
       "publicationDate": null,
       "license": null,
       "standardizationStatus": null,
-      "sourceReferences": [],
-      "verificationStatus": "unverified",
-      "verificationDate": null,
-      "relevance": "Evaluate planning data, production methods or execution constraints.",
+      "sourceReferences": [
+        "https://www.omg.org/spec/BPMN/2.0.2/About-BPMN/"
+      ],
+      "verificationStatus": "source-checked",
+      "verificationDate": "2026-12-07",
+      "relevance": "BPMN 2.0.2 can describe workflow roles and user tasks.",
       "potentialIntegrationPoints": [],
-      "knownLimitations": null,
+      "knownLimitations": "Authorization and agent-specific provenance require an application policy.",
       "relatedModules": [
         "ORBIT-MOD-EXECUTION"
       ]
@@ -978,20 +986,22 @@
       "informationDomains": [
         "software"
       ],
-      "responsibleOrganization": null,
-      "officialUrl": null,
+      "responsibleOrganization": "Cesium",
+      "officialUrl": "https://cesium.com/platform/cesiumjs/",
       "specificationUrl": null,
-      "repositoryUrl": null,
+      "repositoryUrl": "https://github.com/CesiumGS/cesium",
       "version": null,
       "publicationDate": null,
       "license": null,
       "standardizationStatus": null,
-      "sourceReferences": [],
-      "verificationStatus": "unverified",
-      "verificationDate": null,
-      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "sourceReferences": [
+        "https://cesium.com/platform/cesiumjs/"
+      ],
+      "verificationStatus": "source-checked",
+      "verificationDate": "2026-12-07",
+      "relevance": "Open-source browser engine for visualizing terrain and geospatial 3D content.",
       "potentialIntegrationPoints": [],
-      "knownLimitations": null,
+      "knownLimitations": "Rendering success alone gives no evidence that schedule or resource semantics survive an exchange.",
       "relatedModules": [
         "ORBIT-MOD-CORE"
       ]
@@ -1530,20 +1540,22 @@
       "informationDomains": [
         "digital-twin-research"
       ],
-      "responsibleOrganization": null,
-      "officialUrl": null,
+      "responsibleOrganization": "Digital Twin Construction research authors",
+      "officialUrl": "https://doi.org/10.1017/dce.2020.16",
       "specificationUrl": null,
       "repositoryUrl": null,
       "version": null,
       "publicationDate": null,
       "license": null,
       "standardizationStatus": null,
-      "sourceReferences": [],
-      "verificationStatus": "unverified",
-      "verificationDate": null,
-      "relevance": "Compare scope, evaluation evidence and interoperability mechanisms.",
+      "sourceReferences": [
+        "https://doi.org/10.1017/dce.2020.16"
+      ],
+      "verificationStatus": "source-checked",
+      "verificationDate": "2026-12-07",
+      "relevance": "The published construction information systems framework describes closed-loop production control.",
       "potentialIntegrationPoints": [],
-      "knownLimitations": null,
+      "knownLimitations": "Test any exchange conformance claim separately from the conceptual framework.",
       "relatedModules": [
         "ORBIT-MOD-CORE"
       ]
@@ -1634,20 +1646,22 @@
       "informationDomains": [
         "semantics"
       ],
-      "responsibleOrganization": null,
-      "officialUrl": null,
+      "responsibleOrganization": "Technical University of Munich",
+      "officialUrl": "https://dtc-ontology.cms.ed.tum.de/ontology/v2/",
       "specificationUrl": null,
       "repositoryUrl": null,
-      "version": null,
+      "version": "2024-07-31",
       "publicationDate": null,
       "license": null,
       "standardizationStatus": null,
-      "sourceReferences": [],
-      "verificationStatus": "unverified",
-      "verificationDate": null,
-      "relevance": "Evaluate shared terminology, constraint or provenance representation.",
+      "sourceReferences": [
+        "https://dtc-ontology.cms.ed.tum.de/ontology/v2/"
+      ],
+      "verificationStatus": "source-checked",
+      "verificationDate": "2026-12-07",
+      "relevance": "The ontology represents construction process plans, actual states and resources, and imports GeoSPARQL.",
       "potentialIntegrationPoints": [],
-      "knownLimitations": null,
+      "knownLimitations": "The published ontology and case study require a separate assessment of portable exchange and independent conformance.",
       "relatedModules": [
         "ORBIT-MOD-CORE"
       ]
@@ -2024,20 +2038,22 @@
       "informationDomains": [
         "simulation-optimization"
       ],
-      "responsibleOrganization": null,
-      "officialUrl": null,
+      "responsibleOrganization": "Modelica Association",
+      "officialUrl": "https://fmi-standard.org/",
       "specificationUrl": null,
       "repositoryUrl": null,
       "version": null,
       "publicationDate": null,
       "license": null,
       "standardizationStatus": null,
-      "sourceReferences": [],
-      "verificationStatus": "unverified",
-      "verificationDate": null,
-      "relevance": "Evaluate scenario representation or reproducible simulation.",
+      "sourceReferences": [
+        "https://fmi-standard.org/"
+      ],
+      "verificationStatus": "source-checked",
+      "verificationDate": "2026-12-07",
+      "relevance": "Functional Mock-up Units package model interfaces for exchange and co-simulation.",
       "potentialIntegrationPoints": [],
-      "knownLimitations": null,
+      "knownLimitations": "The surrounding scenario still needs explicit assumptions and separation of simulated and observed results.",
       "relatedModules": [
         "ORBIT-MOD-SIMULATION"
       ]
@@ -2128,20 +2144,22 @@
       "informationDomains": [
         "geospatial"
       ],
-      "responsibleOrganization": null,
-      "officialUrl": null,
+      "responsibleOrganization": "IETF",
+      "officialUrl": "https://www.rfc-editor.org/rfc/rfc7946",
       "specificationUrl": null,
       "repositoryUrl": null,
-      "version": null,
+      "version": "RFC 7946",
       "publicationDate": null,
       "license": null,
       "standardizationStatus": null,
-      "sourceReferences": [],
-      "verificationStatus": "unverified",
-      "verificationDate": null,
-      "relevance": "Evaluate georeferencing, feature exchange and spatial representations.",
+      "sourceReferences": [
+        "https://www.rfc-editor.org/rfc/rfc7946"
+      ],
+      "verificationStatus": "source-checked",
+      "verificationDate": "2026-12-07",
+      "relevance": "RFC 7946 uses longitude and latitude in WGS 84 decimal degrees for geographic feature interchange.",
       "potentialIntegrationPoints": [],
-      "knownLimitations": null,
+      "knownLimitations": "Transform coordinates explicitly before exchanging them with a local projected CRS; preserve the source CRS as provenance.",
       "relatedModules": [
         "ORBIT-MOD-SPATIAL"
       ]
@@ -2154,20 +2172,22 @@
       "informationDomains": [
         "geospatial"
       ],
-      "responsibleOrganization": null,
-      "officialUrl": null,
+      "responsibleOrganization": "Open Geospatial Consortium",
+      "officialUrl": "https://www.geopackage.org/",
       "specificationUrl": null,
       "repositoryUrl": null,
       "version": null,
       "publicationDate": null,
       "license": null,
       "standardizationStatus": null,
-      "sourceReferences": [],
-      "verificationStatus": "unverified",
-      "verificationDate": null,
-      "relevance": "Evaluate georeferencing, feature exchange and spatial representations.",
+      "sourceReferences": [
+        "https://www.geopackage.org/"
+      ],
+      "verificationStatus": "source-checked",
+      "verificationDate": "2026-12-07",
+      "relevance": "The SQLite container can carry vector features and tiled data with spatial reference metadata.",
       "potentialIntegrationPoints": [],
-      "knownLimitations": null,
+      "knownLimitations": "Model-to-feature identities and scheduling relationships require a separate crosswalk.",
       "relatedModules": [
         "ORBIT-MOD-SPATIAL"
       ]
@@ -2284,20 +2304,22 @@
       "informationDomains": [
         "bim-geometry"
       ],
-      "responsibleOrganization": null,
-      "officialUrl": null,
+      "responsibleOrganization": "Khronos Group",
+      "officialUrl": "https://registry.khronos.org/glTF/",
       "specificationUrl": null,
       "repositoryUrl": null,
-      "version": null,
+      "version": "2.0",
       "publicationDate": null,
       "license": null,
       "standardizationStatus": null,
-      "sourceReferences": [],
-      "verificationStatus": "unverified",
-      "verificationDate": null,
-      "relevance": "Evaluate external asset and geometry representations.",
+      "sourceReferences": [
+        "https://registry.khronos.org/glTF/"
+      ],
+      "verificationStatus": "source-checked",
+      "verificationDate": "2026-12-07",
+      "relevance": "glTF 2.0 describes renderable 3D assets, their scene hierarchy and materials.",
       "potentialIntegrationPoints": [],
-      "knownLimitations": null,
+      "knownLimitations": "Preserve an explicit link to the source element and georeferencing when exporting render assets.",
       "relatedModules": [
         "ORBIT-MOD-GEOMETRY"
       ]
@@ -2600,20 +2622,22 @@
       "informationDomains": [
         "resources-logistics"
       ],
-      "responsibleOrganization": null,
-      "officialUrl": null,
+      "responsibleOrganization": "buildingSMART International",
+      "officialUrl": "https://standards.buildingsmart.org/IFC/RELEASE/IFC4_3/HTML/lexical/IfcConstructionResource.htm",
       "specificationUrl": null,
       "repositoryUrl": null,
       "version": null,
       "publicationDate": null,
       "license": null,
       "standardizationStatus": null,
-      "sourceReferences": [],
-      "verificationStatus": "unverified",
-      "verificationDate": null,
-      "relevance": "Evaluate resource identity, classification or movement.",
+      "sourceReferences": [
+        "https://standards.buildingsmart.org/IFC/RELEASE/IFC4_3/HTML/lexical/IfcConstructionResource.htm"
+      ],
+      "verificationStatus": "source-checked",
+      "verificationDate": "2026-12-07",
+      "relevance": "IFC describes construction resources such as labor, equipment and materials.",
       "potentialIntegrationPoints": [],
-      "knownLimitations": null,
+      "knownLimitations": "Verify availability, calendars and assignments through actual exporters and independent importers.",
       "relatedModules": [
         "ORBIT-MOD-RESOURCES"
       ]
@@ -2652,20 +2676,22 @@
       "informationDomains": [
         "software"
       ],
-      "responsibleOrganization": null,
-      "officialUrl": null,
+      "responsibleOrganization": "IfcOpenShell contributors",
+      "officialUrl": "https://github.com/IfcOpenShell/IfcOpenShell",
       "specificationUrl": null,
-      "repositoryUrl": null,
+      "repositoryUrl": "https://github.com/IfcOpenShell/IfcOpenShell",
       "version": null,
       "publicationDate": null,
       "license": null,
       "standardizationStatus": null,
-      "sourceReferences": [],
-      "verificationStatus": "unverified",
-      "verificationDate": null,
-      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "sourceReferences": [
+        "https://github.com/IfcOpenShell/IfcOpenShell"
+      ],
+      "verificationStatus": "source-checked",
+      "verificationDate": "2026-12-07",
+      "relevance": "Open-source IFC library and tools for reading, writing and processing IFC data.",
       "potentialIntegrationPoints": [],
-      "knownLimitations": null,
+      "knownLimitations": "Published support is distinct from the feature retention measured in a given test.",
       "relatedModules": [
         "ORBIT-MOD-CORE"
       ]
@@ -3366,20 +3392,22 @@
       "informationDomains": [
         "scheduling-execution"
       ],
-      "responsibleOrganization": null,
-      "officialUrl": null,
+      "responsibleOrganization": "Lean Construction Institute",
+      "officialUrl": "https://leanconstruction.org/wp-content/uploads/2023/10/2023_LCI_LeanConstructionPlannerStandard-Work.pdf",
       "specificationUrl": null,
       "repositoryUrl": null,
       "version": null,
       "publicationDate": null,
       "license": null,
       "standardizationStatus": null,
-      "sourceReferences": [],
-      "verificationStatus": "unverified",
-      "verificationDate": null,
-      "relevance": "Evaluate planning data, production methods or execution constraints.",
+      "sourceReferences": [
+        "https://leanconstruction.org/wp-content/uploads/2023/10/2023_LCI_LeanConstructionPlannerStandard-Work.pdf"
+      ],
+      "verificationStatus": "source-checked",
+      "verificationDate": "2026-12-07",
+      "relevance": "LCI describes make-ready planning and tracking or removing constraints.",
       "potentialIntegrationPoints": [],
-      "knownLimitations": null,
+      "knownLimitations": "A shared constraint vocabulary and evidence model need a digital mapping.",
       "relatedModules": [
         "ORBIT-MOD-EXECUTION"
       ]
@@ -3444,20 +3472,22 @@
       "informationDomains": [
         "united-states-geospatial"
       ],
-      "responsibleOrganization": null,
-      "officialUrl": null,
+      "responsibleOrganization": "National Institute of Standards and Technology",
+      "officialUrl": "https://www.nist.gov/pml/us-surveyfoot",
       "specificationUrl": null,
       "repositoryUrl": null,
       "version": null,
       "publicationDate": null,
       "license": null,
       "standardizationStatus": null,
-      "sourceReferences": [],
-      "verificationStatus": "unverified",
-      "verificationDate": null,
-      "relevance": "Evaluate US reference frame, epoch, vertical datum or unit handling.",
+      "sourceReferences": [
+        "https://www.nist.gov/pml/us-surveyfoot"
+      ],
+      "verificationStatus": "source-checked",
+      "verificationDate": "2026-12-07",
+      "relevance": "NIST documents retirement of the U.S. survey foot and its use in historical records.",
       "potentialIntegrationPoints": [],
-      "knownLimitations": null,
+      "knownLimitations": "Interpret legacy values with the unit declared by the source and retain that unit in provenance.",
       "relatedModules": [
         "ORBIT-MOD-SPATIAL"
       ]
@@ -3704,20 +3734,22 @@
       "informationDomains": [
         "scheduling-execution"
       ],
-      "responsibleOrganization": null,
-      "officialUrl": null,
+      "responsibleOrganization": "Microsoft",
+      "officialUrl": "https://learn.microsoft.com/en-us/office-project/xml-data-interchange/task-elements-and-xml-structure?view=project-client-2016",
       "specificationUrl": null,
       "repositoryUrl": null,
       "version": null,
       "publicationDate": null,
       "license": null,
       "standardizationStatus": null,
-      "sourceReferences": [],
-      "verificationStatus": "unverified",
-      "verificationDate": null,
-      "relevance": "Evaluate planning data, production methods or execution constraints.",
+      "sourceReferences": [
+        "https://learn.microsoft.com/en-us/office-project/xml-data-interchange/task-elements-and-xml-structure?view=project-client-2016"
+      ],
+      "verificationStatus": "source-checked",
+      "verificationDate": "2026-12-07",
+      "relevance": "MSPDI has task UIDs, calendar references and typed predecessor links with lag fields.",
       "potentialIntegrationPoints": [],
-      "knownLimitations": null,
+      "knownLimitations": "Verify calendar meaning and cross-project scope before translating links into elapsed time.",
       "relatedModules": [
         "ORBIT-MOD-EXECUTION"
       ]
@@ -3860,20 +3892,22 @@
       "informationDomains": [
         "manufacturing-twins"
       ],
-      "responsibleOrganization": null,
-      "officialUrl": null,
+      "responsibleOrganization": "MTConnect Institute",
+      "officialUrl": "https://model.mtconnect.org/Version2.3/DeviceInformationModel/",
       "specificationUrl": null,
       "repositoryUrl": null,
-      "version": null,
+      "version": "2.3",
       "publicationDate": null,
       "license": null,
       "standardizationStatus": null,
-      "sourceReferences": [],
-      "verificationStatus": "unverified",
-      "verificationDate": null,
-      "relevance": "Compare manufacturing twin approaches with construction needs.",
+      "sourceReferences": [
+        "https://model.mtconnect.org/Version2.3/DeviceInformationModel/"
+      ],
+      "verificationStatus": "source-checked",
+      "verificationDate": "2026-12-07",
+      "relevance": "The device model describes equipment and the data items its agent reports.",
       "potentialIntegrationPoints": [],
-      "knownLimitations": null,
+      "knownLimitations": "The equipment model needs a binding to a construction activity and its observation evidence.",
       "relatedModules": [
         "ORBIT-MOD-CORE"
       ]
@@ -3912,20 +3946,22 @@
       "informationDomains": [
         "united-states-geospatial"
       ],
-      "responsibleOrganization": null,
-      "officialUrl": null,
+      "responsibleOrganization": "NOAA National Geodetic Survey",
+      "officialUrl": "https://geodesy.noaa.gov/datums/",
       "specificationUrl": null,
       "repositoryUrl": null,
       "version": null,
       "publicationDate": null,
       "license": null,
       "standardizationStatus": null,
-      "sourceReferences": [],
-      "verificationStatus": "unverified",
-      "verificationDate": null,
-      "relevance": "Evaluate US reference frame, epoch, vertical datum or unit handling.",
+      "sourceReferences": [
+        "https://geodesy.noaa.gov/datums/"
+      ],
+      "verificationStatus": "source-checked",
+      "verificationDate": "2026-12-07",
+      "relevance": "NGS documents the datum and distinct NAD 83 realizations.",
       "potentialIntegrationPoints": [],
-      "knownLimitations": null,
+      "knownLimitations": "Identify the realization and applicable coordinate epoch for repeatable transformations.",
       "relatedModules": [
         "ORBIT-MOD-SPATIAL"
       ]
@@ -3990,20 +4026,22 @@
       "informationDomains": [
         "united-states-geospatial"
       ],
-      "responsibleOrganization": null,
-      "officialUrl": null,
+      "responsibleOrganization": "NOAA National Geodetic Survey",
+      "officialUrl": "https://geodesy.noaa.gov/datums/",
       "specificationUrl": null,
       "repositoryUrl": null,
       "version": null,
       "publicationDate": null,
       "license": null,
       "standardizationStatus": null,
-      "sourceReferences": [],
-      "verificationStatus": "unverified",
-      "verificationDate": null,
-      "relevance": "Evaluate US reference frame, epoch, vertical datum or unit handling.",
+      "sourceReferences": [
+        "https://geodesy.noaa.gov/datums/"
+      ],
+      "verificationStatus": "source-checked",
+      "verificationDate": "2026-12-07",
+      "relevance": "NGS identifies NAVD 88 as a vertical datum and documents its role in elevation references.",
       "potentialIntegrationPoints": [],
-      "knownLimitations": null,
+      "knownLimitations": "Keep NAVD 88 orthometric heights distinct from ellipsoid heights and report the transformation used.",
       "relatedModules": [
         "ORBIT-MOD-SPATIAL"
       ]
@@ -4042,20 +4080,22 @@
       "informationDomains": [
         "united-states"
       ],
-      "responsibleOrganization": null,
-      "officialUrl": null,
+      "responsibleOrganization": "National Institute of Building Sciences",
+      "officialUrl": "https://nibs.org/nbims/v4/",
       "specificationUrl": null,
       "repositoryUrl": null,
-      "version": null,
+      "version": "4",
       "publicationDate": null,
       "license": null,
       "standardizationStatus": null,
-      "sourceReferences": [],
-      "verificationStatus": "unverified",
-      "verificationDate": null,
-      "relevance": "Investigate US-specific applicability, guidance or sources.",
+      "sourceReferences": [
+        "https://nibs.org/nbims/v4/"
+      ],
+      "verificationStatus": "source-checked",
+      "verificationDate": "2026-12-07",
+      "relevance": "Version 4 includes project BIM requirements, BIM execution planning, use definitions and COBie V3.",
       "potentialIntegrationPoints": [],
-      "knownLimitations": null,
+      "knownLimitations": "Apply the relevant module for each contract or information delivery; explicit execution exchanges still require mappings.",
       "relatedModules": [
         "ORBIT-MOD-SPATIAL"
       ]
@@ -4653,20 +4693,22 @@
         "bim-geometry",
         "software"
       ],
-      "responsibleOrganization": null,
-      "officialUrl": null,
+      "responsibleOrganization": "Alliance for OpenUSD",
+      "officialUrl": "https://openusd.org/release/intro.html",
       "specificationUrl": null,
       "repositoryUrl": null,
       "version": null,
       "publicationDate": null,
       "license": null,
       "standardizationStatus": null,
-      "sourceReferences": [],
-      "verificationStatus": "unverified",
-      "verificationDate": null,
-      "relevance": "Evaluate external asset and geometry representations.",
+      "sourceReferences": [
+        "https://openusd.org/release/intro.html"
+      ],
+      "verificationStatus": "source-checked",
+      "verificationDate": "2026-12-07",
+      "relevance": "OpenUSD composes and overrides scene descriptions across layers.",
       "potentialIntegrationPoints": [],
-      "knownLimitations": null,
+      "knownLimitations": "Verify which asset identities and BIM semantics survive export and composition.",
       "relatedModules": [
         "ORBIT-MOD-GEOMETRY",
         "ORBIT-MOD-CORE"
@@ -5074,20 +5116,22 @@
       "informationDomains": [
         "semantics"
       ],
-      "responsibleOrganization": null,
-      "officialUrl": null,
+      "responsibleOrganization": "W3C",
+      "officialUrl": "https://www.w3.org/TR/prov-o/",
       "specificationUrl": null,
       "repositoryUrl": null,
       "version": null,
       "publicationDate": null,
       "license": null,
       "standardizationStatus": null,
-      "sourceReferences": [],
-      "verificationStatus": "unverified",
-      "verificationDate": null,
-      "relevance": "Evaluate shared terminology, constraint or provenance representation.",
+      "sourceReferences": [
+        "https://www.w3.org/TR/prov-o/"
+      ],
+      "verificationStatus": "source-checked",
+      "verificationDate": "2026-12-07",
+      "relevance": "Entity, activity and agent relationships can describe evidence derivation and attribution.",
       "potentialIntegrationPoints": [],
-      "knownLimitations": null,
+      "knownLimitations": "The application must define the construction-specific meanings of planned and observed states.",
       "relatedModules": [
         "ORBIT-MOD-CORE"
       ]
@@ -5360,20 +5404,22 @@
       "informationDomains": [
         "semantics"
       ],
-      "responsibleOrganization": null,
-      "officialUrl": null,
+      "responsibleOrganization": "W3C",
+      "officialUrl": "https://www.w3.org/TR/shacl/",
       "specificationUrl": null,
       "repositoryUrl": null,
       "version": null,
       "publicationDate": null,
       "license": null,
       "standardizationStatus": null,
-      "sourceReferences": [],
-      "verificationStatus": "unverified",
-      "verificationDate": null,
-      "relevance": "Evaluate shared terminology, constraint or provenance representation.",
+      "sourceReferences": [
+        "https://www.w3.org/TR/shacl/"
+      ],
+      "verificationStatus": "source-checked",
+      "verificationDate": "2026-12-07",
+      "relevance": "SHACL describes RDF graph constraints and machine-readable validation results.",
       "potentialIntegrationPoints": [],
-      "knownLimitations": null,
+      "knownLimitations": "A project needs explicit mappings for provenance, decisions and the evidence used to review a violation.",
       "relatedModules": [
         "ORBIT-MOD-CORE"
       ]

@@ -13,6 +13,9 @@
 - [Research](research/README.md): Hypothesis, related work and methodology
 - [Validation](VALIDATION.md): Run local checks
 
+- [Release 0.1.0](releases/0.1.0/README.md): Accepted Staging Exchange, conformance bundle and validator
+- [Phase 1 evidence](research/phase-one.md): Verified standards coverage and open research questions
+
 ## Organization navigation
 
 - [Ecosystem manifest](ecosystem.json): Repository owners, dependencies and agent entry points
