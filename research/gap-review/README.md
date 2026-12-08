@@ -1,6 +1,6 @@
 # Construction execution planning interoperability gap
 
-Rapid systematic evidence assessment v2, 2026-12-07.
+Rapid systematic evidence assessment v3, 2026-12-07.
 
 ## Question and decision rule
 
@@ -28,9 +28,10 @@ approach they describe. Searches were run in English. The resulting corpus is
 a purposive rapid sample. It does not reproduce a bibliographic database export
 or a dual-reviewer systematic literature review.
 
-The [evidence matrix](evidence.json) records 13 assessed approaches. Each row
+The [evidence matrix](evidence.json) records 14 evidence rows across 13 approach families. The DTC ontology
+row details the implementation evidence within the BIM2TWIN family. Each row
 has primary sources, five domain ratings and separate exchange and adoption
-assessments. The [existing pilot matrix](../coverage.json) provides finer-grained
+assessments. The [requirements coverage matrix](../coverage.json) provides finer-grained
 requirement-to-standard tracing for the staging-area scenario.
 
 ## Findings
@@ -40,7 +41,11 @@ requirement-to-standard tracing for the staging-area scenario.
   links. ASHVIN delivers construction twin tooling with monitoring and
   demonstrated applications. cSite and DiCon already provide construction
   production or workflow semantics. ORBIT should reuse or map those concepts
-  where they meet requirements. See the BIM2TWIN, ASHVIN, cSite and DiCon rows.
+  where they meet requirements. The [DTC reference architecture and ConSLAM
+  case study](https://doi.org/10.1016/j.autcon.2025.106111) add a substantial
+  implementation comparison with [published graphs and geometry](https://github.com/jschlenger/DBTP).
+  The reviewed material does not establish an identical five-domain
+  preservation test across independently operated tools.
 - **Existing exchange foundations.** IFC 4.3 exposes asset, process, spatial and
   resource constructs. The OGC pilot documents urban multi-component
   interoperability. ODTWS provides a workflow-oriented exchange approach.

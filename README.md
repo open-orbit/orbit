@@ -1,4 +1,4 @@
-![ORBIT — a common language for digital twins in the built environment](docs/figures/orbit-hero.svg)
+<p align="center"><img src="docs/brand/orbit-logo.png" width="420" alt="Open ORBIT logo"></p>
 
 # ORBIT specification
 
@@ -6,6 +6,7 @@
 [Modules](specification/modules/index.json) ·
 [Roadmap](ROADMAP.md) ·
 [Standards Registry](https://github.com/open-orbit/orbit-registry) ·
+[Release 0.1.0](releases/0.1.0/README.md) ·
 [Contribute](CONTRIBUTING.md)
 
 ORBIT is an open, modular, JSON-first interoperability specification for the
@@ -17,7 +18,7 @@ sources of truth for their domain data.
 
 <!-- progress:start -->
 
-![9 of 10 milestones complete](docs/figures/progress.svg)
+![10 of 10 milestones complete](docs/figures/progress.svg)
 
 **Completed**
 
@@ -30,10 +31,7 @@ sources of truth for their domain data.
 - [Ratify Staging Exchange 0.1.0](rfcs/0001-staging-exchange.md)
 - [Round-trip representative Primavera XER and surveyed coordinates](research/external-benchmark.md)
 - [Expand the evidence review and independent comparisons](research/exchange-comparison.md)
-
-**Remaining**
-
-- [Ship a versioned specification and independently tested reference tools](ROADMAP.md)
+- [Release Staging Exchange 0.1.0 and the independently tested validator](releases/0.1.0/README.md)
 
 <!-- progress:end -->
 
@@ -49,7 +47,7 @@ sources of truth for their domain data.
 
 | If you are… | Start here |
 | --- | --- |
-| Implementing an exchange | [Staging Exchange 0.1.0](specification/profiles/staging-exchange/README.md) and [fixtures](examples/staging-exchange/0.1.0/staging-area.json) |
+| Implementing an exchange | [Staging Exchange 0.1.0](specification/profiles/staging-exchange/README.md), [fixtures](examples/staging-exchange/0.1.0/staging-area.json) and the [installable validator](https://github.com/open-orbit/orbit-validator/releases/tag/v0.1.0) |
 | Evaluating interoperability | [Pilot measurements](research/staging-area-results.md), [gap assessment](research/gap-review/README.md) and [registry](https://github.com/open-orbit/orbit-registry) |
 | Working with a coding or research agent | [AGENTS.md](AGENTS.md), [orbit.json](orbit.json), [ecosystem.json](ecosystem.json) and [llms.txt](llms.txt) |
 

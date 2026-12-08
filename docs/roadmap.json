@@ -18,7 +18,7 @@
       "dependencies": [
         "ORBIT-PHASE-0000"
       ],
-      "openQuestion": "Which standards and projects warrant detailed evaluation?"
+      "openQuestion": "Can third-party implementations demonstrate preservation across all five domains, and what evidence establishes adoption?"
     },
     {
       "id": "ORBIT-PHASE-0002",
@@ -57,12 +57,12 @@
       "id": "ORBIT-PHASE-0005",
       "phase": 5,
       "name": "Reference Implementation",
-      "maturity": "planned",
+      "maturity": "in-progress",
       "deliverable": "Validator, interop demonstrators and candidate adapters.",
       "dependencies": [
         "ORBIT-PHASE-0004"
       ],
-      "openQuestion": "Which independent tools and fixtures can exercise round trips?"
+      "openQuestion": "Which additional tools and profiles should be exercised in production round trips?"
     },
     {
       "id": "ORBIT-PHASE-0006",

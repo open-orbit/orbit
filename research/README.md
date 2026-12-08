@@ -25,8 +25,8 @@ Start with the [staging-area pilot](staging-area-pilot.md) and its
 The first [synthetic round-trip results](staging-area-results.md) record measured
 preservation and unresolved cases across the selected tooling.
 
-The [rapid systematic gap assessment](gap-review/README.md) reviews nine
-approaches against the five-domain exchange hypothesis.
+The [rapid systematic gap assessment](gap-review/README.md) and [Phase 1 baseline](phase-one.md) review
+standards and implementations against the five-domain exchange hypothesis.
 
 The [independent exchange comparison](exchange-comparison.md) measures eight
 identical staging facts across IFC-native, native-file and ORBIT exchange.

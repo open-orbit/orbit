@@ -10,6 +10,6 @@
     {"id": "ratification", "status": "done", "title": "Ratify Staging Exchange 0.1.0", "reference": "rfcs/0001-staging-exchange.md"},
     {"id": "real-data", "status": "done", "title": "Round-trip representative Primavera XER and surveyed coordinates", "reference": "research/external-benchmark.md"},
     {"id": "research", "status": "done", "title": "Expand the evidence review and independent comparisons", "reference": "research/exchange-comparison.md"},
-    {"id": "implementation", "status": "planned", "title": "Ship a versioned specification and independently tested reference tools", "reference": "ROADMAP.md"}
+    {"id": "implementation", "status": "done", "title": "Release Staging Exchange 0.1.0 and the independently tested validator", "reference": "releases/0.1.0/README.md"}
   ]
 }

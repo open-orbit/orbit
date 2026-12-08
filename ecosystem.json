@@ -100,13 +100,22 @@
       "url": "https://github.com/open-orbit/orbit-validator",
       "responsibility": "Independent conformance validator",
       "priority": "P1",
-      "status": "planned",
+      "status": "established",
       "dependencies": [
         "orbit:repo:orbit"
       ],
-      "canonicalResources": [],
-      "supportedSpecificationVersions": [],
-      "agentEntryPoints": {}
+      "canonicalResources": [
+        "README.md",
+        "validator.json"
+      ],
+      "supportedSpecificationVersions": [
+        "0.1.0"
+      ],
+      "agentEntryPoints": {
+        "instructions": "AGENTS.md",
+        "readingList": "llms.txt",
+        "manifest": "validator.json"
+      }
     },
     {
       "id": "orbit:repo:orbit-examples",

@@ -62,6 +62,186 @@
       ],
       "rationale": "Oracle documents project transfer via XER and calendar handling in project import. This establishes vendor behavior for reviewed workflows.",
       "verificationNeeded": "Verify the selected version and export settings with a small schedule. Record ID, dependency, lag and calendar losses."
+    },
+    {
+      "requirement": "ORBIT-REQ-0001",
+      "standard": "ORBIT-STD-GEOJSON",
+      "outcome": "mapping-required",
+      "sourceReferences": [
+        "https://www.rfc-editor.org/rfc/rfc7946"
+      ],
+      "rationale": "GeoJSON carries geographic features; a source IFC identity and an ORBIT projected coordinate require a crosswalk.",
+      "verificationNeeded": "Round trip a feature tied to its IFC revision through explicit CRS conversion."
+    },
+    {
+      "requirement": "ORBIT-REQ-0001",
+      "standard": "ORBIT-STD-GEOPACKAGE",
+      "outcome": "partial",
+      "sourceReferences": [
+        "https://www.geopackage.org/"
+      ],
+      "rationale": "Feature tables link to spatial references. The IFC element revision must be preserved by an application mapping.",
+      "verificationNeeded": "Compare equivalent feature identifiers and coordinates in two readers."
+    },
+    {
+      "requirement": "ORBIT-REQ-0002",
+      "standard": "ORBIT-STD-DTC-ONTOLOGY",
+      "outcome": "partial",
+      "sourceReferences": [
+        "https://dtc-ontology.cms.ed.tum.de/ontology/v2/"
+      ],
+      "rationale": "Construction process and element relations provide a vocabulary for linked data.",
+      "verificationNeeded": "Test round-trip retention of independently issued IFC and scheduler IDs."
+    },
+    {
+      "requirement": "ORBIT-REQ-0003",
+      "standard": "ORBIT-STD-MICROSOFT-PROJECT-XML",
+      "outcome": "mapping-required",
+      "sourceReferences": [
+        "https://learn.microsoft.com/en-us/office-project/xml-data-interchange/task-elements-and-xml-structure?view=project-client-2016"
+      ],
+      "rationale": "Task UIDs and link fields are representable, while elapsed versus calendar-based lag needs explicit translation.",
+      "verificationNeeded": "Confirm supported lag formats, calendar exceptions and cross-project identities."
+    },
+    {
+      "requirement": "ORBIT-REQ-0004",
+      "standard": "ORBIT-STD-ADVANCED-WORK-PACKAGING",
+      "outcome": "partial",
+      "sourceReferences": [
+        "https://www.construction-institute.org/awp-overview"
+      ],
+      "rationale": "The work-package methodology informs package scope and release sequencing.",
+      "verificationNeeded": "Compare a package geometry, time window and identity across independent tools."
+    },
+    {
+      "requirement": "ORBIT-REQ-0004",
+      "standard": "ORBIT-STD-BOT",
+      "outcome": "partial",
+      "sourceReferences": [
+        "https://w3c-lbd-cg.github.io/bot/"
+      ],
+      "rationale": "Zones supply candidate workspace locations; a time window and work-package association need additional relations.",
+      "verificationNeeded": "Verify spatial boundaries and package bindings with a named scenario."
+    },
+    {
+      "requirement": "ORBIT-REQ-0005",
+      "standard": "ORBIT-STD-LAST-PLANNER-SYSTEM",
+      "outcome": "partial",
+      "sourceReferences": [
+        "https://leanconstruction.org/wp-content/uploads/2023/10/2023_LCI_LeanConstructionPlannerStandard-Work.pdf"
+      ],
+      "rationale": "Make-ready terminology informs a constraint model and review workflow.",
+      "verificationNeeded": "Map typed constraints, scope and evidence and check round-trip fidelity."
+    },
+    {
+      "requirement": "ORBIT-REQ-0006",
+      "standard": "ORBIT-STD-IFC-RESOURCES",
+      "outcome": "partial",
+      "sourceReferences": [
+        "https://standards.buildingsmart.org/IFC/RELEASE/IFC4_3/HTML/lexical/IfcConstructionResource.htm"
+      ],
+      "rationale": "Construction resource entities cover resource categories and fit IFC process assignments.",
+      "verificationNeeded": "Check labor, equipment and material availability and assignments after exchange."
+    },
+    {
+      "requirement": "ORBIT-REQ-0006",
+      "standard": "ORBIT-STD-ASSET-ADMINISTRATION-SHELL",
+      "outcome": "mapping-required",
+      "sourceReferences": [
+        "https://industrialdigitaltwin.org/en/content-hub/aasspecifications/specification-of-the-asset-administration-shell-part-1-metamodel-idta-number-01001"
+      ],
+      "rationale": "Asset and submodel identity can identify equipment records for resource assignment.",
+      "verificationNeeded": "Bind shell identities to construction task assignments and separately test availability."
+    },
+    {
+      "requirement": "ORBIT-REQ-0007",
+      "standard": "ORBIT-STD-OGC-SENSORTHINGS-API",
+      "outcome": "partial",
+      "sourceReferences": [
+        "https://docs.ogc.org/is/18-088/18-088.html"
+      ],
+      "rationale": "Sensing 1.1 defines observation time, sensor and feature of interest; a progress assertion needs construction semantics.",
+      "verificationNeeded": "Verify that a consumer resolves the target activity and can trace the meaning of the measured result."
+    },
+    {
+      "requirement": "ORBIT-REQ-0007",
+      "standard": "ORBIT-STD-MTCONNECT",
+      "outcome": "partial",
+      "sourceReferences": [
+        "https://model.mtconnect.org/Version2.3/DeviceInformationModel/"
+      ],
+      "rationale": "Machine data items can identify equipment signals relevant to an observation.",
+      "verificationNeeded": "Bind the signal and time to a construction activity and verify its interpretation."
+    },
+    {
+      "requirement": "ORBIT-REQ-0008",
+      "standard": "ORBIT-STD-PROV-O",
+      "outcome": "partial",
+      "sourceReferences": [
+        "https://www.w3.org/TR/prov-o/"
+      ],
+      "rationale": "Derivation and attribution can identify evidence behind an assertion.",
+      "verificationNeeded": "Demonstrate that planned and asserted state records remain distinct after mapping."
+    },
+    {
+      "requirement": "ORBIT-REQ-0008",
+      "standard": "ORBIT-STD-DTC-ONTOLOGY",
+      "outcome": "partial",
+      "sourceReferences": [
+        "https://dtc-ontology.cms.ed.tum.de/ontology/v2/"
+      ],
+      "rationale": "Its intent and status terms explicitly distinguish planned from performed resources and processes.",
+      "verificationNeeded": "Preserve time, source and assertion status in both mapping directions."
+    },
+    {
+      "requirement": "ORBIT-REQ-0009",
+      "standard": "ORBIT-STD-FMI",
+      "outcome": "mapping-required",
+      "sourceReferences": [
+        "https://fmi-standard.org/"
+      ],
+      "rationale": "The FMU interface can exchange a simulation model; scenarios and the origin of results need a companion representation.",
+      "verificationNeeded": "Reproduce two runs with differing assumptions while keeping measured observations distinct."
+    },
+    {
+      "requirement": "ORBIT-REQ-0010",
+      "standard": "ORBIT-STD-SHACL",
+      "outcome": "partial",
+      "sourceReferences": [
+        "https://www.w3.org/TR/shacl/"
+      ],
+      "rationale": "Shapes and validation results can describe machine-checkable RDF constraints.",
+      "verificationNeeded": "Check that the evidence and rule revision remain linked to each violation."
+    },
+    {
+      "requirement": "ORBIT-REQ-0011",
+      "standard": "ORBIT-STD-BPMN",
+      "outcome": "mapping-required",
+      "sourceReferences": [
+        "https://www.omg.org/spec/BPMN/2.0.2/About-BPMN/"
+      ],
+      "rationale": "User tasks can express a human review step; permission to execute an action needs a separate policy and decision record.",
+      "verificationNeeded": "Exercise acceptance, rejection and forbidden execution as separate outcomes."
+    },
+    {
+      "requirement": "ORBIT-REQ-0012",
+      "standard": "ORBIT-STD-JSON-SCHEMA-DRAFT-2020-12",
+      "outcome": "partial",
+      "sourceReferences": [
+        "https://json-schema.org/draft/2020-12"
+      ],
+      "rationale": "The schema dialect can constrain document shape and types. Identifier resolution and preservation require semantic checks.",
+      "verificationNeeded": "Validate version markers and confirm stable links with independent implementations."
+    },
+    {
+      "requirement": "ORBIT-REQ-0012",
+      "standard": "ORBIT-STD-JSON-LD-1-1",
+      "outcome": "partial",
+      "sourceReferences": [
+        "https://www.w3.org/TR/json-ld11/"
+      ],
+      "rationale": "JSON-LD can express entity types, relationships and external identifiers.",
+      "verificationNeeded": "Check that consumers using a fixed context preserve revision and reference boundaries."
     }
   ]
 }

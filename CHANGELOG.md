@@ -11,6 +11,12 @@
 - Preserve the original draft twin record and add an experimental exchange document.
 - Add repository validation, tooling tests and continuous integration.
 
+## ORBIT 0.1.0
+
+- Publish the accepted Staging Exchange profile and conformance bundle.
+- Publish an installable offline validator checked against the fixture suite and both pilot producers.
+- Adopt the official Open ORBIT logo and expand the pinned Phase 1 research snapshot.
+
 ## Staging Exchange 0.1.0
 
 - Accept the first ORBIT profile with versioned structural conformance fixtures.

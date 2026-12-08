@@ -39,14 +39,18 @@
     {
       "id": "ORBIT-BIB-0004",
       "title": "cSite ontology for production control of construction sites",
-      "authors": [],
-      "year": null,
-      "venue": null,
-      "doi": null,
-      "sourceUrl": "https://repository.tudelft.nl/record/uuid%3Aae96d76b-cae1-4ce4-847b-0d046b580b5a",
+      "authors": [
+        "Karim Farghaly",
+        "Ranjith Soman",
+        "Jennifer Whyte"
+      ],
+      "year": 2023,
+      "venue": "Automation in Construction",
+      "doi": "10.1016/j.autcon.2023.105224",
+      "sourceUrl": "https://research.tudelft.nl/en/publications/csite-ontology-for-production-control-of-construction-sites/",
       "verificationStatus": "source-checked",
       "standardId": "ORBIT-STD-CSITE",
-      "researchNote": "Compare its production control vocabulary and competency coverage."
+      "researchNote": "Read the production-control case study and SPARQL competency questions as evidence of integration."
     },
     {
       "id": "ORBIT-BIB-0005",
@@ -83,6 +87,76 @@
       "verificationStatus": "source-checked",
       "standardId": "ORBIT-STD-OGC-URBAN-DIGITAL-TWIN-INTEROPERABILITY-PILOT",
       "researchNote": "Review reported urban interoperability scenarios and services."
+    },
+    {
+      "id": "ORBIT-BIB-0008",
+      "title": "A shared ontology suite for digital construction workflow",
+      "authors": [
+        "Yuan Zheng",
+        "Seppo Törmä",
+        "Olli Seppänen"
+      ],
+      "year": 2021,
+      "venue": "Automation in Construction",
+      "doi": "10.1016/j.autcon.2021.103930",
+      "sourceUrl": "https://research.aalto.fi/en/publications/a-shared-ontology-suite-for-digital-construction-workflow/",
+      "verificationStatus": "source-checked",
+      "standardId": "ORBIT-STD-DICON",
+      "researchNote": "Compare process, entity and context modules and the reported ontology evaluation."
+    },
+    {
+      "id": "ORBIT-BIB-0009",
+      "title": "Construction with digital twin information systems",
+      "authors": [
+        "Rafael Sacks",
+        "Ioannis Brilakis",
+        "Ergo Pikas",
+        "Haiyan Sally Xie",
+        "Mark Girolami"
+      ],
+      "year": 2020,
+      "venue": "Data-Centric Engineering",
+      "doi": "10.1017/dce.2020.16",
+      "sourceUrl": "https://doi.org/10.1017/dce.2020.16",
+      "verificationStatus": "source-checked",
+      "standardId": "ORBIT-STD-DIGITAL-TWIN-CONSTRUCTION",
+      "researchNote": "Compare the closed-loop construction production framework."
+    },
+    {
+      "id": "ORBIT-BIB-0010",
+      "title": "Towards a semantic Construction Digital Twin: Directions for future research",
+      "authors": [
+        "Calin Boje",
+        "Annie Guerriero",
+        "Sylvain Kubicki",
+        "Yacine Rezgui"
+      ],
+      "year": 2020,
+      "venue": "Automation in Construction",
+      "doi": "10.1016/j.autcon.2020.103179",
+      "sourceUrl": "https://orca.cardiff.ac.uk/id/eprint/130694/",
+      "verificationStatus": "source-checked",
+      "standardId": "ORBIT-STD-DIGITAL-TWIN-CONSTRUCTION",
+      "researchNote": "Use as background and citation-chaining input. Later published implementations can update the findings."
+    },
+    {
+      "id": "ORBIT-BIB-0011",
+      "title": "Reference architecture and ontology framework for digital twin construction",
+      "authors": [
+        "J. Schlenger",
+        "K. Pluta",
+        "A. Mathew",
+        "T. Yeung",
+        "R. Sacks",
+        "A. Borrmann"
+      ],
+      "year": 2025,
+      "venue": "Automation in Construction",
+      "doi": "10.1016/j.autcon.2025.106111",
+      "sourceUrl": "https://portal.fis.tum.de/en/publications/reference-architecture-and-ontology-framework-for-digital-twin-co-2/",
+      "verificationStatus": "source-checked",
+      "standardId": "ORBIT-STD-DTC-ONTOLOGY",
+      "researchNote": "Use the published ConSLAM case study and artifacts as the strongest implementation comparator."
     }
   ]
 }

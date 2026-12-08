@@ -61,3 +61,23 @@ their existing rows. Source checks establish the documented scope of the
 reviewed material. They do not establish implementation or market adoption.
 The [executable comparison](../exchange-comparison.md) addresses only the
 measured staging facts and is a separate evidence category.
+
+## Phase 1 follow-up
+
+The follow-up inspected the strongest candidate for a counterexample using three
+search lines. The extracted DTC ontology evidence is recorded separately for
+traceability and belongs to the earlier BIM2TWIN evidence family.
+
+| Search | Retained evidence |
+| --- | --- |
+| `construction digital twin interoperable exchange schema independent conformance IFC schedule provenance resources observations dataset open validation BIM2TWIN ASHVIN cSite` | BIM2TWIN transfer and demonstration reports and the cSite ontology |
+| `"Reference architecture and ontology framework for digital twin construction" Schlenger authors 106111` | DTC paper, published ontology and the linked [case-study repository](https://github.com/jschlenger/DBTP) |
+| `IFC independent cross vendor information exchange testing planning resources observation construction IFC 4.3 IfcOpenShell Bonsai BCF interoperability conformance` | [buildingSMART implementation register](https://technical.buildingsmart.org/view/ifc-4-3-software-implementations/) and [IFC Implementers Forum](https://www.buildingsmart.org/resources/ifc-if/) |
+
+The DTC case study is direct evidence of an implemented platform integrating
+model, schedule and monitoring data. The implementation register and forum are
+evidence of an existing multi-vendor IFC testing ecosystem. Neither source
+establishes that the same published five-domain case was round-tripped through
+independently operated implementations. The next empirical test is to run an
+IFC and a DTC baseline on the same expanded case containing resource
+availability and progress observations, with identical loss criteria.

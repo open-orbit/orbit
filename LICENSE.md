@@ -32,3 +32,7 @@ Apply these rules in order.
 
 The license texts under `LICENSES/` are the published terms. Contributions
 need provenance and permission compatible with the applicable terms.
+
+The [official logo](docs/brand/README.md) is used with the project owner's
+approval. Permission to use the logo as project branding is separate from
+permissions for code, specifications and example data.
