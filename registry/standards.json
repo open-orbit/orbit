@@ -4140,24 +4140,26 @@
     },
     {
       "id": "ORBIT-STD-NIST-DIGITAL-TWIN-CORE",
-      "name": "NIST Digital Twin Core",
+      "name": "Digital Twin Core Conceptual Models and Services",
       "abbreviation": null,
       "category": "research-initiative",
       "informationDomains": [
         "manufacturing-twins"
       ],
-      "responsibleOrganization": null,
-      "officialUrl": null,
+      "responsibleOrganization": "National Institute of Standards and Technology",
+      "officialUrl": "https://www.nist.gov/publications/digital-twin-core-conceptual-models-and-services",
       "specificationUrl": null,
       "repositoryUrl": null,
       "version": null,
       "publicationDate": null,
       "license": null,
       "standardizationStatus": null,
-      "sourceReferences": [],
-      "verificationStatus": "unverified",
-      "verificationDate": null,
-      "relevance": "Compare manufacturing twin approaches with construction needs.",
+      "sourceReferences": [
+        "https://www.nist.gov/publications/digital-twin-core-conceptual-models-and-services"
+      ],
+      "verificationStatus": "source-checked",
+      "verificationDate": "2026-12-07",
+      "relevance": "Compare the documented scope in the execution planning gap assessment.",
       "potentialIntegrationPoints": [],
       "knownLimitations": null,
       "relatedModules": [
@@ -4244,24 +4246,26 @@
     },
     {
       "id": "ORBIT-STD-OGC-API-FEATURES",
-      "name": "OGC API Features",
+      "name": "OGC API Features Part 1 Core corrigendum",
       "abbreviation": null,
       "category": "specification",
       "informationDomains": [
         "geospatial"
       ],
-      "responsibleOrganization": null,
-      "officialUrl": null,
-      "specificationUrl": null,
+      "responsibleOrganization": "Open Geospatial Consortium",
+      "officialUrl": "https://docs.ogc.org/is/17-069r4/17-069r4.html",
+      "specificationUrl": "https://docs.ogc.org/is/17-069r4/17-069r4.html",
       "repositoryUrl": null,
       "version": null,
       "publicationDate": null,
       "license": null,
       "standardizationStatus": null,
-      "sourceReferences": [],
-      "verificationStatus": "unverified",
-      "verificationDate": null,
-      "relevance": "Evaluate georeferencing, feature exchange and spatial representations.",
+      "sourceReferences": [
+        "https://docs.ogc.org/is/17-069r4/17-069r4.html"
+      ],
+      "verificationStatus": "source-checked",
+      "verificationDate": "2026-12-07",
+      "relevance": "Compare the documented scope in the execution planning gap assessment.",
       "potentialIntegrationPoints": [],
       "knownLimitations": null,
       "relatedModules": [
@@ -4322,24 +4326,26 @@
     },
     {
       "id": "ORBIT-STD-OGC-SENSORTHINGS-API",
-      "name": "OGC SensorThings API",
+      "name": "OGC SensorThings API Part 1 Sensing 1.1",
       "abbreviation": null,
       "category": "specification",
       "informationDomains": [
         "reality-capture"
       ],
-      "responsibleOrganization": null,
-      "officialUrl": null,
-      "specificationUrl": null,
+      "responsibleOrganization": "Open Geospatial Consortium",
+      "officialUrl": "https://docs.ogc.org/is/18-088/18-088.html",
+      "specificationUrl": "https://docs.ogc.org/is/18-088/18-088.html",
       "repositoryUrl": null,
       "version": null,
       "publicationDate": null,
       "license": null,
       "standardizationStatus": null,
-      "sourceReferences": [],
-      "verificationStatus": "unverified",
-      "verificationDate": null,
-      "relevance": "Evaluate observation metadata, capture data or evidence links.",
+      "sourceReferences": [
+        "https://docs.ogc.org/is/18-088/18-088.html"
+      ],
+      "verificationStatus": "source-checked",
+      "verificationDate": "2026-12-07",
+      "relevance": "Compare the documented scope in the execution planning gap assessment.",
       "potentialIntegrationPoints": [],
       "knownLimitations": null,
       "relatedModules": [
@@ -4540,18 +4546,20 @@
       "informationDomains": [
         "information-management"
       ],
-      "responsibleOrganization": null,
-      "officialUrl": null,
-      "specificationUrl": null,
+      "responsibleOrganization": "buildingSMART International",
+      "officialUrl": "https://github.com/buildingSMART/OpenCDE-API",
+      "specificationUrl": "https://github.com/buildingSMART/OpenCDE-API",
       "repositoryUrl": null,
       "version": null,
       "publicationDate": null,
       "license": null,
       "standardizationStatus": null,
-      "sourceReferences": [],
-      "verificationStatus": "unverified",
-      "verificationDate": null,
-      "relevance": "Evaluate information requirements, document exchange or classification.",
+      "sourceReferences": [
+        "https://github.com/buildingSMART/OpenCDE-API"
+      ],
+      "verificationStatus": "source-checked",
+      "verificationDate": "2026-12-07",
+      "relevance": "Compare the documented scope in the execution planning gap assessment.",
       "potentialIntegrationPoints": [],
       "knownLimitations": null,
       "relatedModules": [

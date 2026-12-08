@@ -1,0 +1,37 @@
+{
+  "comparisons": {
+    "ifc4x3-native": {
+      "preserved": 8,
+      "testedFields": 8
+    },
+    "native-files-with-crosswalk": {
+      "preserved": 8,
+      "testedFields": 8
+    },
+    "staging-exchange-0.1.0": {
+      "preserved": 8,
+      "testedFields": 8
+    }
+  },
+  "fieldGroups": [
+    "assetGuid",
+    "modelRevision",
+    "modelUri",
+    "position",
+    "precedence",
+    "scheduleRevision",
+    "scheduleUri",
+    "stagingActivityUid"
+  ],
+  "qualifications": {
+    "externalScheduleCalendarSupport": "calendar fields remain in the native schedule",
+    "externalSchedulePreservesClosure": true,
+    "ifcWorkingLag": {
+      "durationType": "WORKTIME",
+      "preservedWorkMinutes": 60
+    },
+    "orbitWorkingLag": "rejected"
+  },
+  "scenario": "synthetic-staging-exchange",
+  "withoutCrosswalk": "unresolved-staging-activity"
+}

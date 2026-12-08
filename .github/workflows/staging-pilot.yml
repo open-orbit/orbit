@@ -7,6 +7,7 @@ on:
       - 'examples/staging-exchange/**'
       - 'examples/external-benchmark/**'
       - 'tools/staging-pilot/**'
+      - 'research/exchange-comparison-results.json'
       - 'tools/validate.py'
       - 'schemas/staging-exchange*.schema.json'
       - 'orbit.json'
@@ -19,6 +20,7 @@ on:
       - 'examples/staging-exchange/**'
       - 'examples/external-benchmark/**'
       - 'tools/staging-pilot/**'
+      - 'research/exchange-comparison-results.json'
       - 'tools/validate.py'
       - 'schemas/staging-exchange*.schema.json'
       - 'orbit.json'
@@ -57,6 +59,10 @@ jobs:
       - name: Validate both Staging Exchange fixture sets independently
         run: node --test tools/staging-pilot/staging-conformance.test.mjs
       - run: python tools/staging-pilot/run.py
+      - name: Compare the same exchange facts across three paths
+        run: |
+          python tools/staging-pilot/compare_exchanges.py > "$RUNNER_TEMP/orbit-comparison.json"
+          diff -u research/exchange-comparison-results.json "$RUNNER_TEMP/orbit-comparison.json"
       - name: Check the published survey control
         run: python tools/staging-pilot/external_benchmark.py --survey-only
       - name: Round-trip both public XER schedules

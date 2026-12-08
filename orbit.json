@@ -50,6 +50,8 @@
     "pilotObservations": "research/staging-area-observations.json",
     "pilotWorkflow": ".github/workflows/staging-pilot.yml",
     "gapReview": "research/gap-review/README.md",
+    "exchangeComparison": "research/exchange-comparison.md",
+    "exchangeComparisonResults": "research/exchange-comparison-results.json",
     "stagingProfile": "specification/profiles/staging-exchange/README.md",
     "licensing": "LICENSE.md",
     "ecosystem": "ecosystem.json",

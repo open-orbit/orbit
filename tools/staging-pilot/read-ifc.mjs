@@ -2,9 +2,10 @@ import { readFileSync, writeFileSync } from "node:fs";
 import {
   IfcAPI, IFCPROJECT, IFCBUILDINGELEMENTPROXY, IFCMAPCONVERSION,
   IFCRELASSIGNSTOPROCESS,
+  IFCRELASSOCIATESDOCUMENT, IFCRELSEQUENCE,
 } from "web-ifc";
 
-const [source, output, elementGuid] = process.argv.slice(2);
+const [source, output, elementGuid, mode] = process.argv.slice(2);
 const api = new IfcAPI();
 await api.Init();
 const model = api.OpenModel(new Uint8Array(readFileSync(source)));
@@ -35,6 +36,23 @@ try {
         .map(field => conversion[field].value),
     } : null,
   };
+  if (mode === "comparison") {
+    result.documents = Object.fromEntries(lines(IFCRELASSOCIATESDOCUMENT).map(link => {
+      const record = link.RelatingDocument;
+      return [record.Identification.value, {
+        revision: record.Revision.value,
+        uri: record.Location.value,
+        associated: link.RelatedObjects.map(item => (item.Identification ?? item.GlobalId).value).sort(),
+      }];
+    }));
+    result.precedence = lines(IFCRELSEQUENCE).map(link => ({
+      predecessor: link.RelatingProcess.Identification.value,
+      successor: link.RelatedProcess.Identification.value,
+      type: link.SequenceType.value,
+      lag: link.TimeLag.LagValue.value,
+      durationType: link.TimeLag.DurationType.value,
+    }));
+  }
   if (output !== "-") {
     writeFileSync(output, api.SaveModel(model));
   }
