@@ -67,3 +67,5 @@ a measured control for eight selected facts across three paths.
 The first ORBIT [exchange profile](../../specification/profiles/staging-exchange/README.md)
 restricts the claim to asset, spatial and scheduling links. Its fixture tests
 do not establish the research gap or adoption.
+
+The [Phase 7 evaluation](../phase-seven/README.md) adds a measured five-domain ORBIT handover under the synthetic fact oracle. Independent comparator runs and adoption evidence remain open.

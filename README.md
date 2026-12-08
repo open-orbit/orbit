@@ -2,6 +2,7 @@
 
 # ORBIT specification
 
+[Documentation website](https://open-orbit.github.io/) ·
 [Specification](specification/README.md) ·
 [Modules](specification/modules/index.json) ·
 [Roadmap](ROADMAP.md) ·
@@ -52,6 +53,7 @@ sources of truth for their domain data.
 | Prototyping a composed twin | [Core draft](specification/core/universal-core.md), [module composition](specification/composition.md) and [technical contracts](specification/exchange/README.md) |
 | Building or validating an implementation | [Reference implementations](docs/reference-implementations.md) and [verification report](conformance/reference-implementation.md) |
 | Connecting an agent | [Agent guide](agent/README.md) and [machine-readable capabilities](agent/capabilities.json) |
+| Reproducing the evidence | [Phase 7 results and manuscript](research/phase-seven/README.md) |
 | Reviewing project requirements | [Phase 2 baseline](requirements/README.md) and [competency questions](requirements/competency-questions.json) |
 | Working with a coding or research agent | [AGENTS.md](AGENTS.md), [orbit.json](orbit.json), [ecosystem.json](ecosystem.json) and [llms.txt](llms.txt) |
 

@@ -79,12 +79,12 @@
       "id": "ORBIT-PHASE-0007",
       "phase": 7,
       "name": "Scientific Validation and Publication",
-      "maturity": "planned",
-      "deliverable": "Reproducible evaluation, review and publication materials.",
+      "maturity": "under-review",
+      "deliverable": "Three construction cases, reproducible interoperability and agent-interface measurements, working manuscript and public documentation.",
       "dependencies": [
         "ORBIT-PHASE-0006"
       ],
-      "openQuestion": "What baselines and validation partners are suitable?"
+      "openQuestion": "Can independent teams reproduce the wider exchange, contribute field evidence and support approval of a stable scope?"
     }
   ]
 }

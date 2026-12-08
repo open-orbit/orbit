@@ -30,3 +30,5 @@ standards and implementations against the five-domain exchange hypothesis.
 
 The [independent exchange comparison](exchange-comparison.md) measures eight
 identical staging facts across IFC-native, native-file and ORBIT exchange.
+
+The [Phase 7 scientific evaluation](phase-seven/README.md) publishes the case index, measured results, standards comparison and working manuscript.

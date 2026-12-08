@@ -168,14 +168,24 @@
       "url": "https://github.com/open-orbit/open-orbit.github.io",
       "responsibility": "Project website",
       "priority": "P1",
-      "status": "planned",
+      "status": "established",
       "dependencies": [
         "orbit:repo:orbit",
         "orbit:repo:orbit-registry"
       ],
-      "canonicalResources": [],
-      "supportedSpecificationVersions": [],
-      "agentEntryPoints": {}
+      "canonicalResources": [
+        "README.md",
+        "site.json"
+      ],
+      "supportedSpecificationVersions": [
+        "0.1.0",
+        "0.2.0-draft.1"
+      ],
+      "agentEntryPoints": {
+        "instructions": "AGENTS.md",
+        "readingList": "llms.txt",
+        "manifest": "site.json"
+      }
     },
     {
       "id": "orbit:repo:orbit-adapters",
