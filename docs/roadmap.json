@@ -57,23 +57,23 @@
       "id": "ORBIT-PHASE-0005",
       "phase": 5,
       "name": "Reference Implementation",
-      "maturity": "in-progress",
-      "deliverable": "Validator, interop demonstrators and candidate adapters.",
+      "maturity": "under-review",
+      "deliverable": "Python and TypeScript SDKs, independent conformance, IFC/P6/GIS adapters, Cesium viewer and example projects.",
       "dependencies": [
         "ORBIT-PHASE-0004"
       ],
-      "openQuestion": "Which additional tools and profiles should be exercised in production round trips?"
+      "openQuestion": "Which reference mappings preserve complete field data when exercised by independent projects?"
     },
     {
       "id": "ORBIT-PHASE-0006",
       "phase": 6,
       "name": "Agentic AI Integration",
-      "maturity": "planned",
-      "deliverable": "Agent discovery, planning scenarios and reviewed decision support.",
+      "maturity": "under-review",
+      "deliverable": "Machine-readable tools and entity discovery, semantic search, constraint analysis, MCP transport and reviewable planning proposals.",
       "dependencies": [
         "ORBIT-PHASE-0005"
       ],
-      "openQuestion": "How should evidence and authorization be handled across systems?"
+      "openQuestion": "How should independent production hosts authenticate reviewers, govern action authorization and retain decisions?"
     },
     {
       "id": "ORBIT-PHASE-0007",

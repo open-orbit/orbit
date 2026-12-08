@@ -1,0 +1,40 @@
+{
+  "adapters": {
+    "crossSourceLinks": 1,
+    "ifcAndGisAgreementWithinMetres": 0.001,
+    "sources": 3,
+    "viewerGeometries": [
+      "Point",
+      "Polygon"
+    ],
+    "workingLagMinutes": 60
+  },
+  "agent": {
+    "expiredReview": "denied",
+    "findings": [
+      "active-constraint",
+      "resource-shortfall",
+      "workspace-overlap"
+    ],
+    "firstSearchMatch": "urn:example:record:crane",
+    "mcpProtocol": "2025-11-25",
+    "mutationPerformed": false,
+    "proposedWindow": {
+      "end": "2026-01-19T13:00:00Z",
+      "start": "2026-01-19T11:00:00Z"
+    },
+    "review": "approved-for-simulation"
+  },
+  "scope": "synthetic-reproduction",
+  "sdkFixtures": {
+    "staging-exchange-0.1.0.schema.json": {
+      "accepted": 1,
+      "rejected": 7
+    },
+    "twin.schema.json": {
+      "accepted": 2,
+      "rejected": 7
+    }
+  },
+  "specificationRevision": "dce4ec5c5df409b11f987a24daaa9f5f34fa69cb"
+}

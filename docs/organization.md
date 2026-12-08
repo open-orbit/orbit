@@ -6,9 +6,9 @@ lives in the canonical spec repository. The [module manifest index](../specifica
 locates each module and links to its centralized schemas and requirements.
 
 The initial P0 setup consists of the organization profile, the ORBIT
-specification and the independent standards registry. Other repositories are
-planned. Their priority describes sequencing and conveys no implementation
-or conformance claim.
+specification and the independent standards registry. See the [reference
+implementation guide](reference-implementations.md) for downstream repositories
+with code and verified artifact versions.
 
 ## Source ownership and versions
 

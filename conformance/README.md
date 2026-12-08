@@ -6,7 +6,8 @@ identify the supported profile and exact version. The Phase 2 planned rows
 link proposed requirements to their [positive and negative acceptance cases](../requirements/registry.json).
 A planned row is a test specification with no passing fixture claim.
 
-Run checks using [VALIDATION.md](../VALIDATION.md). The
+The [Phase 5/6 reference check](reference-implementation.md) compares pinned SDKs, adapters and agent tools.
+Use [VALIDATION.md](../VALIDATION.md) for repository checks. The
 [composed-twin draft suite](composed-twin-0.2.0-draft.1.md) covers the proposed
 Core, modules, package and revision notification. The suites track distinct
 format markers and fixture sets.

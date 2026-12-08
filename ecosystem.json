@@ -73,13 +73,23 @@
       "url": "https://github.com/open-orbit/orbit-python",
       "responsibility": "Python SDK",
       "priority": "P1",
-      "status": "planned",
+      "status": "established",
       "dependencies": [
         "orbit:repo:orbit"
       ],
-      "canonicalResources": [],
-      "supportedSpecificationVersions": [],
-      "agentEntryPoints": {}
+      "canonicalResources": [
+        "README.md",
+        "sdk.json"
+      ],
+      "supportedSpecificationVersions": [
+        "0.1.0",
+        "0.2.0-draft.1"
+      ],
+      "agentEntryPoints": {
+        "instructions": "AGENTS.md",
+        "readingList": "llms.txt",
+        "manifest": "sdk.json"
+      }
     },
     {
       "id": "orbit:repo:orbit-typescript",
@@ -87,13 +97,23 @@
       "url": "https://github.com/open-orbit/orbit-typescript",
       "responsibility": "TypeScript SDK",
       "priority": "P1",
-      "status": "planned",
+      "status": "established",
       "dependencies": [
         "orbit:repo:orbit"
       ],
-      "canonicalResources": [],
-      "supportedSpecificationVersions": [],
-      "agentEntryPoints": {}
+      "canonicalResources": [
+        "README.md",
+        "sdk.json"
+      ],
+      "supportedSpecificationVersions": [
+        "0.1.0",
+        "0.2.0-draft.1"
+      ],
+      "agentEntryPoints": {
+        "instructions": "AGENTS.md",
+        "readingList": "llms.txt",
+        "manifest": "sdk.json"
+      }
     },
     {
       "id": "orbit:repo:orbit-validator",
@@ -124,13 +144,23 @@
       "url": "https://github.com/open-orbit/orbit-examples",
       "responsibility": "Reference datasets and case studies",
       "priority": "P1",
-      "status": "planned",
+      "status": "established",
       "dependencies": [
         "orbit:repo:orbit"
       ],
-      "canonicalResources": [],
-      "supportedSpecificationVersions": [],
-      "agentEntryPoints": {}
+      "canonicalResources": [
+        "README.md",
+        "examples.json"
+      ],
+      "supportedSpecificationVersions": [
+        "0.1.0",
+        "0.2.0-draft.1"
+      ],
+      "agentEntryPoints": {
+        "instructions": "AGENTS.md",
+        "readingList": "llms.txt",
+        "manifest": "examples.json"
+      }
     },
     {
       "id": "orbit:repo:open-orbit.github.io",
@@ -153,13 +183,22 @@
       "url": "https://github.com/open-orbit/orbit-adapters",
       "responsibility": "External integrations",
       "priority": "P2",
-      "status": "planned",
+      "status": "established",
       "dependencies": [
         "orbit:repo:orbit"
       ],
-      "canonicalResources": [],
-      "supportedSpecificationVersions": [],
-      "agentEntryPoints": {}
+      "canonicalResources": [
+        "README.md",
+        "adapters.json"
+      ],
+      "supportedSpecificationVersions": [
+        "0.2.0-draft.1"
+      ],
+      "agentEntryPoints": {
+        "instructions": "AGENTS.md",
+        "readingList": "llms.txt",
+        "manifest": "adapters.json"
+      }
     },
     {
       "id": "orbit:repo:orbit-mcp",
@@ -167,13 +206,24 @@
       "url": "https://github.com/open-orbit/orbit-mcp",
       "responsibility": "Optional Model Context Protocol implementation",
       "priority": "P2",
-      "status": "planned",
+      "status": "established",
       "dependencies": [
-        "orbit:repo:orbit"
+        "orbit:repo:orbit",
+        "orbit:repo:orbit-planner",
+        "orbit:repo:orbit-python"
       ],
-      "canonicalResources": [],
-      "supportedSpecificationVersions": [],
-      "agentEntryPoints": {}
+      "canonicalResources": [
+        "README.md",
+        "mcp.json"
+      ],
+      "supportedSpecificationVersions": [
+        "0.2.0-draft.1"
+      ],
+      "agentEntryPoints": {
+        "instructions": "AGENTS.md",
+        "readingList": "llms.txt",
+        "manifest": "mcp.json"
+      }
     },
     {
       "id": "orbit:repo:orbit-api",
@@ -195,13 +245,23 @@
       "url": "https://github.com/open-orbit/orbit-viewer",
       "responsibility": "Reference visualization application",
       "priority": "P2",
-      "status": "planned",
+      "status": "established",
       "dependencies": [
-        "orbit:repo:orbit"
+        "orbit:repo:orbit",
+        "orbit:repo:orbit-adapters"
       ],
-      "canonicalResources": [],
-      "supportedSpecificationVersions": [],
-      "agentEntryPoints": {}
+      "canonicalResources": [
+        "README.md",
+        "viewer.json"
+      ],
+      "supportedSpecificationVersions": [
+        "0.2.0-draft.1"
+      ],
+      "agentEntryPoints": {
+        "instructions": "AGENTS.md",
+        "readingList": "llms.txt",
+        "manifest": "viewer.json"
+      }
     },
     {
       "id": "orbit:repo:orbit-planner",
@@ -209,13 +269,23 @@
       "url": "https://github.com/open-orbit/orbit-planner",
       "responsibility": "Construction execution planning application",
       "priority": "P3",
-      "status": "planned",
+      "status": "established",
       "dependencies": [
-        "orbit:repo:orbit"
+        "orbit:repo:orbit",
+        "orbit:repo:orbit-python"
       ],
-      "canonicalResources": [],
-      "supportedSpecificationVersions": [],
-      "agentEntryPoints": {}
+      "canonicalResources": [
+        "README.md",
+        "planner.json"
+      ],
+      "supportedSpecificationVersions": [
+        "0.2.0-draft.1"
+      ],
+      "agentEntryPoints": {
+        "instructions": "AGENTS.md",
+        "readingList": "llms.txt",
+        "manifest": "planner.json"
+      }
     }
   ]
 }

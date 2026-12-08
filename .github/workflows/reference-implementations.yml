@@ -1,0 +1,51 @@
+name: Compare ORBIT reference implementations
+on:
+  push:
+    paths:
+      - 'agent/**'
+      - 'conformance/phase-five-six-results.json'
+      - 'tools/fetch_reference_repos.py'
+      - 'tools/run_reference_demo.py'
+      - '.github/workflows/reference-implementations.yml'
+  pull_request:
+    paths:
+      - 'agent/**'
+      - 'conformance/phase-five-six-results.json'
+      - 'tools/fetch_reference_repos.py'
+      - 'tools/run_reference_demo.py'
+      - '.github/workflows/reference-implementations.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  reference-exchange:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: '22'
+      - name: Fetch exact public implementation commits
+        run: python tools/fetch_reference_repos.py "$RUNNER_TEMP/orbit-reference"
+      - name: Install Python reference packages
+        run: |
+          cd "$RUNNER_TEMP/orbit-reference"
+          python -m pip install ./orbit-python ./orbit-adapters ./orbit-planner ./orbit-mcp
+          python orbit-examples/tools/check.py
+      - name: Build the independent TypeScript implementation
+        run: |
+          cd "$RUNNER_TEMP/orbit-reference/orbit-typescript"
+          npm ci --ignore-scripts --no-audit --no-fund
+          npm run build
+      - name: Compare source mapping, fixture outcomes and agent transport
+        run: |
+          python tools/run_reference_demo.py "$RUNNER_TEMP/orbit-reference" > "$RUNNER_TEMP/orbit-reference-report.json"
+          diff -u conformance/phase-five-six-results.json "$RUNNER_TEMP/orbit-reference-report.json"

@@ -76,7 +76,15 @@
     "draftSemanticContext": "semantics/context-0.2.0-draft.1.jsonld",
     "draftMappings": "mappings/composed-twin-0.2.0-draft.1.json",
     "draftConformance": "conformance/composed-twin-0.2.0-draft.1.md",
-    "composedTwinRfc": "rfcs/0002-composed-twin.md"
+    "composedTwinRfc": "rfcs/0002-composed-twin.md",
+    "referenceTools": "docs/reference-implementations.md",
+    "referenceEvidence": "conformance/reference-implementation.md",
+    "agentGuide": "agent/README.md",
+    "agentCapabilities": "agent/capabilities.json",
+    "agentEntityIndex": "agent/entities.json",
+    "agentTools": "agent/tools.json",
+    "agentPermissions": "agent/permissions.json",
+    "implementationLock": "agent/implementation-lock.json"
   },
   "registries": {
     "modules": {

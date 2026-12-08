@@ -11,6 +11,7 @@ def main():
     commands = (
         ["tools/validate.py"],
         ["tools/validate_ecosystem.py"],
+        ["tools/check_agent_contracts.py"],
         ["tools/render_progress.py", "--check"],
         ["-m", "unittest", "discover", "-s", "tests", "-v"],
     )
