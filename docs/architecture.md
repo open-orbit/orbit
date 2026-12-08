@@ -24,3 +24,10 @@ formal modeling before conformance can be defined.
 External representations such as IFC, glTF, point clouds, images, rasters and
 simulation files can be referenced without embedding large binaries in JSON.
 Reference resolution, media types, integrity and access controls remain design topics.
+
+## Architecture figures
+
+![Radial view of the ORBIT module dependencies, with Core at the centre](figures/orbit-module-architecture.svg)
+
+See the [figure index](figures/README.md) for the overall architecture,
+composition, activity semantics and portable package sketches.

@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 940" role="img" aria-labelledby="title desc">
+<title id="title">ORBIT module architecture</title>
+<desc id="desc">Radial diagram of 16 proposed ORBIT modules with Core in the centre and 20 arrows from prerequisites to dependent modules.</desc>
+<defs>
+  <marker id="arrow-core" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+    <path d="M0 0 L9 4.5 L0 9 Z" fill="#65958e"/>
+  </marker>
+  <marker id="arrow-dependency" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+    <path d="M0 0 L9 4.5 L0 9 Z" fill="#57668a"/>
+  </marker>
+  <style>
+    text { font-family: Inter, system-ui, sans-serif; }
+    .spoke { fill:none; stroke:#65958e; stroke-width:2.6; marker-end:url(#arrow-core); }
+    .dependency { fill:none; stroke:#57668a; stroke-width:2.4; marker-end:url(#arrow-dependency); }
+  </style>
+</defs>
+<rect width="1200" height="940" rx="26" fill="#f8fafc"/>
+<text x="45" y="59" font-size="36" font-weight="700" fill="#172b3f">ORBIT module architecture</text>
+<text x="47" y="91" font-size="19" fill="#516176">Proposed design · 16 modules · 20 direct dependencies</text>
+
+<path class="spoke" data-source="CORE" data-target="GEOMETRY" d="M640.00 536.82 L719.82 650.18"><title>CORE supports GEOMETRY</title></path>
+<path class="spoke" data-source="CORE" data-target="SPATIAL" d="M597.59 423.00 L591.10 269.00"><title>CORE supports SPATIAL</title></path>
+<path class="spoke" data-source="CORE" data-target="SCHEDULING" d="M524.42 423.40 L419.19 344.60"><title>CORE supports SCHEDULING</title></path>
+<path class="dependency" data-source="SCHEDULING" data-target="EXECUTION" d="M312.02 306.03 L215.98 288.97"><title>SCHEDULING supports EXECUTION</title></path>
+<path class="dependency" data-source="SPATIAL" data-target="EXECUTION" d="M518 237 C411 198 302 194 211 261"><title>SPATIAL supports EXECUTION</title></path>
+<path class="spoke" data-source="CORE" data-target="STATE" d="M490.58 536.46 L399.34 583.54"><title>CORE supports STATE</title></path>
+<path class="spoke" data-source="CORE" data-target="RESOURCES" d="M713.00 477.58 L760.00 476.57"><title>CORE supports RESOURCES</title></path>
+<path class="spoke" data-source="CORE" data-target="OBSERVATIONS" d="M560 536 C548 579 537 632 526 691"><title>CORE supports OBSERVATIONS</title></path>
+<path class="dependency" data-source="STATE" data-target="OBSERVATIONS" d="M390.10 634.54 L477.90 690.46"><title>STATE supports OBSERVATIONS</title></path>
+<path class="dependency" data-source="EXECUTION" data-target="SIMULATION" d="M143 301 L140 449"><title>EXECUTION supports SIMULATION</title></path>
+<path class="dependency" data-source="STATE" data-target="SIMULATION" d="M310.27 583.46 L179.73 499.54"><title>STATE supports SIMULATION</title></path>
+<path class="dependency" data-source="OBSERVATIONS" data-target="IOT" d="M517.57 742.00 L516.43 812.00"><title>OBSERVATIONS supports IOT</title></path>
+<path class="spoke" data-source="CORE" data-target="DOCUMENTS" d="M660.00 423.31 L771.81 317.69"><title>CORE supports DOCUMENTS</title></path>
+<path class="dependency" data-source="RESOURCES" data-target="LOGISTICS" d="M871 450 C930 388 972 324 1016 240"><title>RESOURCES supports LOGISTICS</title></path>
+<path class="dependency" data-source="SPATIAL" data-target="LOGISTICS" d="M662 232 C795 180 876 180 962 206"><title>SPATIAL supports LOGISTICS</title></path>
+<path class="dependency" data-source="RESOURCES" data-target="COST" d="M905.96 453.80 L994.04 428.20"><title>RESOURCES supports COST</title></path>
+<path class="dependency" data-source="EXECUTION" data-target="SAFETY" d="M142.37 250.00 L140.63 179.00"><title>EXECUTION supports SAFETY</title></path>
+<path class="dependency" data-source="STATE" data-target="OPERATIONS" d="M422 609 C602 601 791 582 893 731"><title>STATE supports OPERATIONS</title></path>
+<path class="dependency" data-source="RESOURCES" data-target="OPERATIONS" d="M842.51 500.94 L926.49 730.06"><title>RESOURCES supports OPERATIONS</title></path>
+<path class="dependency" data-source="RESOURCES" data-target="SUSTAINABILITY" d="M889.63 500.41 L1010.37 554.59"><title>RESOURCES supports SUSTAINABILITY</title></path>
+<g data-module="ORBIT-MOD-CORE"><title>Identity, entities, relationships and provenance</title>
+<rect x="488" y="424" width="224" height="112" rx="20" fill="#173c43"/>
+<text x="600" y="468" text-anchor="middle" font-size="30" font-weight="700" fill="#ffffff">Core · P0</text>
+<text x="600" y="496" text-anchor="middle" font-size="15" fill="#d2ece8">Identity · Entities</text>
+<text x="600" y="517" text-anchor="middle" font-size="15" fill="#d2ece8">Relationships · Provenance</text></g>
+<g data-module="ORBIT-MOD-GEOMETRY"><title>Geometry and model representations</title>
+<rect x="666" y="651" width="144" height="50" rx="11" fill="#e3f6f5" stroke="#126760" stroke-opacity=".28"/>
+<text x="738" y="674" text-anchor="middle" font-size="17" font-weight="650" fill="#172b3f">Geometry</text>
+<text x="738" y="692" text-anchor="middle" font-size="12" font-weight="650" fill="#126760">P0</text></g>
+<g data-module="ORBIT-MOD-SPATIAL"><title>Georeferencing, reference systems and coordinate transformations</title>
+<rect x="518" y="218" width="144" height="50" rx="11" fill="#e3f6f5" stroke="#126760" stroke-opacity=".28"/>
+<text x="590" y="241" text-anchor="middle" font-size="17" font-weight="650" fill="#172b3f">Spatial</text>
+<text x="590" y="259" text-anchor="middle" font-size="12" font-weight="650" fill="#126760">P0</text></g>
+<g data-module="ORBIT-MOD-SCHEDULING"><title>Activities, dependencies, calendars and schedules</title>
+<rect x="313" y="294" width="144" height="50" rx="11" fill="#e3f6f5" stroke="#126760" stroke-opacity=".28"/>
+<text x="385" y="317" text-anchor="middle" font-size="17" font-weight="650" fill="#172b3f">Scheduling</text>
+<text x="385" y="335" text-anchor="middle" font-size="12" font-weight="650" fill="#126760">P0</text></g>
+<g data-module="ORBIT-MOD-EXECUTION"><title>Work packages, workspaces and constraints</title>
+<rect x="71" y="251" width="144" height="50" rx="11" fill="#e3f6f5" stroke="#126760" stroke-opacity=".28"/>
+<text x="143" y="274" text-anchor="middle" font-size="17" font-weight="650" fill="#172b3f">Execution</text>
+<text x="143" y="292" text-anchor="middle" font-size="12" font-weight="650" fill="#126760">P0</text></g>
+<g data-module="ORBIT-MOD-STATE"><title>Planned, observed, inferred and actual-state assertions and events</title>
+<rect x="278" y="584" width="144" height="50" rx="11" fill="#e3f6f5" stroke="#126760" stroke-opacity=".28"/>
+<text x="350" y="607" text-anchor="middle" font-size="17" font-weight="650" fill="#172b3f">State</text>
+<text x="350" y="625" text-anchor="middle" font-size="12" font-weight="650" fill="#126760">P0</text></g>
+<g data-module="ORBIT-MOD-RESOURCES"><title>Labor, equipment and materials</title>
+<rect x="761" y="450" width="144" height="50" rx="11" fill="#e9f0fd" stroke="#29558e" stroke-opacity=".28"/>
+<text x="833" y="473" text-anchor="middle" font-size="17" font-weight="650" fill="#172b3f">Resources</text>
+<text x="833" y="491" text-anchor="middle" font-size="12" font-weight="650" fill="#29558e">P1</text></g>
+<g data-module="ORBIT-MOD-OBSERVATIONS"><title>Sensors, reality capture and monitoring</title>
+<rect x="446" y="691" width="144" height="50" rx="11" fill="#e9f0fd" stroke="#29558e" stroke-opacity=".28"/>
+<text x="518" y="714" text-anchor="middle" font-size="17" font-weight="650" fill="#172b3f">Observations</text>
+<text x="518" y="732" text-anchor="middle" font-size="12" font-weight="650" fill="#29558e">P1</text></g>
+<g data-module="ORBIT-MOD-SIMULATION"><title>Scenarios, predictions and optimization</title>
+<rect x="68" y="449" width="144" height="50" rx="11" fill="#e9f0fd" stroke="#29558e" stroke-opacity=".28"/>
+<text x="140" y="472" text-anchor="middle" font-size="17" font-weight="650" fill="#172b3f">Simulation</text>
+<text x="140" y="490" text-anchor="middle" font-size="12" font-weight="650" fill="#29558e">P1</text></g>
+<g data-module="ORBIT-MOD-IOT"><title>Devices, telemetry and dynamic updates</title>
+<rect x="444" y="813" width="144" height="50" rx="11" fill="#e9f0fd" stroke="#29558e" stroke-opacity=".28"/>
+<text x="516" y="836" text-anchor="middle" font-size="17" font-weight="650" fill="#172b3f">IoT</text>
+<text x="516" y="854" text-anchor="middle" font-size="12" font-weight="650" fill="#29558e">P1</text></g>
+<g data-module="ORBIT-MOD-DOCUMENTS"><title>Documents and information management</title>
+<rect x="727" y="267" width="144" height="50" rx="11" fill="#e9f0fd" stroke="#29558e" stroke-opacity=".28"/>
+<text x="799" y="290" text-anchor="middle" font-size="17" font-weight="650" fill="#172b3f">Documents</text>
+<text x="799" y="308" text-anchor="middle" font-size="12" font-weight="650" fill="#29558e">P1</text></g>
+<g data-module="ORBIT-MOD-LOGISTICS"><title>Deliveries, storage and material flow</title>
+<rect x="962" y="190" width="144" height="50" rx="11" fill="#f6edff" stroke="#75469a" stroke-opacity=".28"/>
+<text x="1034" y="213" text-anchor="middle" font-size="17" font-weight="650" fill="#172b3f">Logistics</text>
+<text x="1034" y="231" text-anchor="middle" font-size="12" font-weight="650" fill="#75469a">P2</text></g>
+<g data-module="ORBIT-MOD-COST"><title>Cost and economic information</title>
+<rect x="995" y="382" width="144" height="50" rx="11" fill="#f6edff" stroke="#75469a" stroke-opacity=".28"/>
+<text x="1067" y="405" text-anchor="middle" font-size="17" font-weight="650" fill="#172b3f">Cost</text>
+<text x="1067" y="423" text-anchor="middle" font-size="12" font-weight="650" fill="#75469a">P2</text></g>
+<g data-module="ORBIT-MOD-SAFETY"><title>Hazards and safety-related information</title>
+<rect x="68" y="128" width="144" height="50" rx="11" fill="#f6edff" stroke="#75469a" stroke-opacity=".28"/>
+<text x="140" y="151" text-anchor="middle" font-size="17" font-weight="650" fill="#172b3f">Safety</text>
+<text x="140" y="169" text-anchor="middle" font-size="12" font-weight="650" fill="#75469a">P2</text></g>
+<g data-module="ORBIT-MOD-OPERATIONS"><title>Facility management and operations</title>
+<rect x="864" y="731" width="144" height="50" rx="11" fill="#f5efdf" stroke="#7c5a25" stroke-opacity=".28"/>
+<text x="936" y="754" text-anchor="middle" font-size="17" font-weight="650" fill="#172b3f">Operations</text>
+<text x="936" y="772" text-anchor="middle" font-size="12" font-weight="650" fill="#7c5a25">P3</text></g>
+<g data-module="ORBIT-MOD-SUSTAINABILITY"><title>Environmental impacts and emissions</title>
+<rect x="995" y="555" width="144" height="50" rx="11" fill="#f5efdf" stroke="#7c5a25" stroke-opacity=".28"/>
+<text x="1067" y="578" text-anchor="middle" font-size="17" font-weight="650" fill="#172b3f">Sustainability</text>
+<text x="1067" y="596" text-anchor="middle" font-size="12" font-weight="650" fill="#7c5a25">P3</text></g>
+<line x1="45" y1="903" x2="85" y2="903" class="dependency"/>
+<text x="100" y="910" font-size="17" fill="#516176">Prerequisite → dependent module</text>
+<text x="1155" y="910" text-anchor="end" font-size="17" fill="#516176">P0–P3 denote implementation priority</text>
+</svg>
