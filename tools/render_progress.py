@@ -35,9 +35,9 @@ def outputs():
 '''
     lines = [f"![{fraction}](docs/figures/progress.svg)", ""]
     for state, label in labels.items():
-        lines += [f"**{label}**", ""]
-        lines += [f"- [{item['title']}]({item['reference']})" for item in items if item["status"] == state]
-        lines.append("")
+        entries = [f"- [{item['title']}]({item['reference']})" for item in items if item["status"] == state]
+        if entries:
+            lines += [f"**{label}**", "", *entries, ""]
     readme = ROOT / "README.md"
     before, remainder = readme.read_text().split(START, 1)
     _, after = remainder.split(END, 1)

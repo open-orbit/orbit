@@ -14,8 +14,8 @@ module references and dependencies are in [profiles.json](profiles.json).
 Profiles may eventually set mandatory and optional modules, supported versions,
 required constraints and conformance evidence. These proposals have no conformance claims.
 
-The [Staging Exchange 0.1 draft](staging-exchange/README.md) specifies the
-first narrow exchange profile and its conformance fixtures.
+The accepted [Staging Exchange 0.1.0 profile](staging-exchange/README.md) specifies
+the first narrow exchange and its versioned conformance fixtures.
 
 - [Construction Execution Planning](construction-execution/README.md)
 - [United States Implementation Profile](united-states/README.md)

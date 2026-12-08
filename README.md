@@ -17,7 +17,7 @@ sources of truth for their domain data.
 
 <!-- progress:start -->
 
-![7 of 10 milestones complete](docs/figures/progress.svg)
+![8 of 10 milestones complete](docs/figures/progress.svg)
 
 **Completed**
 
@@ -26,12 +26,9 @@ sources of truth for their domain data.
 - [Agent discovery and 16 module manifests](specification/modules/index.json)
 - [Independent registry and pinned evidence snapshot](registry/snapshot.json)
 - [Synthetic IFC, schedule and GIS exchange pilot](research/staging-area-results.md)
-- [Staging Exchange 0.1 normative draft and validation fixtures](specification/profiles/staging-exchange/README.md)
+- [Staging Exchange 0.1 normative draft and validation fixtures](specification/profiles/staging-exchange/draft-1.md)
+- [Ratify Staging Exchange 0.1.0](rfcs/0001-staging-exchange.md)
 - [Round-trip representative Primavera XER and surveyed coordinates](research/external-benchmark.md)
-
-**In review**
-
-- [Ratify the first exchange profile](rfcs/0001-staging-exchange.md)
 
 **Remaining**
 
@@ -52,7 +49,7 @@ sources of truth for their domain data.
 
 | If you are… | Start here |
 | --- | --- |
-| Implementing an exchange | [Staging Exchange 0.1 draft](specification/profiles/staging-exchange/README.md) and [fixtures](examples/staging-exchange/staging-area.json) |
+| Implementing an exchange | [Staging Exchange 0.1.0](specification/profiles/staging-exchange/README.md) and [fixtures](examples/staging-exchange/0.1.0/staging-area.json) |
 | Evaluating interoperability | [Pilot measurements](research/staging-area-results.md), [gap assessment](research/gap-review/README.md) and [registry](https://github.com/open-orbit/orbit-registry) |
 | Working with a coding or research agent | [AGENTS.md](AGENTS.md), [orbit.json](orbit.json), [ecosystem.json](ecosystem.json) and [llms.txt](llms.txt) |
 
@@ -67,4 +64,4 @@ python tools/check.py
 
 See [validation](VALIDATION.md) for individual fixture diagnostics and
 [diagram authoring](docs/figures/README.md) to regenerate the graphics.
-The specification is a draft. See [license terms](LICENSE.md).
+Staging Exchange 0.1.0 is accepted. The broader ORBIT specification remains in development. See [license terms](LICENSE.md).

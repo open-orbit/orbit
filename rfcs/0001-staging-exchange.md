@@ -1,6 +1,6 @@
 # ORBIT-RFC-0001. Staging Exchange 0.1
 
-Status: Under review
+Status: Accepted
 
 ## Motivation and evidence
 
@@ -11,7 +11,7 @@ coordinate order testable across independent implementations. See
 
 ## Proposed change
 
-Review the [normative draft](../specification/profiles/staging-exchange/README.md)
+Review the [normative profile](../specification/profiles/staging-exchange/README.md)
 and [ADR](../decisions/ORBIT-ADR-0009.md) for identity, spatial and schedule
 requirements ORBIT-REQ-0001 through ORBIT-REQ-0003, and ORBIT-REQ-0012.
 
@@ -25,10 +25,16 @@ role in the pilot before accepting the profile.
 ## Compatibility and evidence
 
 Existing draft and experimental documents keep their original profile and
-version markers. No conversion is implied. The first draft has a schema,
-semantic validator and positive and negative fixtures. Independent producers
-and consumers, a surveyed control and real export evidence remain open.
+version markers. No conversion is implied. The accepted profile adds the exact `0.1.0` version marker and keeps the
+five draft rules. Both versions have dedicated fixtures. The
+[verification suite](../conformance/staging-exchange-0.1.0.md) records the
+independent producers, validators and surveyed control. The
+[external benchmark](../research/external-benchmark.md) records public XER
+export evidence separately.
 
 ## Review outcome
 
-Pending recorded maintainer approval.
+On 2026-12-07 the project owner authorized adoption of the five existing
+rules upon successful independent validation. Both fixture sets and the
+cross-tool pilot passed. Adoption is limited to the Staging Exchange profile.
+See the [accepted architecture decision](../decisions/ORBIT-ADR-0009.md).

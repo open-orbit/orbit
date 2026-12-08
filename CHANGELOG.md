@@ -10,3 +10,9 @@
 - Add the agent navigation, research and traceability registries, and architecture proposals.
 - Preserve the original draft twin record and add an experimental exchange document.
 - Add repository validation, tooling tests and continuous integration.
+
+## Staging Exchange 0.1.0
+
+- Accept the first ORBIT profile with versioned structural conformance fixtures.
+- Verify exchange production and validation through independent Python and
+  JavaScript paths.
