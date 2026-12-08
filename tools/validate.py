@@ -21,6 +21,7 @@ MANIFEST = "orbit.json"
 MANIFEST_SCHEMA = "schemas/manifest.schema.json"
 SCHEMA_BASE = "https://example.invalid/orbit/schemas/"
 FORMAT_CHECKER = FormatChecker()
+STAGING_SCHEMA = "schemas/staging-exchange.schema.json"
 SKIP = {".git", ".venv", ".venv-pilot", "__pycache__", "node_modules"}
 
 
@@ -47,6 +48,11 @@ def unique_object(pairs):
 
 def reject_constant(value):
     raise ValueError(f"Non-JSON numeric constant: {value}")
+
+
+def read_json_file(file):
+    return json.loads(file.read_text(encoding="utf-8"), object_pairs_hook=unique_object,
+                      parse_constant=reject_constant)
 
 
 class Repository:
@@ -87,11 +93,7 @@ class Repository:
 
     def load_json(self, file, relative):
         try:
-            self.data[relative] = json.loads(
-                file.read_text(encoding="utf-8"),
-                object_pairs_hook=unique_object,
-                parse_constant=reject_constant,
-            )
+            self.data[relative] = read_json_file(file)
         except (OSError, ValueError) as error:
             self.report(relative, "", "json.invalid", str(error))
 
@@ -417,17 +419,37 @@ def staging_errors(path, document):
     return errors
 
 
+def validate_staging_file(path):
+    name = str(path)
+    try:
+        document = read_json_file(path)
+    except (OSError, ValueError) as error:
+        return [Diagnostic(name, "", "json.invalid", str(error))]
+    schema = read_json_file(ROOT / STAGING_SCHEMA)
+    validator = Draft202012Validator(schema, format_checker=FORMAT_CHECKER)
+    diagnostics = [
+        Diagnostic(name, pointer(error.absolute_path), f"schema.{error.validator}", error.message)
+        for error in validator.iter_errors(document)
+    ]
+    return diagnostics or staging_errors(name, document)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--format", choices=("text", "json"), default="text")
-    parser.add_argument("--example", help="Validate an indexed example without applying its expected outcome.")
+    selection = parser.add_mutually_exclusive_group()
+    selection.add_argument("--example", help="Validate an indexed example without applying its expected outcome.")
+    selection.add_argument("--staging-exchange", type=Path, metavar="FILE", help="Validate a Staging Exchange draft document.")
     args = parser.parse_args()
-    diagnostics = Repository(ROOT).run(args.example)
+    diagnostics = (validate_staging_file(args.staging_exchange)
+                   if args.staging_exchange is not None else Repository(ROOT).run(args.example))
     if args.format == "json":
         print(json.dumps({"ok": not diagnostics, "errors": [asdict(error) for error in diagnostics]}, indent=2))
     elif diagnostics:
         for error in diagnostics:
             print(f"{error.file}{error.pointer} [{error.code}] {error.message}")
+    elif args.staging_exchange is not None:
+        print("Staging Exchange document passed.")
     else:
         print("Repository validation passed.")
     return int(bool(diagnostics))

@@ -36,3 +36,10 @@ python tools/validate.py --example examples/experimental-missing-version.json --
 
 The full check also validates ecosystem and module discovery, verifies the
 registry snapshot hashes and detects stale README milestone graphics.
+
+Validate an externally generated Staging Exchange draft document with the
+same schema and semantic rules as the registered fixtures.
+
+```sh
+python tools/validate.py --staging-exchange /path/to/staging-exchange.json --format json
+```

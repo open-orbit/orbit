@@ -16,6 +16,7 @@ import jpype
 import jpype.imports
 import mpxj  # Registers the MPXJ classpath before the JVM starts.
 
+from exchange import MappingLoss, build_exchange, elapsed_lag
 from gis import check_horizontal_crs
 
 HERE = Path(__file__).resolve().parent
@@ -99,6 +100,8 @@ def read_schedule(path, target_uid):
     calendar = by_xml_uid(root, "p:Calendars/p:Calendar", calendar_uid)
     dependencies = []
     for row in task.findall("p:PredecessorLink", XML_NS):
+        if text(row, "CrossProject") not in (None, "0", "false"):
+            raise MappingLoss("Cross-project precedence is outside the staging exchange.")
         predecessor_uid = text(row, "PredecessorUID")
         by_xml_uid(root, "p:Tasks/p:Task", predecessor_uid)
         dependencies.append({
@@ -149,6 +152,55 @@ def resolve_link(activities, task_uid, project_key=None):
     if len(matches) != 1:
         return {"status": "missing" if not matches else "ambiguous", "matches": len(matches)}
     return {"status": "resolved", "matches": 1, "activity": matches[0]}
+
+
+def exchange_round_trip(output, schedule_path, source_schedule, model, model_revision, expected):
+    try:
+        for predecessor in source_schedule["predecessors"]:
+            elapsed_lag(predecessor)
+    except MappingLoss as error:
+        rejected = str(error)
+    else:
+        raise ValueError("Expected the original working-time lag to be rejected.")
+
+    variant = json.loads((FIXTURES / "elapsed-schedule.json").read_text(encoding="utf-8"))
+    tree = ElementTree.parse(schedule_path)
+    task = by_xml_uid(tree.getroot(), "p:Tasks/p:Task", variant["taskUid"])
+    predecessor, = [
+        link for link in task.findall("p:PredecessorLink", XML_NS)
+        if text(link, "PredecessorUID") == variant["predecessorUid"]
+    ]
+    compare("Source lag format", text(predecessor, "LagFormat"), variant["sourceLagFormat"])
+    compare("Source lag amount", int(text(predecessor, "LinkLag")), variant["lagTenthsOfAMinute"])
+    predecessor.find("p:LagFormat", XML_NS).text = variant["elapsedLagFormat"]
+    variant_path = output / "elapsed-input.xml"
+    tree.write(variant_path, encoding="utf-8", xml_declaration=True)
+    rewritten = output / "elapsed-mpxj.xml"
+    write_schedule(variant_path, rewritten)
+    schedule = read_schedule(rewritten, variant["taskUid"])
+    position = projected_point(model)[:2]
+    exchange = build_exchange(model, schedule, position, {
+        "model": {"system": "Synthetic IFC model", "revision": model_revision,
+                  "uri": "urn:orbit:pilot:staging-model:site"},
+        "schedule": {"system": "Synthetic MSPDI schedule", "revision": variant["revision"],
+                     "uri": "urn:orbit:pilot:staging-schedule:elapsed-lag-01"},
+    })
+    exchange_path = output / "staging-exchange.json"
+    exchange_path.write_text(json.dumps(exchange, indent=2, allow_nan=False) + "\n", encoding="utf-8")
+    subprocess.run([sys.executable, str(HERE.parent / "validate.py"), "--staging-exchange", str(exchange_path)],
+                   check=True, capture_output=True, text=True)
+    result = subprocess.check_output(["node", str(HERE / "read-exchange.mjs"), str(exchange_path)], text=True)
+    consumed = json.loads(result)
+    compare("Independent exchange consumer", consumed, {
+        "links": [{"modelRevision": model_revision, "scheduleRevision": variant["revision"],
+                   "elementGuid": model["elementGuid"], "activityUid": variant["taskUid"],
+                   "position": {"crs": expected["crs"], "eastNorthMetres": expected["projectedPoint"][:2]}}],
+        "precedence": [{"predecessorUid": variant["predecessorUid"], "successorUid": variant["taskUid"],
+                        "type": "finish-to-start", "elapsedLagMinutes": variant["lagTenthsOfAMinute"] // 10}],
+    })
+    return {"artifact": exchange_path.name, "profile": exchange["profile"], "version": exchange["version"],
+            "workingTimeLagRejected": rejected, "elapsedSourceSha256": fingerprint(variant_path),
+            "consumer": consumed}
 
 
 def run(output):
@@ -220,6 +272,8 @@ def run(output):
     compare("project-scoped link", scoped, {"status": "resolved", "matches": 1, "activity": activity})
     compare("unscoped link", unscoped, {"status": "ambiguous", "matches": 2})
     compare("missing link", missing, {"status": "missing", "matches": 0})
+    contract = exchange_round_trip(output, schedule_path, schedule_readings["source"],
+                                   exported, model["revision"], expected)
     return {
         "tools": {
             "ifcopenshell": version("ifcopenshell"), "mpxj": version("mpxj"),
@@ -238,6 +292,7 @@ def run(output):
         "missingTransform": "unresolved",
         "schedules": schedule_readings,
         "crosswalk": {"elementGuid": element_guid, "scoped": scoped, "unscoped": unscoped, "missing": missing},
+        "stagingExchange": contract,
     }
 
 

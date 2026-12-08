@@ -1,0 +1,8 @@
+{
+  "revision": "elapsed-lag-01",
+  "taskUid": "20",
+  "predecessorUid": "10",
+  "sourceLagFormat": "5",
+  "elapsedLagFormat": "6",
+  "lagTenthsOfAMinute": 600
+}

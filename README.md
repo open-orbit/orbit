@@ -17,7 +17,7 @@ sources of truth for their domain data.
 
 <!-- progress:start -->
 
-![6 of 10 milestones complete](docs/figures/progress.svg)
+![7 of 10 milestones complete](docs/figures/progress.svg)
 
 **Completed**
 
@@ -27,6 +27,7 @@ sources of truth for their domain data.
 - [Independent registry and pinned evidence snapshot](registry/snapshot.json)
 - [Synthetic IFC, schedule and GIS exchange pilot](research/staging-area-results.md)
 - [Staging Exchange 0.1 normative draft and validation fixtures](specification/profiles/staging-exchange/README.md)
+- [Round-trip representative Primavera XER and surveyed coordinates](research/external-benchmark.md)
 
 **In review**
 
@@ -34,7 +35,6 @@ sources of truth for their domain data.
 
 **Remaining**
 
-- [Round-trip representative Primavera XER and surveyed coordinates](research/staging-area-pilot.md)
 - [Expand the evidence review and independent comparisons](research/gap-review/README.md)
 - [Ship a versioned specification and independently tested reference tools](ROADMAP.md)
 

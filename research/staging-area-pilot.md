@@ -43,3 +43,9 @@ requirements are reproducible results and auditable provenance across the two re
 The [executed trial and results](staging-area-results.md) use synthetic IFC and
 MSPDI fixtures. The 1 mm threshold is a numerical fixture tolerance. Field
 validation requires a separate tolerance agreed with a survey lead.
+
+## External input follow-up
+
+The [external benchmark](external-benchmark.md) completed round-trip checks
+for two published Primavera P6 schedules and reproduced an adjusted NOAA
+survey control point with two projection engines and two IFC readers.
