@@ -64,3 +64,9 @@ and `staging-exchange-node.json` with version `0.1.0`. The Python and Ajv
 validators check both outputs. Both producers reject the original
 working-time input. Run the independent fixture suite with
 `node --test tools/staging-pilot/staging-conformance.test.mjs`.
+
+## Same-scenario format comparison
+
+Run `python tools/staging-pilot/compare_exchanges.py` after setup to check the
+IFC-native, native-files with a crosswalk, and ORBIT paths against a shared
+set of fixture facts. See the [comparison](../../research/exchange-comparison.md).

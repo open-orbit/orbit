@@ -40,3 +40,24 @@ abstract.
 - **Outside scope:** predictive maintenance roadmaps without construction
   execution evidence, general network security work, and generic product
   descriptions without usable technical evidence.
+
+## Targeted second pass
+
+The second pass retained the same inclusion rules and domains. It sought
+specific competing semantics and separately tested what survives exchange
+across implementations.
+
+| Search or source query | Use in the update |
+| --- | --- |
+| `NIST Digital Twin Core conceptual models services reference architecture` | Architectural comparison using the NIST catalog record |
+| `site:docs.ogc.org OGC API Features part 1 core standard feature access geojson scope` | Reusable spatial feature exchange |
+| `site:ogc.org SensorThings API Part 1 sensing 1.1 datastream observations standard` | Reusable observation exchange |
+| `site:github.com buildingSMART documents API OpenCDE versions official buildingSMART documents API` | Document version and discovery API |
+| `IFC 4.3 IfcTaskTime IfcRelSequence IfcLagTime IfcWorkCalendar calendar and work time official buildingSMART 4.3` | IFC-native comparison and working versus elapsed scope |
+| `ISO 23247 part 6 digital twin composition` | Expand the existing ISO family assessment |
+
+Four approaches were added. The additional IFC and ISO documents update
+their existing rows. Source checks establish the documented scope of the
+reviewed material. They do not establish implementation or market adoption.
+The [executable comparison](../exchange-comparison.md) addresses only the
+measured staging facts and is a separate evidence category.

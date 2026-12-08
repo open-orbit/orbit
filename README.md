@@ -17,7 +17,7 @@ sources of truth for their domain data.
 
 <!-- progress:start -->
 
-![8 of 10 milestones complete](docs/figures/progress.svg)
+![9 of 10 milestones complete](docs/figures/progress.svg)
 
 **Completed**
 
@@ -29,10 +29,10 @@ sources of truth for their domain data.
 - [Staging Exchange 0.1 normative draft and validation fixtures](specification/profiles/staging-exchange/draft-1.md)
 - [Ratify Staging Exchange 0.1.0](rfcs/0001-staging-exchange.md)
 - [Round-trip representative Primavera XER and surveyed coordinates](research/external-benchmark.md)
+- [Expand the evidence review and independent comparisons](research/exchange-comparison.md)
 
 **Remaining**
 
-- [Expand the evidence review and independent comparisons](research/gap-review/README.md)
 - [Ship a versioned specification and independently tested reference tools](ROADMAP.md)
 
 <!-- progress:end -->

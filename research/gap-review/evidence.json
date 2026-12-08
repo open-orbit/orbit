@@ -8,7 +8,10 @@
         "https://standards.buildingsmart.org/IFC/RELEASE/IFC4_3/",
         "https://standards.buildingsmart.org/IFC/RELEASE/IFC4_3/HTML/lexical/IfcMapConversion.htm",
         "https://standards.buildingsmart.org/IFC/RELEASE/IFC4_3/HTML/lexical/IfcTask.htm",
-        "https://standards.buildingsmart.org/IFC/RELEASE/IFC4_3/HTML/concepts/Object_Assignment/Control_Assignment/content.html"
+        "https://standards.buildingsmart.org/IFC/RELEASE/IFC4_3/HTML/concepts/Object_Assignment/Control_Assignment/content.html",
+        "https://standards.buildingsmart.org/IFC/RELEASE/IFC4_3/HTML/lexical/IfcRelSequence.htm",
+        "https://standards.buildingsmart.org/IFC/RELEASE/IFC4_3/HTML/lexical/IfcLagTime.htm",
+        "https://standards.buildingsmart.org/IFC/RELEASE/IFC4_3/HTML/lexical/IfcRelAssociatesDocument.htm"
       ],
       "domains": {
         "assets": {
@@ -21,7 +24,7 @@
         },
         "schedule": {
           "rating": "documented",
-          "finding": "Task and work calendar constructs."
+          "finding": "Tasks, calendars and IfcRelSequence are explicit. IfcLagTime distinguishes elapsed and work time."
         },
         "resources": {
           "rating": "documented",
@@ -32,7 +35,7 @@
           "finding": "Performance history is modelled. Observation-source interchange for this scenario requires specific mapping."
         }
       },
-      "exchangeEvidence": "Formal exchange schema and view mechanisms. A portable cross-source execution profile with this review's conformance scope was not demonstrated in the sources.",
+      "exchangeEvidence": "IFC 4.3 has native representation for every selected fact in the narrow staging benchmark. The five-domain cross-source execution profile remains outside the evidence reviewed here.",
       "adoptionEvidence": "Independent adoption across the scoped exchange was not measured."
     },
     {
@@ -223,7 +226,8 @@
       "standard": "ORBIT-STD-ISO-23247",
       "primarySources": [
         "https://www.iso.org/standard/75066.html",
-        "https://www.iso.org/committee/54158/x/catalogue/"
+        "https://www.iso.org/committee/54158/x/catalogue/",
+        "https://www.iso.org/obp/ui?_escaped_fragment_=iso%3Astd%3Aiso%3A23247%3A-6%3Aed-1%3Av1%3Aen"
       ],
       "domains": {
         "assets": {
@@ -247,7 +251,7 @@
           "finding": "Monitoring and information exchange motivate comparison. Detailed clauses were not assessed."
         }
       },
-      "exchangeEvidence": "Manufacturing series with publicly documented exchange scope. Full normative clause mapping was outside this pass.",
+      "exchangeEvidence": "Public scope includes manufacturing information exchange and digital twin composition. Detailed clauses and construction execution conformance were outside this pass.",
       "adoptionEvidence": "Independent adoption across the scoped exchange was not measured."
     },
     {
@@ -280,6 +284,127 @@
       },
       "exchangeEvidence": "Vendor exchange evidence for scheduling, with product settings affecting preservation. Independent full-profile exchange was not established.",
       "adoptionEvidence": "Independent adoption across the scoped exchange was not measured."
+    },
+    {
+      "standard": "ORBIT-STD-OGC-API-FEATURES",
+      "primarySources": [
+        "https://docs.ogc.org/is/17-069r4/17-069r4.html"
+      ],
+      "domains": {
+        "assets": {
+          "rating": "partial",
+          "finding": "Features can represent assets, with application-specific identity and semantics."
+        },
+        "spatial": {
+          "rating": "documented",
+          "finding": "The core specifies discovery and access to spatial feature collections."
+        },
+        "schedule": {
+          "rating": "not-established",
+          "finding": "No construction precedence or calendaring semantics established."
+        },
+        "resources": {
+          "rating": "not-established",
+          "finding": "No construction resource allocation semantics established."
+        },
+        "observations": {
+          "rating": "not-established",
+          "finding": "An observation domain contract was not established in Part 1."
+        }
+      },
+      "exchangeEvidence": "Versioned API and conformance classes are an important reusable spatial layer. Other specifications must supply cross-domain scheduling semantics.",
+      "adoptionEvidence": "Independent adoption across the scoped five-domain exchange was not measured."
+    },
+    {
+      "standard": "ORBIT-STD-OGC-SENSORTHINGS-API",
+      "primarySources": [
+        "https://docs.ogc.org/is/18-088/18-088.html"
+      ],
+      "domains": {
+        "assets": {
+          "rating": "partial",
+          "finding": "Thing and FeatureOfInterest identify physical or virtual entities. BIM semantics are external."
+        },
+        "spatial": {
+          "rating": "documented",
+          "finding": "The sensing model uses feature and location concepts."
+        },
+        "schedule": {
+          "rating": "not-established",
+          "finding": "Observation time is distinct from construction precedence and calendars."
+        },
+        "resources": {
+          "rating": "not-established",
+          "finding": "Construction resource assignment was not established."
+        },
+        "observations": {
+          "rating": "documented",
+          "finding": "Datastreams, observed properties, phenomena and results are explicit."
+        }
+      },
+      "exchangeEvidence": "The published API supplies an observation exchange and conformance classes. It is a candidate mapping for measurement data rather than a full staging workflow.",
+      "adoptionEvidence": "Independent adoption across the scoped five-domain exchange was not measured."
+    },
+    {
+      "standard": "ORBIT-STD-OPENCDE-APIS",
+      "primarySources": [
+        "https://github.com/buildingSMART/OpenCDE-API",
+        "https://github.com/buildingSMART/documents-API"
+      ],
+      "domains": {
+        "assets": {
+          "rating": "partial",
+          "finding": "Documents and BCF references can locate asset models without defining asset semantics."
+        },
+        "spatial": {
+          "rating": "not-established",
+          "finding": "The API portfolio does not establish a CRS transformation contract for staging."
+        },
+        "schedule": {
+          "rating": "not-established",
+          "finding": "Construction precedence and calendar semantics are outside the reviewed resources."
+        },
+        "resources": {
+          "rating": "not-established",
+          "finding": "Construction resource assignment was not established."
+        },
+        "observations": {
+          "rating": "partial",
+          "finding": "Documents and issues may point to evidence. Observation streams are external."
+        }
+      },
+      "exchangeEvidence": "Foundation and Documents API work are relevant to discovery and versioned references. The public specifications do not establish the scoped five-domain execution contract.",
+      "adoptionEvidence": "Independent adoption across the scoped five-domain exchange was not measured."
+    },
+    {
+      "standard": "ORBIT-STD-NIST-DIGITAL-TWIN-CORE",
+      "primarySources": [
+        "https://www.nist.gov/publications/digital-twin-core-conceptual-models-and-services"
+      ],
+      "domains": {
+        "assets": {
+          "rating": "documented",
+          "finding": "Represented entities and information models are architectural concepts."
+        },
+        "spatial": {
+          "rating": "not-established",
+          "finding": "Construction CRS exchange was not evaluated."
+        },
+        "schedule": {
+          "rating": "partial",
+          "finding": "Process models overlap. Construction precedence and calendaring were not established."
+        },
+        "resources": {
+          "rating": "partial",
+          "finding": "Infrastructure and resource concepts inform the architecture."
+        },
+        "observations": {
+          "rating": "partial",
+          "finding": "Information and service architecture supports observation use. Construction observation conformance was not established."
+        }
+      },
+      "exchangeEvidence": "The report provides a reusable conceptual baseline. It does not establish independently tested interoperability for this exact construction profile.",
+      "adoptionEvidence": "Independent adoption across the scoped five-domain exchange was not measured."
     }
   ]
 }

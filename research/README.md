@@ -27,3 +27,6 @@ preservation and unresolved cases across the selected tooling.
 
 The [rapid systematic gap assessment](gap-review/README.md) reviews nine
 approaches against the five-domain exchange hypothesis.
+
+The [independent exchange comparison](exchange-comparison.md) measures eight
+identical staging facts across IFC-native, native-file and ORBIT exchange.

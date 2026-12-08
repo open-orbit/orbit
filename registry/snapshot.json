@@ -1,10 +1,10 @@
 {
   "repository": "https://github.com/open-orbit/orbit-registry",
-  "revision": "31518819f78ae9076d99e359e85332446f5c5d3f",
+  "revision": "48c965a043aa10ae45aea9a55e7fce28b12e187d",
   "files": [
     {
       "path": "registry/standards.json",
-      "sha256": "00b9882f5957743cec1ff02a7f7774f736a679eada890ede84c35e07a3c6bb69"
+      "sha256": "ea8ea3d6815ba8bce0db1a9ebe4a5571141db2189e2a6c450ca0f91c1651a532"
     },
     {
       "path": "research/bibliography.json",
@@ -16,7 +16,7 @@
     },
     {
       "path": "research/gap-review/evidence.json",
-      "sha256": "e3fd7d2acf68d1f747faa40fd8186d6af7b8b39118b070b4ed2a380edd2d8342"
+      "sha256": "80ac4137a02a05ecc8e0ed56f87acf9002378af4c10709e8ef0012bc20f35e1a"
     }
   ]
 }
