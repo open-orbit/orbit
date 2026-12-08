@@ -15,11 +15,11 @@ built environment. The initial use case links model objects, locations and
 schedules for construction execution planning. Existing formats remain
 sources of truth for their domain data.
 
-## Implementation progress
+## Project progress
 
 <!-- progress:start -->
 
-![10 of 10 milestones complete](docs/figures/progress.svg)
+![14 of 16 milestones complete](docs/figures/progress.svg)
 
 **Completed**
 
@@ -33,6 +33,15 @@ sources of truth for their domain data.
 - [Round-trip representative Primavera XER and surveyed coordinates](research/external-benchmark.md)
 - [Expand the evidence review and independent comparisons](research/exchange-comparison.md)
 - [Release Staging Exchange 0.1.0 and the independently tested validator](releases/0.1.0/README.md)
+- [Publish the composed-twin draft and conformance suite](specification/exchange/README.md)
+- [Verify independent SDKs and the MCP prototype](conformance/reference-implementation.md)
+- [Publish the Phase 7 evaluation and working manuscript](releases/0.2.0-draft.1/README.md)
+- [Publish the English documentation site](docs/README.md)
+
+**Remaining**
+
+- [Ratify and release the broader specification](research/phase-seven/release-scope.md)
+- [Run an independent replication or field case with partners](research/phase-seven/partnerships.md)
 
 <!-- progress:end -->
 
