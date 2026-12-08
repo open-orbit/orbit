@@ -1,0 +1,111 @@
+{
+  "survey": {
+    "controlPid": "FX4859",
+    "coordinateEpoch": "2010.00",
+    "geographicCrs": "EPSG:6318",
+    "projectedCrs": "EPSG:6347",
+    "publishedEastNorthMetres": [
+      281607.746,
+      4032448.245
+    ],
+    "residuals": {
+      "ifcopenshell": {
+        "projectedMetres": 0.0005496595857071007
+      },
+      "proj": {
+        "geographicMetres": 0.0005495572628908263,
+        "projectedMetres": 0.0005496595857071007
+      },
+      "proj4js": {
+        "geographicMetres": 0.0005495584083539696,
+        "projectedMetres": 0.0005496596373564745
+      },
+      "web-ifc": {
+        "projectedMetres": 0.0005496595857071007
+      }
+    },
+    "toleranceMetres": 0.01,
+    "versions": {
+      "proj": "9.5.1",
+      "proj4js": "2.23.0",
+      "pyproj": "3.7.2"
+    }
+  },
+  "xer": {
+    "mpxjVersion": "16.10.0",
+    "samples": [
+      {
+        "counts": {
+          "activities": 45,
+          "calendarClosures": 144,
+          "calendars": 5,
+          "nonzeroLags": 0,
+          "precedenceLinks": 84,
+          "projects": 1
+        },
+        "differences": {
+          "activities": {
+            "added": 0,
+            "changed": 0,
+            "missing": 0
+          },
+          "calendars": {
+            "added": 0,
+            "changed": 0,
+            "missing": 0
+          },
+          "precedence": {
+            "added": 0,
+            "changed": 0,
+            "missing": 0
+          },
+          "projects": {
+            "added": 0,
+            "changed": 0,
+            "missing": 0
+          }
+        },
+        "id": "clinic",
+        "outputXerVersion": "20.12",
+        "sourceSha256": "d2d244924f44e41f26422cad5ac918baa559fccb1e9ec52cc7ac02bf08c972ee",
+        "sourceXerVersion": "19.12"
+      },
+      {
+        "counts": {
+          "activities": 45,
+          "calendarClosures": 0,
+          "calendars": 2,
+          "nonzeroLags": 0,
+          "precedenceLinks": 65,
+          "projects": 1
+        },
+        "differences": {
+          "activities": {
+            "added": 0,
+            "changed": 0,
+            "missing": 0
+          },
+          "calendars": {
+            "added": 0,
+            "changed": 0,
+            "missing": 0
+          },
+          "precedence": {
+            "added": 0,
+            "changed": 0,
+            "missing": 0
+          },
+          "projects": {
+            "added": 0,
+            "changed": 0,
+            "missing": 0
+          }
+        },
+        "id": "warehouse",
+        "outputXerVersion": "20.12",
+        "sourceSha256": "a2688655cffad27faeb6d2b553d3272cba881425bb9db112b7d4e8846239978f",
+        "sourceXerVersion": "19.12"
+      }
+    ]
+  }
+}

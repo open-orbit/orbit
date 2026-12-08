@@ -55,6 +55,8 @@
     "ecosystem": "ecosystem.json",
     "moduleManifests": "specification/modules/index.json",
     "implementationProgress": "progress.json",
+    "externalBenchmark": "research/external-benchmark.md",
+    "externalBenchmarkResults": "research/external-benchmark-results.json",
     "organizationArchitecture": "docs/organization.md",
     "registrySnapshot": "registry/snapshot.json"
   },

@@ -41,3 +41,18 @@ rejects that lag. A separately identified synthetic variant declares elapsed
 hours at the source, is rewritten by MPXJ, and is then eligible for export.
 This design exercises both outcomes without substituting clock time for a
 work calendar. See the [results](../../research/staging-area-results.md).
+
+## External XER and survey benchmark
+
+After the same dependency setup, run:
+
+```sh
+python tools/staging-pilot/external_benchmark.py --fetch
+```
+
+This uses `curl` to fetch the two public XER samples into temporary storage and checks their
+SHA-256 before reading them. Use `--xer-dir <directory>` to supply unchanged
+local copies with the names in the [input manifest](../../examples/external-benchmark/sources.json).
+Use `--survey-only` for the offline control check. The pilot workflow runs
+the survey check on changes. Its manual `external_xer` option runs the complete
+benchmark. See [measured results](../../research/external-benchmark.md).

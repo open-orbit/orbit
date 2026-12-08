@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="112" viewBox="0 0 900 112" role="img" aria-labelledby="title">
-<title id="title">6 of 10 milestones complete</title>
+<title id="title">7 of 10 milestones complete</title>
 <rect width="900" height="112" rx="15" fill="#102638"/>
 <g font-family="system-ui, sans-serif">
-<text x="25" y="37" fill="#effbf9" font-size="24" font-weight="650">6 of 10 milestones complete</text>
+<text x="25" y="37" fill="#effbf9" font-size="24" font-weight="650">7 of 10 milestones complete</text>
 <rect x="25" y="55" width="850" height="15" rx="7.5" fill="#375466"/>
-<rect x="25" y="55" width="510" height="15" rx="7.5" fill="#59e7d0"/>
+<rect x="25" y="55" width="595" height="15" rx="7.5" fill="#59e7d0"/>
 <text x="25" y="94" fill="#c7dce4" font-size="15">Tracked delivery milestones · See the roadmap for scope and dependencies</text>
 </g>
 </svg>
