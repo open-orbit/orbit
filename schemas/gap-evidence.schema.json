@@ -1,0 +1,184 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "reviewDate": {
+      "type": "string",
+      "format": "date"
+    },
+    "method": {
+      "const": "rapid-systematic-evidence-assessment"
+    },
+    "entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "standard": {
+            "type": "string",
+            "pattern": "^ORBIT-STD-[A-Z0-9]+(-[A-Z0-9]+)*$"
+          },
+          "primarySources": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "format": "uri",
+              "pattern": "^https://"
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "domains": {
+            "type": "object",
+            "properties": {
+              "assets": {
+                "type": "object",
+                "properties": {
+                  "rating": {
+                    "enum": [
+                      "documented",
+                      "partial",
+                      "not-established"
+                    ]
+                  },
+                  "finding": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  }
+                },
+                "required": [
+                  "rating",
+                  "finding"
+                ],
+                "additionalProperties": false
+              },
+              "spatial": {
+                "type": "object",
+                "properties": {
+                  "rating": {
+                    "enum": [
+                      "documented",
+                      "partial",
+                      "not-established"
+                    ]
+                  },
+                  "finding": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  }
+                },
+                "required": [
+                  "rating",
+                  "finding"
+                ],
+                "additionalProperties": false
+              },
+              "schedule": {
+                "type": "object",
+                "properties": {
+                  "rating": {
+                    "enum": [
+                      "documented",
+                      "partial",
+                      "not-established"
+                    ]
+                  },
+                  "finding": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  }
+                },
+                "required": [
+                  "rating",
+                  "finding"
+                ],
+                "additionalProperties": false
+              },
+              "resources": {
+                "type": "object",
+                "properties": {
+                  "rating": {
+                    "enum": [
+                      "documented",
+                      "partial",
+                      "not-established"
+                    ]
+                  },
+                  "finding": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  }
+                },
+                "required": [
+                  "rating",
+                  "finding"
+                ],
+                "additionalProperties": false
+              },
+              "observations": {
+                "type": "object",
+                "properties": {
+                  "rating": {
+                    "enum": [
+                      "documented",
+                      "partial",
+                      "not-established"
+                    ]
+                  },
+                  "finding": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  }
+                },
+                "required": [
+                  "rating",
+                  "finding"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "required": [
+              "assets",
+              "spatial",
+              "schedule",
+              "resources",
+              "observations"
+            ],
+            "additionalProperties": false
+          },
+          "exchangeEvidence": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "adoptionEvidence": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          }
+        },
+        "required": [
+          "standard",
+          "primarySources",
+          "domains",
+          "exchangeEvidence",
+          "adoptionEvidence"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1,
+      "uniqueItems": false
+    }
+  },
+  "required": [
+    "reviewDate",
+    "method",
+    "entries"
+  ],
+  "additionalProperties": false
+}

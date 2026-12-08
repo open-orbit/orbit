@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ORBIT draft twin record",
+  "type": "object",
+  "properties": {
+    "id": {
+      "description": "Opaque identifier for the twin.",
+      "type": "string",
+      "minLength": 1
+    },
+    "name": {
+      "description": "Display name for the twin.",
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "required": ["id", "name"],
+  "additionalProperties": false
+}

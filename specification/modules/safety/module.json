@@ -1,0 +1,33 @@
+{
+  "id": "ORBIT-MOD-SAFETY",
+  "name": "Safety",
+  "description": "Hazards and safety-related information",
+  "scope": [
+    "Hazards and safety-related information"
+  ],
+  "maturity": "proposed",
+  "priority": "P2",
+  "normative": false,
+  "supportedSpecificationVersions": [],
+  "dependencies": [
+    "ORBIT-MOD-EXECUTION"
+  ],
+  "entryPoints": {
+    "documentation": "specification/modules/safety/README.md",
+    "architecture": "docs/architecture.md"
+  },
+  "schemaReferences": [],
+  "requirementReferences": [],
+  "relatedStandards": [],
+  "examples": [],
+  "validationCommands": [
+    "python tools/check.py"
+  ],
+  "conformanceReferences": [],
+  "knownLimitations": [
+    "This module has proposed scope and dependencies. Individual module conformance remains undefined."
+  ],
+  "openQuestions": [
+    "Which module-level semantics and compatibility constraints should enter the first coordinated release?"
+  ]
+}

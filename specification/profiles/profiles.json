@@ -1,0 +1,67 @@
+{
+  "entries": [
+    {
+      "id": "ORBIT-PROFILE-EXECUTION",
+      "name": "Construction Execution Planning",
+      "maturity": "proposed",
+      "modules": [
+        "ORBIT-MOD-CORE",
+        "ORBIT-MOD-GEOMETRY",
+        "ORBIT-MOD-SPATIAL",
+        "ORBIT-MOD-SCHEDULING",
+        "ORBIT-MOD-EXECUTION",
+        "ORBIT-MOD-STATE",
+        "ORBIT-MOD-RESOURCES"
+      ],
+      "profileDependencies": []
+    },
+    {
+      "id": "ORBIT-PROFILE-US",
+      "name": "United States Implementation Profile",
+      "maturity": "proposed",
+      "modules": [
+        "ORBIT-MOD-DOCUMENTS"
+      ],
+      "profileDependencies": [
+        "ORBIT-PROFILE-EXECUTION"
+      ]
+    },
+    {
+      "id": "ORBIT-PROFILE-INFRASTRUCTURE",
+      "name": "Infrastructure",
+      "maturity": "proposed",
+      "modules": [
+        "ORBIT-MOD-CORE",
+        "ORBIT-MOD-GEOMETRY",
+        "ORBIT-MOD-SPATIAL"
+      ],
+      "profileDependencies": []
+    },
+    {
+      "id": "ORBIT-PROFILE-OPERATIONS",
+      "name": "Building Operations",
+      "maturity": "proposed",
+      "modules": [
+        "ORBIT-MOD-CORE",
+        "ORBIT-MOD-STATE",
+        "ORBIT-MOD-RESOURCES",
+        "ORBIT-MOD-OBSERVATIONS",
+        "ORBIT-MOD-OPERATIONS"
+      ],
+      "profileDependencies": []
+    },
+    {
+      "id": "ORBIT-PROFILE-STAGING",
+      "name": "Staging Exchange 0.1",
+      "maturity": "proposed",
+      "modules": [
+        "ORBIT-MOD-CORE",
+        "ORBIT-MOD-GEOMETRY",
+        "ORBIT-MOD-SPATIAL",
+        "ORBIT-MOD-SCHEDULING",
+        "ORBIT-MOD-EXECUTION"
+      ],
+      "profileDependencies": []
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "entries": [
+    {
+      "id": "ORBIT-TEST-0001",
+      "title": "Integrate IFC and geospatial information",
+      "requirement": "ORBIT-REQ-0001",
+      "status": "planned",
+      "fixtures": []
+    },
+    {
+      "id": "ORBIT-TEST-0002",
+      "title": "Link building elements to construction activities",
+      "requirement": "ORBIT-REQ-0002",
+      "status": "planned",
+      "fixtures": []
+    },
+    {
+      "id": "ORBIT-TEST-0003",
+      "title": "Import construction schedules",
+      "requirement": "ORBIT-REQ-0003",
+      "status": "planned",
+      "fixtures": []
+    },
+    {
+      "id": "ORBIT-TEST-0004",
+      "title": "Represent workspaces and work packages",
+      "requirement": "ORBIT-REQ-0004",
+      "status": "planned",
+      "fixtures": []
+    },
+    {
+      "id": "ORBIT-TEST-0005",
+      "title": "Represent execution constraints",
+      "requirement": "ORBIT-REQ-0005",
+      "status": "planned",
+      "fixtures": []
+    },
+    {
+      "id": "ORBIT-TEST-0006",
+      "title": "Integrate labor, equipment and materials",
+      "requirement": "ORBIT-REQ-0006",
+      "status": "planned",
+      "fixtures": []
+    },
+    {
+      "id": "ORBIT-TEST-0007",
+      "title": "Monitor actual construction progress",
+      "requirement": "ORBIT-REQ-0007",
+      "status": "planned",
+      "fixtures": []
+    },
+    {
+      "id": "ORBIT-TEST-0008",
+      "title": "Compare planned and actual states",
+      "requirement": "ORBIT-REQ-0008",
+      "status": "planned",
+      "fixtures": []
+    },
+    {
+      "id": "ORBIT-TEST-0009",
+      "title": "Simulate alternative execution scenarios",
+      "requirement": "ORBIT-REQ-0009",
+      "status": "planned",
+      "fixtures": []
+    },
+    {
+      "id": "ORBIT-TEST-0010",
+      "title": "Support agent-based constraint analysis",
+      "requirement": "ORBIT-REQ-0010",
+      "status": "planned",
+      "fixtures": []
+    },
+    {
+      "id": "ORBIT-TEST-0011",
+      "title": "Support agent-based execution planning",
+      "requirement": "ORBIT-REQ-0011",
+      "status": "planned",
+      "fixtures": []
+    },
+    {
+      "id": "ORBIT-TEST-0012",
+      "title": "Exchange twins between independent systems",
+      "requirement": "ORBIT-REQ-0012",
+      "status": "experimental",
+      "fixtures": [
+        "examples/experimental-staging-area.json",
+        "examples/experimental-missing-version.json",
+        "examples/experimental-unresolved-entity.json"
+      ]
+    },
+    {
+      "id": "ORBIT-TEST-0013",
+      "title": "Staging Exchange draft structural verification",
+      "requirement": "ORBIT-REQ-0001",
+      "status": "experimental",
+      "fixtures": [
+        "examples/staging-exchange/staging-area.json",
+        "examples/staging-exchange/duplicate-native-id.json",
+        "examples/staging-exchange/missing-activity.json",
+        "examples/staging-exchange/wrong-source-kind.json",
+        "examples/staging-exchange/cyclic-precedence.json",
+        "examples/staging-exchange/repeated-precedence-pair.json",
+        "examples/staging-exchange/cross-source-precedence.json",
+        "examples/staging-exchange/invalid-position.json"
+      ]
+    },
+    {
+      "id": "ORBIT-TEST-0014",
+      "title": "Staging Exchange draft structural verification",
+      "requirement": "ORBIT-REQ-0002",
+      "status": "experimental",
+      "fixtures": [
+        "examples/staging-exchange/staging-area.json",
+        "examples/staging-exchange/duplicate-native-id.json",
+        "examples/staging-exchange/missing-activity.json",
+        "examples/staging-exchange/wrong-source-kind.json",
+        "examples/staging-exchange/cyclic-precedence.json",
+        "examples/staging-exchange/repeated-precedence-pair.json",
+        "examples/staging-exchange/cross-source-precedence.json",
+        "examples/staging-exchange/invalid-position.json"
+      ]
+    },
+    {
+      "id": "ORBIT-TEST-0015",
+      "title": "Staging Exchange draft structural verification",
+      "requirement": "ORBIT-REQ-0003",
+      "status": "experimental",
+      "fixtures": [
+        "examples/staging-exchange/staging-area.json",
+        "examples/staging-exchange/duplicate-native-id.json",
+        "examples/staging-exchange/missing-activity.json",
+        "examples/staging-exchange/wrong-source-kind.json",
+        "examples/staging-exchange/cyclic-precedence.json",
+        "examples/staging-exchange/repeated-precedence-pair.json",
+        "examples/staging-exchange/cross-source-precedence.json",
+        "examples/staging-exchange/invalid-position.json"
+      ]
+    },
+    {
+      "id": "ORBIT-TEST-0016",
+      "title": "Staging Exchange draft structural verification",
+      "requirement": "ORBIT-REQ-0012",
+      "status": "experimental",
+      "fixtures": [
+        "examples/staging-exchange/staging-area.json",
+        "examples/staging-exchange/duplicate-native-id.json",
+        "examples/staging-exchange/missing-activity.json",
+        "examples/staging-exchange/wrong-source-kind.json",
+        "examples/staging-exchange/cyclic-precedence.json",
+        "examples/staging-exchange/repeated-precedence-pair.json",
+        "examples/staging-exchange/cross-source-precedence.json",
+        "examples/staging-exchange/invalid-position.json"
+      ]
+    }
+  ]
+}

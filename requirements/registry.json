@@ -1,0 +1,200 @@
+{
+  "entries": [
+    {
+      "id": "ORBIT-REQ-0001",
+      "title": "Integrate IFC and geospatial information",
+      "statement": "Carry source element identity and explicit spatial reference metadata.",
+      "status": "proposed",
+      "useCases": [
+        "ORBIT-UC-0001"
+      ],
+      "modules": [
+        "ORBIT-MOD-GEOMETRY",
+        "ORBIT-MOD-SPATIAL"
+      ],
+      "standards": [
+        "ORBIT-STD-IFC-4-3",
+        "ORBIT-STD-ISO-19111"
+      ]
+    },
+    {
+      "id": "ORBIT-REQ-0002",
+      "title": "Link building elements to construction activities",
+      "statement": "Link entities and activities with typed, resolvable relationships.",
+      "status": "proposed",
+      "useCases": [
+        "ORBIT-UC-0002"
+      ],
+      "modules": [
+        "ORBIT-MOD-CORE",
+        "ORBIT-MOD-SCHEDULING"
+      ],
+      "standards": [
+        "ORBIT-STD-IFCTASK",
+        "ORBIT-STD-IFC-4-3"
+      ]
+    },
+    {
+      "id": "ORBIT-REQ-0003",
+      "title": "Import construction schedules",
+      "statement": "Retain activity identity, dependencies and calendar assumptions during import.",
+      "status": "proposed",
+      "useCases": [
+        "ORBIT-UC-0003"
+      ],
+      "modules": [
+        "ORBIT-MOD-SCHEDULING"
+      ],
+      "standards": [
+        "ORBIT-STD-PRIMAVERA-XER",
+        "ORBIT-STD-MICROSOFT-PROJECT-XML",
+        "ORBIT-STD-IFCWORKSCHEDULE"
+      ]
+    },
+    {
+      "id": "ORBIT-REQ-0004",
+      "title": "Represent workspaces and work packages",
+      "statement": "Associate work packages with spatial extents and time windows.",
+      "status": "proposed",
+      "useCases": [
+        "ORBIT-UC-0004"
+      ],
+      "modules": [
+        "ORBIT-MOD-SPATIAL",
+        "ORBIT-MOD-EXECUTION"
+      ],
+      "standards": [
+        "ORBIT-STD-ADVANCED-WORK-PACKAGING"
+      ]
+    },
+    {
+      "id": "ORBIT-REQ-0005",
+      "title": "Represent execution constraints",
+      "statement": "Describe a typed constraint, its scope and its evidence.",
+      "status": "proposed",
+      "useCases": [
+        "ORBIT-UC-0005"
+      ],
+      "modules": [
+        "ORBIT-MOD-EXECUTION"
+      ],
+      "standards": [
+        "ORBIT-STD-LAST-PLANNER-SYSTEM"
+      ]
+    },
+    {
+      "id": "ORBIT-REQ-0006",
+      "title": "Integrate labor, equipment and materials",
+      "statement": "Link resource assignments and availability to execution tasks.",
+      "status": "proposed",
+      "useCases": [
+        "ORBIT-UC-0006"
+      ],
+      "modules": [
+        "ORBIT-MOD-RESOURCES",
+        "ORBIT-MOD-EXECUTION"
+      ],
+      "standards": [
+        "ORBIT-STD-IFC-RESOURCES",
+        "ORBIT-STD-GS1-EPCIS"
+      ]
+    },
+    {
+      "id": "ORBIT-REQ-0007",
+      "title": "Monitor actual construction progress",
+      "statement": "Record observation time, source, and target of progress evidence.",
+      "status": "proposed",
+      "useCases": [
+        "ORBIT-UC-0007"
+      ],
+      "modules": [
+        "ORBIT-MOD-OBSERVATIONS",
+        "ORBIT-MOD-STATE"
+      ],
+      "standards": [
+        "ORBIT-STD-OGC-SENSORTHINGS-API"
+      ]
+    },
+    {
+      "id": "ORBIT-REQ-0008",
+      "title": "Compare planned and actual states",
+      "statement": "Differentiate intended states and evidential state assertions at a stated time.",
+      "status": "proposed",
+      "useCases": [
+        "ORBIT-UC-0008"
+      ],
+      "modules": [
+        "ORBIT-MOD-STATE",
+        "ORBIT-MOD-SCHEDULING"
+      ],
+      "standards": [
+        "ORBIT-STD-PROV-O"
+      ]
+    },
+    {
+      "id": "ORBIT-REQ-0009",
+      "title": "Simulate alternative execution scenarios",
+      "statement": "Identify scenario inputs, assumptions and hypothetical results separately.",
+      "status": "proposed",
+      "useCases": [
+        "ORBIT-UC-0009"
+      ],
+      "modules": [
+        "ORBIT-MOD-SIMULATION",
+        "ORBIT-MOD-STATE"
+      ],
+      "standards": [
+        "ORBIT-STD-FMI",
+        "ORBIT-STD-SIMPY"
+      ]
+    },
+    {
+      "id": "ORBIT-REQ-0010",
+      "title": "Support agent-based constraint analysis",
+      "statement": "Represent constraints and provenance in a machine-readable form for review.",
+      "status": "proposed",
+      "useCases": [
+        "ORBIT-UC-0010"
+      ],
+      "modules": [
+        "ORBIT-MOD-EXECUTION",
+        "ORBIT-MOD-CORE"
+      ],
+      "standards": [
+        "ORBIT-STD-SHACL"
+      ]
+    },
+    {
+      "id": "ORBIT-REQ-0011",
+      "title": "Support agent-based execution planning",
+      "statement": "Distinguish agent proposals, human decisions and action authorization.",
+      "status": "proposed",
+      "useCases": [
+        "ORBIT-UC-0011"
+      ],
+      "modules": [
+        "ORBIT-MOD-EXECUTION",
+        "ORBIT-MOD-SCHEDULING"
+      ],
+      "standards": [
+        "ORBIT-STD-BPMN"
+      ]
+    },
+    {
+      "id": "ORBIT-REQ-0012",
+      "title": "Exchange twins between independent systems",
+      "statement": "Carry versioned metadata, typed entities, links and external representation references.",
+      "status": "proposed",
+      "useCases": [
+        "ORBIT-UC-0012"
+      ],
+      "modules": [
+        "ORBIT-MOD-CORE"
+      ],
+      "standards": [
+        "ORBIT-STD-JSON-SCHEMA-DRAFT-2020-12",
+        "ORBIT-STD-JSON-LD-1-1"
+      ]
+    }
+  ]
+}

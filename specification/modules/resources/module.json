@@ -1,0 +1,38 @@
+{
+  "id": "ORBIT-MOD-RESOURCES",
+  "name": "Resources",
+  "description": "Labor, equipment and materials",
+  "scope": [
+    "Labor, equipment and materials"
+  ],
+  "maturity": "proposed",
+  "priority": "P1",
+  "normative": false,
+  "supportedSpecificationVersions": [],
+  "dependencies": [
+    "ORBIT-MOD-CORE"
+  ],
+  "entryPoints": {
+    "documentation": "specification/modules/resources/README.md",
+    "architecture": "docs/architecture.md"
+  },
+  "schemaReferences": [],
+  "requirementReferences": [
+    "ORBIT-REQ-0006"
+  ],
+  "relatedStandards": [
+    "ORBIT-STD-GS1-EPCIS",
+    "ORBIT-STD-IFC-RESOURCES"
+  ],
+  "examples": [],
+  "validationCommands": [
+    "python tools/check.py"
+  ],
+  "conformanceReferences": [],
+  "knownLimitations": [
+    "This module has proposed scope and dependencies. Individual module conformance remains undefined."
+  ],
+  "openQuestions": [
+    "Which module-level semantics and compatibility constraints should enter the first coordinated release?"
+  ]
+}

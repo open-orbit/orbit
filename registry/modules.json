@@ -1,0 +1,167 @@
+{
+  "entries": [
+    {
+      "id": "ORBIT-MOD-CORE",
+      "name": "Core",
+      "scope": "Identity, entities, relationships and provenance",
+      "priority": "P0",
+      "maturity": "proposed",
+      "moduleDependencies": []
+    },
+    {
+      "id": "ORBIT-MOD-GEOMETRY",
+      "name": "Geometry",
+      "scope": "Geometry and model representations",
+      "priority": "P0",
+      "maturity": "proposed",
+      "moduleDependencies": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-MOD-SPATIAL",
+      "name": "Spatial",
+      "scope": "Georeferencing, reference systems and coordinate transformations",
+      "priority": "P0",
+      "maturity": "proposed",
+      "moduleDependencies": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-MOD-SCHEDULING",
+      "name": "Scheduling",
+      "scope": "Activities, dependencies, calendars and schedules",
+      "priority": "P0",
+      "maturity": "proposed",
+      "moduleDependencies": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-MOD-EXECUTION",
+      "name": "Execution",
+      "scope": "Work packages, workspaces and constraints",
+      "priority": "P0",
+      "maturity": "proposed",
+      "moduleDependencies": [
+        "ORBIT-MOD-SCHEDULING",
+        "ORBIT-MOD-SPATIAL"
+      ]
+    },
+    {
+      "id": "ORBIT-MOD-STATE",
+      "name": "State",
+      "scope": "Planned, observed, inferred and actual-state assertions and events",
+      "priority": "P0",
+      "maturity": "proposed",
+      "moduleDependencies": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-MOD-RESOURCES",
+      "name": "Resources",
+      "scope": "Labor, equipment and materials",
+      "priority": "P1",
+      "maturity": "proposed",
+      "moduleDependencies": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-MOD-OBSERVATIONS",
+      "name": "Observations",
+      "scope": "Sensors, reality capture and monitoring",
+      "priority": "P1",
+      "maturity": "proposed",
+      "moduleDependencies": [
+        "ORBIT-MOD-CORE",
+        "ORBIT-MOD-STATE"
+      ]
+    },
+    {
+      "id": "ORBIT-MOD-SIMULATION",
+      "name": "Simulation",
+      "scope": "Scenarios, predictions and optimization",
+      "priority": "P1",
+      "maturity": "proposed",
+      "moduleDependencies": [
+        "ORBIT-MOD-EXECUTION",
+        "ORBIT-MOD-STATE"
+      ]
+    },
+    {
+      "id": "ORBIT-MOD-IOT",
+      "name": "IoT",
+      "scope": "Devices, telemetry and dynamic updates",
+      "priority": "P1",
+      "maturity": "proposed",
+      "moduleDependencies": [
+        "ORBIT-MOD-OBSERVATIONS"
+      ]
+    },
+    {
+      "id": "ORBIT-MOD-DOCUMENTS",
+      "name": "Documents",
+      "scope": "Documents and information management",
+      "priority": "P1",
+      "maturity": "proposed",
+      "moduleDependencies": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-MOD-LOGISTICS",
+      "name": "Logistics",
+      "scope": "Deliveries, storage and material flow",
+      "priority": "P2",
+      "maturity": "proposed",
+      "moduleDependencies": [
+        "ORBIT-MOD-RESOURCES",
+        "ORBIT-MOD-SPATIAL"
+      ]
+    },
+    {
+      "id": "ORBIT-MOD-COST",
+      "name": "Cost",
+      "scope": "Cost and economic information",
+      "priority": "P2",
+      "maturity": "proposed",
+      "moduleDependencies": [
+        "ORBIT-MOD-RESOURCES"
+      ]
+    },
+    {
+      "id": "ORBIT-MOD-SAFETY",
+      "name": "Safety",
+      "scope": "Hazards and safety-related information",
+      "priority": "P2",
+      "maturity": "proposed",
+      "moduleDependencies": [
+        "ORBIT-MOD-EXECUTION"
+      ]
+    },
+    {
+      "id": "ORBIT-MOD-OPERATIONS",
+      "name": "Operations",
+      "scope": "Facility management and operations",
+      "priority": "P3",
+      "maturity": "proposed",
+      "moduleDependencies": [
+        "ORBIT-MOD-STATE",
+        "ORBIT-MOD-RESOURCES"
+      ]
+    },
+    {
+      "id": "ORBIT-MOD-SUSTAINABILITY",
+      "name": "Sustainability",
+      "scope": "Environmental impacts and emissions",
+      "priority": "P3",
+      "maturity": "proposed",
+      "moduleDependencies": [
+        "ORBIT-MOD-RESOURCES"
+      ]
+    }
+  ]
+}

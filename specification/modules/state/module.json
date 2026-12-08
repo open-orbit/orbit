@@ -1,0 +1,42 @@
+{
+  "id": "ORBIT-MOD-STATE",
+  "name": "State",
+  "description": "Planned, observed, inferred and actual-state assertions and events",
+  "scope": [
+    "Planned, observed, inferred and actual-state assertions and events"
+  ],
+  "maturity": "proposed",
+  "priority": "P0",
+  "normative": false,
+  "supportedSpecificationVersions": [],
+  "dependencies": [
+    "ORBIT-MOD-CORE"
+  ],
+  "entryPoints": {
+    "documentation": "specification/modules/state/README.md",
+    "architecture": "docs/architecture.md"
+  },
+  "schemaReferences": [],
+  "requirementReferences": [
+    "ORBIT-REQ-0007",
+    "ORBIT-REQ-0008",
+    "ORBIT-REQ-0009"
+  ],
+  "relatedStandards": [
+    "ORBIT-STD-FMI",
+    "ORBIT-STD-OGC-SENSORTHINGS-API",
+    "ORBIT-STD-PROV-O",
+    "ORBIT-STD-SIMPY"
+  ],
+  "examples": [],
+  "validationCommands": [
+    "python tools/check.py"
+  ],
+  "conformanceReferences": [],
+  "knownLimitations": [
+    "This module has proposed scope and dependencies. Individual module conformance remains undefined."
+  ],
+  "openQuestions": [
+    "Which module-level semantics and compatibility constraints should enter the first coordinated release?"
+  ]
+}

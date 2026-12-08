@@ -1,0 +1,76 @@
+{
+  "entries": [
+    {
+      "id": "ORBIT-UC-0001",
+      "title": "Integrate IFC and geospatial information",
+      "scenario": "A planner locates model elements in a site reference frame.",
+      "status": "proposed"
+    },
+    {
+      "id": "ORBIT-UC-0002",
+      "title": "Link building elements to construction activities",
+      "scenario": "A scheduler finds the activity responsible for installing an element.",
+      "status": "proposed"
+    },
+    {
+      "id": "ORBIT-UC-0003",
+      "title": "Import construction schedules",
+      "scenario": "A scheduler imports a baseline with calendars and precedence links.",
+      "status": "proposed"
+    },
+    {
+      "id": "ORBIT-UC-0004",
+      "title": "Represent workspaces and work packages",
+      "scenario": "A superintendent identifies where and when a package can be executed.",
+      "status": "proposed"
+    },
+    {
+      "id": "ORBIT-UC-0005",
+      "title": "Represent execution constraints",
+      "scenario": "A planner records a workspace access restriction.",
+      "status": "proposed"
+    },
+    {
+      "id": "ORBIT-UC-0006",
+      "title": "Integrate labor, equipment and materials",
+      "scenario": "A production planner compares resource needs and availability.",
+      "status": "proposed"
+    },
+    {
+      "id": "ORBIT-UC-0007",
+      "title": "Monitor actual construction progress",
+      "scenario": "A site engineer attaches progress observations to planned work.",
+      "status": "proposed"
+    },
+    {
+      "id": "ORBIT-UC-0008",
+      "title": "Compare planned and actual states",
+      "scenario": "A project engineer compares a baseline and observed progress at a cutoff.",
+      "status": "proposed"
+    },
+    {
+      "id": "ORBIT-UC-0009",
+      "title": "Simulate alternative execution scenarios",
+      "scenario": "A planner compares two sequences under the same resource constraints.",
+      "status": "proposed"
+    },
+    {
+      "id": "ORBIT-UC-0010",
+      "title": "Support agent-based constraint analysis",
+      "scenario": "An agent identifies an overlap and returns evidence for review.",
+      "status": "proposed"
+    },
+    {
+      "id": "ORBIT-UC-0011",
+      "title": "Support agent-based execution planning",
+      "scenario": "An agent proposes a sequence that a planner reviews.",
+      "status": "proposed"
+    },
+    {
+      "id": "ORBIT-UC-0012",
+      "title": "Exchange twins between independent systems",
+      "scenario": "Two teams exchange a linked record using independently implemented readers.",
+      "status": "proposed"
+    }
+  ]
+}

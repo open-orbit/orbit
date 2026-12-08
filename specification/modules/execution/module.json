@@ -1,0 +1,55 @@
+{
+  "id": "ORBIT-MOD-EXECUTION",
+  "name": "Execution",
+  "description": "Work packages, workspaces and constraints",
+  "scope": [
+    "Work packages, workspaces and constraints"
+  ],
+  "maturity": "proposed",
+  "priority": "P0",
+  "normative": false,
+  "supportedSpecificationVersions": [],
+  "dependencies": [
+    "ORBIT-MOD-SCHEDULING",
+    "ORBIT-MOD-SPATIAL"
+  ],
+  "entryPoints": {
+    "documentation": "specification/modules/execution/README.md",
+    "architecture": "docs/architecture.md",
+    "relatedProfile": "specification/profiles/staging-exchange/README.md",
+    "specification": "specification/modules/execution/specification.md"
+  },
+  "schemaReferences": [
+    "schemas/staging-exchange.schema.json"
+  ],
+  "requirementReferences": [
+    "ORBIT-REQ-0004",
+    "ORBIT-REQ-0005",
+    "ORBIT-REQ-0006",
+    "ORBIT-REQ-0010",
+    "ORBIT-REQ-0011"
+  ],
+  "relatedStandards": [
+    "ORBIT-STD-ADVANCED-WORK-PACKAGING",
+    "ORBIT-STD-BPMN",
+    "ORBIT-STD-GS1-EPCIS",
+    "ORBIT-STD-IFC-RESOURCES",
+    "ORBIT-STD-LAST-PLANNER-SYSTEM",
+    "ORBIT-STD-SHACL"
+  ],
+  "examples": [
+    "examples/staging-exchange/staging-area.json"
+  ],
+  "validationCommands": [
+    "python tools/check.py"
+  ],
+  "conformanceReferences": [
+    "conformance/README.md"
+  ],
+  "knownLimitations": [
+    "This module has proposed scope and dependencies. Individual module conformance remains undefined."
+  ],
+  "openQuestions": [
+    "Which module-level semantics and compatibility constraints should enter the first coordinated release?"
+  ]
+}

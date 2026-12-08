@@ -1,0 +1,33 @@
+{
+  "id": "ORBIT-MOD-COST",
+  "name": "Cost",
+  "description": "Cost and economic information",
+  "scope": [
+    "Cost and economic information"
+  ],
+  "maturity": "proposed",
+  "priority": "P2",
+  "normative": false,
+  "supportedSpecificationVersions": [],
+  "dependencies": [
+    "ORBIT-MOD-RESOURCES"
+  ],
+  "entryPoints": {
+    "documentation": "specification/modules/cost/README.md",
+    "architecture": "docs/architecture.md"
+  },
+  "schemaReferences": [],
+  "requirementReferences": [],
+  "relatedStandards": [],
+  "examples": [],
+  "validationCommands": [
+    "python tools/check.py"
+  ],
+  "conformanceReferences": [],
+  "knownLimitations": [
+    "This module has proposed scope and dependencies. Individual module conformance remains undefined."
+  ],
+  "openQuestions": [
+    "Which module-level semantics and compatibility constraints should enter the first coordinated release?"
+  ]
+}

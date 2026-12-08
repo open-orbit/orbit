@@ -1,0 +1,4 @@
+ifcopenshell==0.9.0.post1
+mpxj==16.10.0
+JPype1==1.6.0
+pyproj==3.7.2

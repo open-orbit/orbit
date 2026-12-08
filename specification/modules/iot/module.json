@@ -1,0 +1,33 @@
+{
+  "id": "ORBIT-MOD-IOT",
+  "name": "IoT",
+  "description": "Devices, telemetry and dynamic updates",
+  "scope": [
+    "Devices, telemetry and dynamic updates"
+  ],
+  "maturity": "proposed",
+  "priority": "P1",
+  "normative": false,
+  "supportedSpecificationVersions": [],
+  "dependencies": [
+    "ORBIT-MOD-OBSERVATIONS"
+  ],
+  "entryPoints": {
+    "documentation": "specification/modules/iot/README.md",
+    "architecture": "docs/architecture.md"
+  },
+  "schemaReferences": [],
+  "requirementReferences": [],
+  "relatedStandards": [],
+  "examples": [],
+  "validationCommands": [
+    "python tools/check.py"
+  ],
+  "conformanceReferences": [],
+  "knownLimitations": [
+    "This module has proposed scope and dependencies. Individual module conformance remains undefined."
+  ],
+  "openQuestions": [
+    "Which module-level semantics and compatibility constraints should enter the first coordinated release?"
+  ]
+}

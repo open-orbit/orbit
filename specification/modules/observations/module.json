@@ -1,0 +1,38 @@
+{
+  "id": "ORBIT-MOD-OBSERVATIONS",
+  "name": "Observations",
+  "description": "Sensors, reality capture and monitoring",
+  "scope": [
+    "Sensors, reality capture and monitoring"
+  ],
+  "maturity": "proposed",
+  "priority": "P1",
+  "normative": false,
+  "supportedSpecificationVersions": [],
+  "dependencies": [
+    "ORBIT-MOD-CORE",
+    "ORBIT-MOD-STATE"
+  ],
+  "entryPoints": {
+    "documentation": "specification/modules/observations/README.md",
+    "architecture": "docs/architecture.md"
+  },
+  "schemaReferences": [],
+  "requirementReferences": [
+    "ORBIT-REQ-0007"
+  ],
+  "relatedStandards": [
+    "ORBIT-STD-OGC-SENSORTHINGS-API"
+  ],
+  "examples": [],
+  "validationCommands": [
+    "python tools/check.py"
+  ],
+  "conformanceReferences": [],
+  "knownLimitations": [
+    "This module has proposed scope and dependencies. Individual module conformance remains undefined."
+  ],
+  "openQuestions": [
+    "Which module-level semantics and compatibility constraints should enter the first coordinated release?"
+  ]
+}

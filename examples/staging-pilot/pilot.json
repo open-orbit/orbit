@@ -1,0 +1,33 @@
+{
+  "model": {
+    "file": "site.ifc",
+    "source": "synthetic-site-model",
+    "revision": "baseline-01",
+    "projectGuid": "0000000000000000000001"
+  },
+  "schedule": {
+    "file": "schedule.xml",
+    "source": "synthetic-installation-schedule",
+    "revision": "baseline-01",
+    "projectKey": "staging-pilot"
+  },
+  "link": {
+    "elementGuid": "0000000000000000000002",
+    "ifcTaskIdentification": "DEL-20",
+    "scheduleTaskUid": "20"
+  },
+  "expected": {
+    "schema": "IFC4X3_ADD2",
+    "crs": "EPSG:32618",
+    "localUnit": "METRE",
+    "mapUnit": "METRE",
+    "axes": ["easting", "northing", "height"],
+    "mapConversion": [500000, 4500000, 100, 0, 1, 1],
+    "localPoint": [3, 4, 2],
+    "projectedPoint": [499996, 4500003, 102],
+    "toleranceMetres": 0.001,
+    "calendarUid": "1",
+    "exception": {"startDate": "2026-12-08", "endDate": "2026-12-08", "working": false},
+    "predecessor": {"uid": "10", "type": "1", "lagTenthsOfAMinute": 600, "lagFormat": "5"}
+  }
+}

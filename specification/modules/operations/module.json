@@ -1,0 +1,34 @@
+{
+  "id": "ORBIT-MOD-OPERATIONS",
+  "name": "Operations",
+  "description": "Facility management and operations",
+  "scope": [
+    "Facility management and operations"
+  ],
+  "maturity": "proposed",
+  "priority": "P3",
+  "normative": false,
+  "supportedSpecificationVersions": [],
+  "dependencies": [
+    "ORBIT-MOD-STATE",
+    "ORBIT-MOD-RESOURCES"
+  ],
+  "entryPoints": {
+    "documentation": "specification/modules/operations/README.md",
+    "architecture": "docs/architecture.md"
+  },
+  "schemaReferences": [],
+  "requirementReferences": [],
+  "relatedStandards": [],
+  "examples": [],
+  "validationCommands": [
+    "python tools/check.py"
+  ],
+  "conformanceReferences": [],
+  "knownLimitations": [
+    "This module has proposed scope and dependencies. Individual module conformance remains undefined."
+  ],
+  "openQuestions": [
+    "Which module-level semantics and compatibility constraints should enter the first coordinated release?"
+  ]
+}

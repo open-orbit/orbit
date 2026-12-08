@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^ORBIT-TEST-[0-9]{4}$"
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "requirement": {
+            "type": "string",
+            "pattern": "^ORBIT-REQ-[0-9]{4}$"
+          },
+          "status": {
+            "enum": [
+              "planned",
+              "experimental"
+            ]
+          },
+          "fixtures": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9_.-]+(/[A-Za-z0-9_.-]+)*$"
+            },
+            "minItems": 0,
+            "uniqueItems": true
+          }
+        },
+        "required": [
+          "id",
+          "title",
+          "requirement",
+          "status",
+          "fixtures"
+        ],
+        "additionalProperties": false,
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "status": {
+                  "const": "experimental"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "fixtures": {
+                  "minItems": 1
+                }
+              }
+            },
+            "else": {
+              "properties": {
+                "fixtures": {
+                  "maxItems": 0
+                }
+              }
+            }
+          }
+        ]
+      },
+      "minItems": 1,
+      "uniqueItems": false
+    }
+  },
+  "required": [
+    "entries"
+  ],
+  "additionalProperties": false
+}

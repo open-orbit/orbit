@@ -1,0 +1,88 @@
+{
+  "entries": [
+    {
+      "id": "ORBIT-BIB-0001",
+      "title": "BIM2TWIN",
+      "authors": [],
+      "year": null,
+      "venue": null,
+      "doi": null,
+      "sourceUrl": "https://cordis.europa.eu/project/id/958398",
+      "verificationStatus": "source-checked",
+      "standardId": "ORBIT-STD-BIM2TWIN",
+      "researchNote": "Compare construction production and digital twin platform scope."
+    },
+    {
+      "id": "ORBIT-BIB-0002",
+      "title": "ASHVIN",
+      "authors": [],
+      "year": null,
+      "venue": null,
+      "doi": null,
+      "sourceUrl": "https://cordis.europa.eu/project/id/958161",
+      "verificationStatus": "source-checked",
+      "standardId": "ORBIT-STD-ASHVIN",
+      "researchNote": "Review construction monitoring, simulation and digital twin validation."
+    },
+    {
+      "id": "ORBIT-BIB-0003",
+      "title": "Digital Construction Ontologies",
+      "authors": [],
+      "year": null,
+      "venue": null,
+      "doi": null,
+      "sourceUrl": "https://digitalconstruction.github.io/Entities/index-en.html",
+      "verificationStatus": "source-checked",
+      "standardId": "ORBIT-STD-DICON",
+      "researchNote": "Compare entity and process ontology scope."
+    },
+    {
+      "id": "ORBIT-BIB-0004",
+      "title": "cSite ontology for production control of construction sites",
+      "authors": [],
+      "year": null,
+      "venue": null,
+      "doi": null,
+      "sourceUrl": "https://repository.tudelft.nl/record/uuid%3Aae96d76b-cae1-4ce4-847b-0d046b580b5a",
+      "verificationStatus": "source-checked",
+      "standardId": "ORBIT-STD-CSITE",
+      "researchNote": "Compare its production control vocabulary and competency coverage."
+    },
+    {
+      "id": "ORBIT-BIB-0005",
+      "title": "Open Digital Twin Workflow Standard",
+      "authors": [],
+      "year": null,
+      "venue": null,
+      "doi": null,
+      "sourceUrl": "https://csfm.ethz.ch/en/research/integrative-projects/digital-twin/odtws.html",
+      "verificationStatus": "source-checked",
+      "standardId": "ORBIT-STD-OPEN-DIGITAL-TWIN-WORKFLOW-STANDARD",
+      "researchNote": "Review workflow component and metadata conventions."
+    },
+    {
+      "id": "ORBIT-BIB-0006",
+      "title": "Automation systems and integration — Digital twin framework for manufacturing",
+      "authors": [],
+      "year": null,
+      "venue": null,
+      "doi": null,
+      "sourceUrl": "https://www.iso.org/standard/75066.html",
+      "verificationStatus": "source-checked",
+      "standardId": "ORBIT-STD-ISO-23247",
+      "researchNote": "Compare the manufacturing digital twin framework with construction requirements."
+    },
+    {
+      "id": "ORBIT-BIB-0007",
+      "title": "OGC Urban Digital Twin Interoperability Pilot",
+      "authors": [],
+      "year": null,
+      "venue": null,
+      "doi": null,
+      "sourceUrl": "https://docs.ogc.org/per/24-067r1.html",
+      "verificationStatus": "source-checked",
+      "standardId": "ORBIT-STD-OGC-URBAN-DIGITAL-TWIN-INTEROPERABILITY-PILOT",
+      "researchNote": "Review reported urban interoperability scenarios and services."
+    }
+  ]
+}
